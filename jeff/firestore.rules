@@ -91,16 +91,13 @@ service cloud.firestore {
           && request.resource.data.name.size() <= 100;
     }
 
-    // light/plug: the plant light switch at bananasrlowkeygood.github.io/light, for Ravi's account only.
-    // The Mac at home writes on/seen with a service account (not subject to these rules);
-    // the page may only read the document and set want/wantAt.
-    function isRavi() {
-      return request.auth != null && request.auth.uid == 'ytEZ9b20hNfhTTvgrLx6F7yPZQF3';
-    }
-    match /light/plug {
-      allow get: if isRavi();
-      allow update: if isRavi()
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['want', 'wantAt'])
+    // light/{key}: the plant light switch at bananasrlowkeygood.github.io/light. No sign-in: the one
+    // document is named by a long random key that only Ravi's devices know (from a private link).
+    // Listing is not allowed, so the name can't be discovered. Only the Mac at home creates it and
+    // writes on/seen (service account, not subject to these rules); the page may set want/wantAt.
+    match /light/{key} {
+      allow get: if true;
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['want', 'wantAt'])
           && request.resource.data.want is bool
           && request.resource.data.wantAt == request.time;
     }
