@@ -264,18 +264,8 @@
       motes.appendChild(m);
     }
 
-    // Access: the light's Firestore document is named by a long random key. A device learns it once
-    // from a private link (#k=...), keeps it in this browser, and the key is removed from the address bar.
-    // Without the key the page is just the plant.
-    let key = null;
-    const fromLink = location.hash.match(/k=([A-Za-z0-9_-]{32,})/);
-    if (fromLink) {
-      key = fromLink[1];
-      try { localStorage.setItem("light-key", key); } catch {}
-      history.replaceState(null, "", location.pathname);
-    } else {
-      try { key = localStorage.getItem("light-key"); } catch {}
-    }
+    // The light's Firestore document (light/<id>). The Mac at home watches it and switches the plug.
+    const DOC = "M3J_FPB9UxRNSTNadHToCwPAyxqprveBNxjdyvpzz_A";
 
     const body = document.body, plant = document.getElementById("plant"), stateEl = document.getElementById("state");
     const STALE = 3 * 60 * 1000;
@@ -292,11 +282,11 @@
     }
     setInterval(paint, 30000);
 
-    if (key) {
+    {
       const SDK = "https://www.gstatic.com/firebasejs/10.12.2/";
       const [{ initializeApp }, F] = await Promise.all([import(SDK + "firebase-app.js"), import(SDK + "firebase-firestore.js")]);
       const app = initializeApp({ apiKey: "AIzaSyABQzFqUc6Tks7byrwVrlAs-FUvuCK2_R0", projectId: "bananasrlowkeygood", appId: "1:708050063829:web:eb417cd3bdacb6df46ad5c" });
-      const ref = F.doc(F.getFirestore(app), "light", key);
+      const ref = F.doc(F.getFirestore(app), "light", DOC);
 
       F.onSnapshot(ref, snap => {
         last = snap.exists() ? snap.data() : null;

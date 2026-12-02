@@ -91,10 +91,9 @@ service cloud.firestore {
           && request.resource.data.name.size() <= 100;
     }
 
-    // light/{key}: the plant light switch at bananasrlowkeygood.github.io/light. No sign-in: the one
-    // document is named by a long random key that only Ravi's devices know (from a private link).
-    // Listing is not allowed, so the name can't be discovered. Only the Mac at home creates it and
-    // writes on/seen (service account, not subject to these rules); the page may set want/wantAt.
+    // light/{key}: the plant light switch at bananasrlowkeygood.github.io/light, open to anyone.
+    // Only the Mac at home creates the document and writes on/seen (service account, not subject
+    // to these rules); visitors may read it by name and set want/wantAt. Listing is not allowed.
     match /light/{key} {
       allow get: if true;
       allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['want', 'wantAt'])
