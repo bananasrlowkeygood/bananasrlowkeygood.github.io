@@ -72,11 +72,12 @@
 
     // Pages are folders with an index.html; they come first and open as ./name/.
     const SHOWN = /\.(pdf|png|jpe?g|gif|mp4|html)$/i;
+    const HIDDEN = ["light/"]; // reachable by link, not suggested
     let pages = [], files = [], items = [], active = -1;
 
     function index() {
-      pages = allPaths.filter(p => /^[^/]+\/index\.html$/.test(p)).map(p => p.replace(/index\.html$/, ""));
-      files = allPaths.filter(p => SHOWN.test(p) && !p.endsWith("index.html") && !p.startsWith("static/"));
+      pages = allPaths.filter(p => /^[^/]+\/index\.html$/.test(p)).map(p => p.replace(/index\.html$/, "")).filter(p => !HIDDEN.includes(p));
+      files = allPaths.filter(p => SHOWN.test(p) && !p.endsWith("index.html") && !p.startsWith("static/") && !HIDDEN.some(h => p.startsWith(h)));
     }
 
     function clean(v) { return v.trim().replace(/^\.?\//, "").toLowerCase(); }

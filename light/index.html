@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d0f2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>light</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233a1d5c'/%3E%3Cpath d='M16 27V15M16 15c-7 0-9-6-9-9 6 0 9 3 9 9zm0 0c7 0 9-6 9-9-6 0-9 3-9 9z' fill='%2350b37a' stroke='%2350b37a' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg-off: #160b24;
+    --bg-on: #2b1245;
+    --glow: #e07bff;
+    --text: #e9dcf7;
+    --muted: #8f7aa8;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg-off);
+    color: var(--text);
+    font: 15px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: background-color 1.4s ease;
+  }
+  body.on { background: var(--bg-on); }
+
+  /* grow-light glow from above */
+  .glow {
+    position: fixed; inset: -20vh -30vw auto; height: 95vh;
+    background: radial-gradient(ellipse 50% 60% at 50% 0%, color-mix(in srgb, var(--glow) 55%, transparent), transparent 70%);
+    opacity: 0; transition: opacity 1.4s ease; pointer-events: none;
+    animation: breathe 7s ease-in-out infinite alternate;
+  }
+  body.on .glow { opacity: 1; }
+  @keyframes breathe { from { transform: scale(1); } to { transform: scale(1.06); } }
+
+  .motes { position: fixed; inset: 0; pointer-events: none; opacity: 0; transition: opacity 1.6s ease; }
+  body.on .motes { opacity: 1; }
+  .mote {
+    position: absolute; top: -4vh; border-radius: 50%;
+    background: #ffd6ff; box-shadow: 0 0 8px 2px #f0a6ff;
+    animation: drift linear infinite;
+  }
+  @keyframes drift {
+    0% { transform: translate(0, 0); opacity: 0; }
+    15% { opacity: .9; }
+    85% { opacity: .6; }
+    100% { transform: translate(var(--dx), 70vh); opacity: 0; }
+  }
+
+  main {
+    position: fixed; inset: 0;
+    display: grid; place-items: center;
+    padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+  }
+  button.plant {
+    all: unset; cursor: pointer;
+    width: min(88vw, 56vh, 460px); aspect-ratio: 2 / 3;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button.plant:focus-visible { outline: 2px solid var(--muted); outline-offset: 8px; border-radius: 24px; }
+  button.plant:active svg { transform: scale(.985); }
+  svg { width: 100%; height: 100%; overflow: visible; transition: transform .15s ease; }
+
+  #leaves { filter: brightness(.5) saturate(.7); transition: filter 1.4s ease; }
+  #pot { filter: brightness(.5); transition: filter 1.4s ease; }
+  body.on #pot { filter: none; }
+  body.on #leaves { filter: brightness(1.08) saturate(1.1); }
+  body.offline #leaves, body.offline.on #leaves { filter: grayscale(.85) brightness(.45); }
+
+  .sway { transform-box: view-box; animation: sway ease-in-out infinite alternate; }
+  @keyframes sway { from { transform: rotate(calc(var(--a) * -1)); } to { transform: rotate(var(--a)); } }
+  @media (prefers-reduced-motion: reduce) {
+    .sway, .glow, .mote { animation: none; }
+  }
+
+  .status {
+    position: fixed; left: 0; right: 0;
+    bottom: calc(env(safe-area-inset-bottom) + 28px);
+    text-align: center; color: var(--muted);
+    font-size: 13px; letter-spacing: .12em;
+  }
+  .signin {
+    all: unset; cursor: pointer;
+    padding: 10px 18px; border-radius: 999px;
+    background: #3a1d5c; color: var(--text); letter-spacing: .04em;
+  }
+  .signin:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="motes" id="motes"></div>
+
+<main>
+  <button class="plant" id="plant" aria-label="Plant light" aria-pressed="false" disabled>
+    <svg viewBox="0 0 400 600" aria-hidden="true">
+      <defs>
+        <linearGradient id="leafFill" x1="0" y1="1" x2="0" y2="0">
+          <stop offset="0" stop-color="#1c5c37"/>
+          <stop offset="1" stop-color="#3f9d63"/>
+        </linearGradient>
+        <linearGradient id="potFill" x1="0" x2="1">
+          <stop offset="0" stop-color="#d9c8ea"/>
+          <stop offset=".55" stop-color="#f3eafb"/>
+          <stop offset="1" stop-color="#c7b2dd"/>
+        </linearGradient>
+      </defs>
+      <ellipse cx="200" cy="584" rx="96" ry="9" fill="#000" opacity=".25"/>
+      <g id="leaves"></g>
+      <g id="pot">
+      <path d="M128 470 h144 l-16 104 q-2 10 -12 10 h-88 q-10 0 -12 -10 z" fill="url(#potFill)"/>
+      <rect x="120" y="458" width="160" height="22" rx="6" fill="#efe4f8"/>
+      </g>
+    </svg>
+  </button>
+</main>
+
+<div class="status" id="status">
+  <span id="word"></span>
+  <button class="signin" id="signin" hidden>Sign in</button>
+</div>
+
+<script src="../jeff/firebase-config.js"></script>
+<script type="module">
+  // Monstera drawn from code: each leaf is a heart outline with slits and holes cut out by a mask.
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (tag, attrs, parent) => {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const POT = [200, 466];
+  const LEAVES = [ // base x, base y, angle, length, sway amplitude, sway seconds
+    [204, 232, -6, 150, 1.1, 7.5],
+    [128, 300, -50, 118, 1.6, 6.2],
+    [276, 288, 46, 124, 1.4, 6.9],
+    [112, 396, -96, 88, 2.0, 5.6],
+    [290, 392, 98, 92, 1.8, 6.4],
+    [178, 352, -20, 82, 1.3, 5.9],
+    [232, 366, 26, 76, 1.5, 6.6],
+  ];
+  const defs = document.querySelector("defs");
+  const layer = document.getElementById("leaves");
+
+  function leafOutline(L) {
+    const k = v => (v * L).toFixed(1);
+    return `M0 0 C${k(-.1)} ${k(.11)} ${k(-.36)} ${k(.13)} ${k(-.43)} ${k(-.1)}
+            C${k(-.5)} ${k(-.42)} ${k(-.34)} ${k(-.82)} 0 ${k(-1)}
+            C${k(.34)} ${k(-.82)} ${k(.5)} ${k(-.42)} ${k(.43)} ${k(-.1)}
+            C${k(.36)} ${k(.13)} ${k(.1)} ${k(.11)} 0 0Z`;
+  }
+
+  LEAVES.forEach(([bx, by, ang, L, amp, secs], i) => {
+    const mask = el("mask", { id: `m${i}`, maskUnits: "userSpaceOnUse", x: -L, y: -1.3 * L, width: 2 * L, height: 1.6 * L }, defs);
+    el("path", { d: leafOutline(L), fill: "#fff" }, mask);
+    for (const s of [-1, 1]) {
+      const n = 4;
+      for (let j = 0; j < n; j++) {
+        const t = 0.15 + j * 0.18 + (s > 0 ? 0.03 : 0);
+        const a = (-8 + j * 19) * Math.PI / 180;
+        const dx = s * Math.cos(a), dy = -Math.sin(a);
+        const r0 = (0.13 + 0.03 * (j % 2)) * L;
+        const x0 = dx * r0, y0 = -t * L + dy * r0;
+        const len = 0.6 * L, px = -dy, py = dx;
+        const w0 = 0.008 * L, w1 = 0.05 * L;
+        el("path", {
+          d: `M${x0 + px * w0} ${y0 + py * w0} Q${x0 + dx * len * .5 + px * w1 * .55} ${y0 + dy * len * .5 + py * w1 * .55} ${x0 + dx * len + px * w1} ${y0 + dy * len + py * w1}
+              L${x0 + dx * len - px * w1} ${y0 + dy * len - py * w1} Q${x0 + dx * len * .5 - px * w1 * .55} ${y0 + dy * len * .5 - py * w1 * .55} ${x0 - px * w0} ${y0 - py * w0}Z`,
+          fill: "#000",
+        }, mask);
+        if (j < n - 1) {
+          const ah = a + 9.5 * Math.PI / 180, th = t + 0.09, rh = 0.105 * L;
+          const hx = s * Math.cos(ah) * rh, hy = -th * L - Math.sin(ah) * rh;
+          el("ellipse", { cx: hx, cy: hy, rx: 0.042 * L, ry: 0.017 * L,
+            transform: `rotate(${-s * ah * 180 / Math.PI} ${hx} ${hy})`, fill: "#000" }, mask);
+        }
+      }
+    }
+
+    const sway = el("g", { class: "sway", style: `--a:${amp * 0.6}deg; transform-origin:${POT[0]}px ${POT[1]}px; animation-duration:${secs}s; animation-delay:${-i * 1.3}s` }, layer);
+    const cx = (POT[0] + bx) / 2 + (bx - POT[0]) * 0.15, cy = POT[1] - 40;
+    el("path", { d: `M${POT[0] + (bx - POT[0]) * 0.08} ${POT[1] + 6} Q${cx} ${cy} ${bx} ${by}`, stroke: "#2c7a4b", "stroke-width": 5.5, fill: "none", "stroke-linecap": "round" }, sway);
+    const leafSway = el("g", { class: "sway", style: `--a:${amp}deg; transform-origin:${bx}px ${by}px; animation-duration:${secs * 0.8}s; animation-delay:${-i * 0.7}s` }, sway);
+    const leaf = el("g", { transform: `translate(${bx} ${by}) rotate(${ang})` }, leafSway);
+    el("path", { d: leafOutline(L), fill: "url(#leafFill)", mask: `url(#m${i})` }, leaf);
+    el("path", { d: `M0 ${-0.02 * L} Q${0.015 * L} ${-0.5 * L} 0 ${-0.97 * L}`, stroke: "#174d2e", "stroke-width": Math.max(1.2, L * 0.014), fill: "none", opacity: .7 }, leaf);
+  });
+
+  const motes = document.getElementById("motes");
+  for (let i = 0; i < 18; i++) {
+    const m = document.createElement("span");
+    const size = 1.5 + Math.random() * 2.5;
+    m.className = "mote";
+    m.style.cssText = `left:${20 + Math.random() * 60}%; width:${size}px; height:${size}px;
+      --dx:${(Math.random() - .5) * 60}px; animation-duration:${9 + Math.random() * 9}s; animation-delay:${-Math.random() * 18}s`;
+    motes.appendChild(m);
+  }
+
+  // State: Firestore light/plug. The page writes {want, wantAt}; the Mac at home applies it and writes {on, seen}.
+  const body = document.body, plant = document.getElementById("plant");
+  const word = document.getElementById("word"), signin = document.getElementById("signin");
+  const STALE = 3 * 60 * 1000;
+  let last = null, pending = null;
+
+  function paint() {
+    const fresh = last?.seen && Date.now() - last.seen.toMillis() < STALE;
+    const on = pending ?? !!last?.on;
+    body.classList.toggle("on", on);
+    body.classList.toggle("offline", !!last && !fresh);
+    plant.setAttribute("aria-pressed", String(on));
+    plant.disabled = !last || !fresh;
+    word.textContent = !last ? "" : !fresh ? "offline" : pending !== null ? "…" : on ? "on" : "off";
+  }
+  setInterval(paint, 30000);
+
+  const SDK = "https://www.gstatic.com/firebasejs/10.12.2/";
+  const [{ initializeApp }, A, F] = await Promise.all(
+    ["app", "auth", "firestore"].map(n => import(`${SDK}firebase-${n}.js`)));
+  const app = initializeApp(window.FIREBASE_CONFIG);
+  const auth = A.getAuth(app), db = F.getFirestore(app);
+  const ref = F.doc(db, "light", "plug");
+  let unsub = null;
+
+  signin.onclick = () => A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch(() => {});
+
+  A.onAuthStateChanged(auth, user => {
+    unsub?.(); unsub = null; last = null; pending = null;
+    signin.hidden = !!user;
+    if (!user) { paint(); return; }
+    unsub = F.onSnapshot(ref, snap => {
+      last = snap.data() ?? null;
+      if (pending !== null && last && last.on === pending) pending = null;
+      paint();
+    }, () => { signin.hidden = false; word.textContent = ""; A.signOut(auth); });
+  });
+
+  plant.onclick = async () => {
+    if (plant.disabled) return;
+    const want = !(pending ?? last?.on);
+    pending = want; paint();
+    setTimeout(() => { if (pending === want) { pending = null; paint(); } }, 8000);
+    try { await F.updateDoc(ref, { want, wantAt: F.serverTimestamp() }); }
+    catch { pending = null; paint(); }
+  };
+</script>
+</body>
+</html>
