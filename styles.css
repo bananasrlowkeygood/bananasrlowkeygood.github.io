@@ -231,10 +231,10 @@ p {
 .cmd-suggest .sg:hover,
 .cmd-suggest .sg.on { background: var(--bg); color: var(--ink); }
 
-/* direct link under the prompt */
+/* direct links under the prompt */
+.jumps { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 .jump {
   display: inline-block;
-  margin-top: 4px;
   padding: 5px 14px;
   border-radius: 7px;
   background: var(--accent);
