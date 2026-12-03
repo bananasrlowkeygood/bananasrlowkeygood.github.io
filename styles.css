@@ -232,19 +232,51 @@ p {
 .cmd-suggest .sg.on { background: var(--bg); color: var(--ink); }
 
 /* direct links under the prompt */
-.jumps { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.jump {
-  display: inline-block;
-  padding: 5px 14px;
-  border-radius: 7px;
-  background: var(--accent);
-  color: var(--light);
-  text-decoration: none;
-  font-size: 0.8rem;
-  transition: background-color 0.2s ease, transform 0.1s ease;
+.jumps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: 100%;
+  max-width: 460px;
+  margin: 6px auto 0;
 }
-.jump:hover { background: var(--accent-hi); }
-.jump:active { background: var(--accent-lo); transform: translateY(1px); }
+.jump {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 8px 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(70, 50, 110, 0.10);
+  backdrop-filter: blur(8px);
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.jump svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.18s ease;
+}
+.jump:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  color: var(--accent-lo);
+  box-shadow: 0 16px 34px rgba(70, 50, 110, 0.18);
+}
+.jump:hover svg { transform: scale(1.08); }
+.jump:active { transform: translateY(0); box-shadow: 0 6px 16px rgba(70, 50, 110, 0.12); }
+.jump:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(92, 79, 122, 0.28); }
 
 .cmd-msg {
   min-height: 1.2em;
