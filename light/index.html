@@ -293,13 +293,14 @@
     // The light's Firestore document (light/<id>). The Mac at home watches it and switches the plug.
     const DOC = "M3J_FPB9UxRNSTNadHToCwPAyxqprveBNxjdyvpzz_A";
 
-    // Only this Google account may see or switch the light (also enforced by the Firestore rules).
-    const OWNER = "ravi14.bandaru@gmail.com";
+    // Only these Google accounts may see or switch the light (also enforced by the Firestore rules,
+    // which log every switch to light/<id>/log).
+    const USERS = ["ravi14.bandaru@gmail.com", "johannajojo11@gmail.com", "joriale@gmail.com", "lejoria@gmail.com"];
 
     const body = document.body, plant = document.getElementById("plant"), stateEl = document.getElementById("state");
     const signin = document.getElementById("signin"), signinLabel = document.getElementById("signin-label");
     const STALE = 3 * 60 * 1000;
-    let last = null, pending = null, outsider = null; // outsider: the signed-in email when it isn't OWNER
+    let last = null, pending = null, outsider = null; // outsider: the signed-in email when it isn't in USERS
 
     function paint() {
       if (!signin.hidden) {
@@ -324,19 +325,20 @@
       const [{ initializeApp }, A, F] = await Promise.all(["app", "auth", "firestore"].map(n => import(`${SDK}firebase-${n}.js`)));
       const app = initializeApp({ apiKey: "AIzaSyABQzFqUc6Tks7byrwVrlAs-FUvuCK2_R0", authDomain: "bananasrlowkeygood.firebaseapp.com", projectId: "bananasrlowkeygood", appId: "1:708050063829:web:eb417cd3bdacb6df46ad5c" });
       const auth = A.getAuth(app);
-      const ref = F.doc(F.getFirestore(app), "light", DOC);
+      const db = F.getFirestore(app);
+      const ref = F.doc(db, "light", DOC);
       let stop = null;
 
       signin.onclick = () => {
         const google = new A.GoogleAuthProvider();
-        google.setCustomParameters({ prompt: "select_account", login_hint: OWNER });
+        google.setCustomParameters({ prompt: "select_account" });
         A.signInWithPopup(auth, google).catch(() => {});
       };
 
       A.onAuthStateChanged(auth, user => {
         stop?.(); stop = null;
         last = null; pending = null;
-        const ok = !!user && user.email?.toLowerCase() === OWNER && user.emailVerified;
+        const ok = !!user && USERS.includes(user.email?.toLowerCase()) && user.emailVerified;
         outsider = user && !ok ? user.email : null;
         signin.hidden = ok;
         signinLabel.textContent = user ? "switch account" : "sign in with Google";
@@ -355,7 +357,15 @@
         const want = !(pending ?? last?.on);
         pending = want; paint();
         setTimeout(() => { if (pending === want) { pending = null; paint(); } }, 8000);
-        try { await F.updateDoc(ref, { want, wantAt: F.serverTimestamp() }); }
+        try {
+          // The change and its log entry go in one write; the rules refuse either one alone.
+          const email = auth.currentUser.email, at = F.serverTimestamp();
+          const entry = F.doc(F.collection(ref, "log"));
+          const batch = F.writeBatch(db);
+          batch.set(entry, { email, want, at });
+          batch.update(ref, { want, wantAt: at, by: email, log: entry.id });
+          await batch.commit();
+        }
         catch { pending = null; paint(); }
       };
     }

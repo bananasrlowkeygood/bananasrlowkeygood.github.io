@@ -91,21 +91,41 @@ service cloud.firestore {
           && request.resource.data.name.size() <= 100;
     }
 
-    // light/{key}: the plant light switch at bananasrlowkeygood.github.io/light, for
-    // ravi14.bandaru@gmail.com only. Only the Mac at home creates the document and writes on/seen
-    // (service account, not subject to these rules); that account may read it by name and set
-    // want/wantAt. Listing is not allowed.
-    function isLightOwner() {
+    // light/{key}: the plant light switch at bananasrlowkeygood.github.io/light, for the
+    // Google accounts in lightUsers() only. Only the Mac at home creates the document and writes
+    // on/seen (service account, not subject to these rules); those accounts may read it by name
+    // and set want/wantAt. Listing is not allowed.
+    //
+    // light/{key}/log/{entry}: one entry per switch from the page: who, on or off, when. Every
+    // change must come with its entry in the same write (the document's `log` names it), and
+    // entries can't be edited or deleted from the page. Read them in the Firebase console.
+    function lightUsers() {
+      return ['ravi14.bandaru@gmail.com', 'johannajojo11@gmail.com', 'joriale@gmail.com', 'lejoria@gmail.com'];
+    }
+    function isLightUser() {
       return request.auth != null
-          && request.auth.token.email == 'ravi14.bandaru@gmail.com'
-          && request.auth.token.email_verified == true;
+          && request.auth.token.email_verified == true
+          && request.auth.token.email in lightUsers();
     }
     match /light/{key} {
-      allow get: if isLightOwner();
-      allow update: if isLightOwner()
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['want', 'wantAt'])
+      allow get: if isLightUser();
+      allow update: if isLightUser()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['want', 'wantAt', 'by', 'log'])
           && request.resource.data.want is bool
-          && request.resource.data.wantAt == request.time;
+          && request.resource.data.wantAt == request.time
+          && request.resource.data.by == request.auth.token.email
+          && request.resource.data.log is string
+          && getAfter(/databases/$(database)/documents/light/$(key)/log/$(request.resource.data.log)).data.email == request.auth.token.email
+          && getAfter(/databases/$(database)/documents/light/$(key)/log/$(request.resource.data.log)).data.at == request.time;
+
+      match /log/{entry} {
+        allow create: if isLightUser()
+            && request.resource.data.keys().hasOnly(['email', 'want', 'at'])
+            && request.resource.data.email == request.auth.token.email
+            && request.resource.data.want is bool
+            && request.resource.data.at == request.time
+            && getAfter(/databases/$(database)/documents/light/$(key)).data.log == entry;
+      }
     }
 
   }
