@@ -91,12 +91,19 @@ service cloud.firestore {
           && request.resource.data.name.size() <= 100;
     }
 
-    // light/{key}: the plant light switch at bananasrlowkeygood.github.io/light, open to anyone.
-    // Only the Mac at home creates the document and writes on/seen (service account, not subject
-    // to these rules); visitors may read it by name and set want/wantAt. Listing is not allowed.
+    // light/{key}: the plant light switch at bananasrlowkeygood.github.io/light, for
+    // ravi14.bandaru@gmail.com only. Only the Mac at home creates the document and writes on/seen
+    // (service account, not subject to these rules); that account may read it by name and set
+    // want/wantAt. Listing is not allowed.
+    function isLightOwner() {
+      return request.auth != null
+          && request.auth.token.email == 'ravi14.bandaru@gmail.com'
+          && request.auth.token.email_verified == true;
+    }
     match /light/{key} {
-      allow get: if true;
-      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['want', 'wantAt'])
+      allow get: if isLightOwner();
+      allow update: if isLightOwner()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['want', 'wantAt'])
           && request.resource.data.want is bool
           && request.resource.data.wantAt == request.time;
     }
