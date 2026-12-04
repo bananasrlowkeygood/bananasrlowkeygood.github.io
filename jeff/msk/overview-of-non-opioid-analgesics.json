@@ -1,0 +1,571 @@
+{
+  "lecture": "Overview of Non-Opioid Analgesics",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-001",
+      "question": "A 7-year-old boy is brought to the emergency department with persistent vomiting and increasing lethargy. Six days ago he had a febrile illness with a vesicular rash that was treated at home with an over-the-counter antipyretic. He is now confused and combative. Serum ammonia is elevated and a liver biopsy would show microvesicular fatty change. Which of the following drugs most likely contributed to his condition?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "AST",
+          "410 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "ALT",
+          "380 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "Ammonia",
+          "145 umol/L",
+          "15-45 umol/L"
+        ],
+        [
+          "Bilirubin, total",
+          "1.0 mg/dL",
+          "0.1-1.2 mg/dL"
+        ]
+      ],
+      "answers": {
+        "A": "Acetaminophen",
+        "B": "Aspirin",
+        "C": "Celecoxib",
+        "D": "Ibuprofen",
+        "E": "Methyl salicylate"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Acetaminophen causes dose-related centrilobular necrosis from NAPQI, not a post-viral encephalopathy with fatty liver in children.",
+        "B": "Correct. Aspirin given during a viral illness (here varicella) is strongly associated with Reye's syndrome: fatty liver and severe encephalopathy.",
+        "C": "Celecoxib is a selective COX-2 inhibitor with no link to Reye's syndrome and is not an antipyretic used in children.",
+        "D": "Ibuprofen is an acceptable antipyretic in children and is not associated with Reye's syndrome.",
+        "E": "Methyl salicylate is topical and toxic by excess absorption (salicylism), but the post-viral fatty liver and encephalopathy pattern is tied to aspirin."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-002",
+      "question": "A 52-year-old man takes aspirin 81 mg daily after a myocardial infarction. Before an elective procedure, his surgeon asks how long the antiplatelet effect will persist after the last dose. The patient asks why it lasts so long when the drug itself is cleared from plasma within hours. Which of the following best explains the prolonged effect?",
+      "answers": {
+        "A": "Aspirin accumulates in platelet granules and is released slowly over several days",
+        "B": "Aspirin acetylates platelet COX irreversibly and platelets cannot synthesize new enzyme",
+        "C": "Aspirin binds albumin and forms a long-acting circulating depot in plasma",
+        "D": "Aspirin undergoes enterohepatic recirculation that keeps plasma levels high for days",
+        "E": "Aspirin's active metabolite is a slowly dissociating reversible inhibitor of platelet COX"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Aspirin is not stored in platelet granules; its effect persists because of irreversible enzyme inactivation.",
+        "B": "Correct. Aspirin covalently acetylates COX; platelets lack nuclei and cannot make new COX, so the block lasts the platelet's 8-12 day life.",
+        "C": "Albumin binding affects salicylate distribution, not the duration of platelet inhibition.",
+        "D": "Enterohepatic recirculation causes mucosal injury, but plasma aspirin is still cleared within hours.",
+        "E": "Salicylate is a reversible inhibitor; the long effect of aspirin relies on irreversible acetylation instead."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-003",
+      "question": "A 28-year-old woman with long-standing asthma and nasal polyps takes ibuprofen for a headache. Within 30 minutes she develops profuse watery rhinorrhea, facial flushing, wheezing, and lip swelling. Skin testing for IgE to ibuprofen is negative. Which of the following best explains this reaction?",
+      "answers": {
+        "A": "Complement activation by drug-antibody immune complexes",
+        "B": "Direct histamine release from mast cells by the drug",
+        "C": "IgE-mediated type I hypersensitivity to the drug",
+        "D": "Increased leukotriene synthesis after COX inhibition",
+        "E": "T-cell mediated delayed hypersensitivity to the drug"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Immune complex reactions cause delayed serum sickness-like illness, not rapid wheezing in a patient with asthma and polyps.",
+        "B": "This is not the mechanism described; the reaction follows COX inhibition in a susceptible airway.",
+        "C": "The negative IgE testing and cross-reactivity among NSAIDs argue against a classic IgE-mediated allergy.",
+        "D": "Correct. In aspirin-exacerbated respiratory disease, COX inhibition appears to shift arachidonic acid toward leukotrienes, causing bronchoconstriction; it does not appear immunologic.",
+        "E": "A delayed T-cell reaction would appear days later, not within minutes."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-004",
+      "question": "A 19-year-old woman is brought to the emergency department with tinnitus, rapid deep breathing, sweating, and a temperature of 39.4 C (103 F) after taking an overdose of aspirin. Arterial blood gas results are shown. Which of the following best describes her acid-base status?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "pH",
+          "7.47",
+          "7.35-7.45"
+        ],
+        [
+          "PaCO2",
+          "19 mmHg",
+          "35-45 mmHg"
+        ],
+        [
+          "HCO3-",
+          "13 mEq/L",
+          "22-28 mEq/L"
+        ],
+        [
+          "PaO2",
+          "104 mmHg",
+          "80-100 mmHg"
+        ]
+      ],
+      "answers": {
+        "A": "Metabolic acidosis with appropriate respiratory compensation",
+        "B": "Metabolic alkalosis with respiratory compensation",
+        "C": "Mixed respiratory alkalosis and metabolic acidosis",
+        "D": "Primary respiratory acidosis with metabolic compensation",
+        "E": "Pure respiratory alkalosis with renal compensation"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Compensation would keep pH on the acidic side; her pH is alkalemic and PaCO2 is lower than compensation alone predicts.",
+        "B": "Her bicarbonate is low, not high, so a metabolic alkalosis is not present.",
+        "C": "Correct. Salicylate stimulates the respiratory center causing hyperventilation (respiratory alkalosis) while also causing metabolic acidosis.",
+        "D": "She is hyperventilating with a low PaCO2, so respiratory acidosis is excluded.",
+        "E": "The low bicarbonate here is too large for renal compensation alone and reflects added metabolic acidosis."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-005",
+      "question": "A 31-year-old man with a cold takes three different over-the-counter cold and pain products over 2 days, each containing aspirin. He presents with tinnitus and vomiting. His plasma salicylate level is high. His level is expected to decline much more slowly than at therapeutic doses even though no more drug is taken. Which of the following best explains this?",
+      "answers": {
+        "A": "Aspirin follows zero-order elimination at high doses because metabolism is saturated",
+        "B": "Aspirin has first-order elimination whose half-life shortens at higher concentrations",
+        "C": "Aspirin is not conjugated at high doses so only renal excretion remains",
+        "D": "Aspirin unbinds from albumin at high levels and is cleared faster",
+        "E": "Aspirin undergoes extensive first-pass hepatic extraction at high doses"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. At the highest doses aspirin elimination saturates and becomes zero-order, so levels fall slowly and poisoning is prolonged.",
+        "B": "Elimination is first-order only at low doses; at high doses it becomes zero-order.",
+        "C": "Salicylate is still conjugated with glucuronic acid or glycine; the pathways saturate rather than stop.",
+        "D": "Greater unbound fraction increases tissue exposure and toxicity; it does not speed elimination.",
+        "E": "First-pass metabolism matters for low-dose oral aspirin and does not explain slow decline after overdose."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-006",
+      "question": "A 20-year-old woman is brought to the emergency department 4 hours after ingesting about 40 tablets of an over-the-counter analgesic in a suicide attempt. She is nauseated but alert and has no jaundice. A serum acetaminophen level is markedly elevated. Intravenous acetylcysteine is started. Which of the following best explains the rationale for this therapy?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Acetaminophen level",
+          "210 mcg/mL",
+          "10-30 mcg/mL (therapeutic)"
+        ],
+        [
+          "AST",
+          "28 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "ALT",
+          "30 U/L",
+          "10-40 U/L"
+        ]
+      ],
+      "explanationImage": {
+        "src": "images/overview-of-non-opioid-analgesics/006-exp.png",
+        "caption": "Metabolism of acetaminophen to hepatotoxic metabolites",
+        "credit": "Slides p. 67"
+      },
+      "answers": {
+        "A": "It binds acetaminophen in the gut lumen and prevents absorption",
+        "B": "It blocks CYP2E1 and prevents formation of NAPQI",
+        "C": "It enhances glucuronidation and sulfation of acetaminophen",
+        "D": "It restores glutathione stores that inactivate NAPQI",
+        "E": "It reverses hepatocyte injury that has already occurred"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Acetylcysteine acts by replenishing glutathione, not by binding drug in the gut.",
+        "B": "Acetylcysteine is not a CYP inhibitor; it supports detoxification of NAPQI after it forms.",
+        "C": "These main pathways are saturated in overdose and acetylcysteine does not directly enhance them.",
+        "D": "Correct. Acetylcysteine is a glutathione precursor; glutathione conjugates the toxic metabolite NAPQI before it binds hepatic proteins.",
+        "E": "Acetylcysteine does not reverse established liver damage, which is why it is given early."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-007",
+      "question": "A 45-year-old man who drinks six beers nightly takes acetaminophen 3 g daily for 5 days for back pain while eating very little because of an illness. He presents with right upper quadrant pain. Laboratory results are shown. Which of the following is the species that most directly caused his liver injury?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "AST",
+          "3,200 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "ALT",
+          "2,900 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "INR",
+          "1.9",
+          "0.8-1.1"
+        ],
+        [
+          "Acetaminophen level",
+          "18 mcg/mL",
+          "10-30 mcg/mL (therapeutic)"
+        ]
+      ],
+      "answers": {
+        "A": "Acetaminophen glucuronide",
+        "B": "Acetaminophen sulfate",
+        "C": "Mercapturic acid conjugate",
+        "D": "NAPQI",
+        "E": "Salicylate"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "This is a nontoxic main-pathway conjugate excreted in urine.",
+        "B": "This is also a nontoxic conjugate from the main pathway.",
+        "C": "This is the safe end product after NAPQI is conjugated with glutathione.",
+        "D": "Correct. Alcohol and chronic use induce CYP enzymes and depleted glutathione stores let NAPQI bind cellular proteins and kill hepatocytes.",
+        "E": "Salicylate is a metabolite of aspirin, not acetaminophen."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-008",
+      "question": "A 58-year-old woman with knee osteoarthritis has pain and visible joint swelling with warmth. She takes acetaminophen, which reduces her fever from a concurrent viral illness and eases pain, but the joint swelling and warmth do not improve. Which of the following best explains why acetaminophen fails to reduce the swelling?",
+      "answers": {
+        "A": "It acts on COX in the CNS but has weak effects on peripheral COX",
+        "B": "It blocks voltage-gated sodium channels in peripheral nociceptors only",
+        "C": "It irreversibly acetylates COX at the site of peripheral inflammation",
+        "D": "It selectively inhibits COX-2 only in the kidney and endothelium",
+        "E": "It stabilizes lysosomes and inhibits neutrophil chemotaxis only at high doses"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. Acetaminophen inhibits COX in the CNS, giving analgesia and antipyresis, but peripheral COX inhibition is weak so it is not anti-inflammatory.",
+        "B": "Peripheral NaV1.8 blockade is the mechanism of suzetrigine, not acetaminophen.",
+        "C": "Irreversible acetylation is the mechanism of aspirin, which is anti-inflammatory at high doses.",
+        "D": "Acetaminophen is not a renal COX-2 inhibitor and its lack of anti-inflammatory action reflects a CNS site of action.",
+        "E": "Lysosomal stabilization is a non-COX effect described for aspirin and NSAIDs, not acetaminophen."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-009",
+      "question": "A 64-year-old man takes aspirin 81 mg every morning after a stent placement. For osteoarthritis pain he takes ibuprofen with his morning aspirin. His cardiologist is concerned about this timing. Which of the following is the most likely concern?",
+      "answers": {
+        "A": "Ibuprofen causes irreversible loss of platelet function that doubles bleeding time",
+        "B": "Ibuprofen displaces aspirin from albumin and causes salicylism",
+        "C": "Ibuprofen increases hepatic first-pass metabolism of aspirin",
+        "D": "Ibuprofen may blunt the antiplatelet effect of aspirin",
+        "E": "Ibuprofen promotes Reye syndrome in adults taking aspirin"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Ibuprofen inhibits COX reversibly; the concern is about diminished aspirin benefit.",
+        "B": "Displacement is not the issue; low-dose aspirin does not approach toxic salicylate levels.",
+        "C": "The described interaction is pharmacodynamic, not altered metabolism.",
+        "D": "Correct. Taken at the same time, ibuprofen may lessen aspirin's antiplatelet effect; take ibuprofen at least 8 hours before or 30 minutes after aspirin.",
+        "E": "Reye syndrome is a pediatric post-viral problem with aspirin and is not the concern here."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-010",
+      "question": "A 66-year-old man with hypertension and osteoarthritis is started on celecoxib. His physician counsels him about an increased risk of heart attack and stroke. Which of the following best explains this risk?",
+      "explanationImage": {
+        "src": "images/overview-of-non-opioid-analgesics/010-exp.png",
+        "caption": "Effects of non-selective NSAIDs and COX-2 inhibitors on TXA2 and PGI2",
+        "credit": "Slides p. 61"
+      },
+      "answers": {
+        "A": "Decreased prostacyclin synthesis without reduced platelet thromboxane A2 synthesis",
+        "B": "Decreased thromboxane A2 synthesis in platelets with preserved prostacyclin synthesis",
+        "C": "Increased leukotriene production due to blocked cyclooxygenase in the vessel wall",
+        "D": "Increased synthesis of both thromboxane A2 and prostacyclin in the vessel wall",
+        "E": "Irreversible acetylation of platelet COX-1 causing rebound platelet activation"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. COX-2 inhibition lowers endothelial prostacyclin (PGI2) but spares platelet COX-1 thromboxane A2, shifting the balance toward thrombosis.",
+        "B": "This pattern would reduce platelet aggregation, as seen with low-dose aspirin.",
+        "C": "Leukotriene shunting is relevant for aspirin-exacerbated respiratory disease, not the cardiovascular risk of COX-2 inhibition.",
+        "D": "Celecoxib reduces prostacyclin, so levels of both do not rise.",
+        "E": "Celecoxib is not covalently bound and does not inhibit COX-1 at therapeutic concentrations."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-011",
+      "question": "A 49-year-old woman with osteoarthritis has a history of anaphylaxis to sulfamethoxazole. Her physician wants to prescribe a COX-2 selective NSAID. Which of the following drugs is contraindicated in this patient because of her allergy history?",
+      "answers": {
+        "A": "Celecoxib",
+        "B": "Diclofenac",
+        "C": "Ibuprofen",
+        "D": "Nabumetone",
+        "E": "Naproxen"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. Celecoxib is a phenyl sulfonamide derivative and is contraindicated in patients hypersensitive to sulfonamides.",
+        "B": "Diclofenac is an acetic acid derivative, not a sulfonamide.",
+        "C": "Ibuprofen is a propionic acid derivative and does not contain a sulfonamide group.",
+        "D": "Nabumetone is a non-acidic ketone prodrug without a sulfonamide group.",
+        "E": "Naproxen is a propionic acid derivative without a sulfonamide group."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-012",
+      "question": "A 64-year-old woman with rheumatoid arthritis has taken ibuprofen for 3 months. She now has epigastric pain and black stools. Hemoglobin is 8.1 g/dL. Endoscopy shows gastric ulcers. Which of the following best explains the mechanism of her ulcers?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Hemoglobin",
+          "8.1 g/dL",
+          "12.0-16.0 g/dL"
+        ],
+        [
+          "MCV",
+          "78 fL",
+          "80-100 fL"
+        ],
+        [
+          "Platelets",
+          "310,000/mm3",
+          "150,000-400,000/mm3"
+        ],
+        [
+          "BUN",
+          "36 mg/dL",
+          "7-20 mg/dL"
+        ]
+      ],
+      "answers": {
+        "A": "Inhibition of COX-1 derived prostaglandins that protect the gastric mucosa",
+        "B": "Inhibition of COX-2 in inflamed gastric tissue and impaired healing",
+        "C": "Inhibition of lipoxygenase and increased leukotriene-mediated acid secretion",
+        "D": "Inhibition of phospholipase A2 reducing arachidonic acid release",
+        "E": "Inhibition of thromboxane synthetase reducing mucosal vasoconstriction"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. COX-1 prostaglandins maintain mucosal protection; non-selective NSAIDs block them, and the acid drug also directly injures the mucosa.",
+        "B": "COX-2 inhibition lowers inflammation; ulcer risk with non-selective drugs comes mainly from COX-1 loss.",
+        "C": "NSAIDs block cyclooxygenase, not lipoxygenase.",
+        "D": "Phospholipase A2 inhibition is the action of corticosteroids.",
+        "E": "Thromboxane synthetase is not the target, and reduced thromboxane does not explain mucosal ulceration."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-013",
+      "question": "A 33-year-old man takes a large dose of aspirin tablets for a toothache. Aspirin is a weak acid with a pKa of 3.5. Which of the following best explains why aspirin accumulates in and damages gastric mucosal cells?",
+      "answers": {
+        "A": "It is mostly ionized at gastric pH and is taken up by an active transporter into cells",
+        "B": "It is mostly ionized in the lumen and enters the mucosa by paracellular diffusion only",
+        "C": "It is mostly unionized at gastric pH, crosses into cells, then ionizes and is trapped",
+        "D": "It is unionized in the lumen and is converted to salicylic alcohol inside the mucosal cell",
+        "E": "It remains unionized inside the cell and binds irreversibly to mucosal COX-1 there"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "At a pH below its pKa aspirin is mostly unionized, and uptake is passive.",
+        "B": "Ionized weak acid would not cross readily; the key is the unionized form crossing the membrane.",
+        "C": "Correct. At stomach pH 1-2 aspirin is uncharged and enters cells; at intracellular pH 6-7 it ionizes and is trapped, injuring the mucosa.",
+        "D": "Aspirin is hydrolyzed to salicylate, not salicylic alcohol, and this does not explain trapping.",
+        "E": "It becomes ionized inside the cell (pH 6-7); trapping, not unionization, is the point."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-014",
+      "question": "A 70-year-old man on lisinopril and hydrochlorothiazide has well-controlled hypertension. He starts taking ibuprofen regularly for osteoarthritis. At follow-up his blood pressure is higher and he has mild ankle edema. Which of the following best explains the change in his blood pressure?",
+      "table": [
+        [
+          "Measure",
+          "Baseline",
+          "Today"
+        ],
+        [
+          "Blood pressure",
+          "126/78 mmHg",
+          "154/94 mmHg"
+        ],
+        [
+          "Weight",
+          "82 kg",
+          "84.5 kg"
+        ],
+        [
+          "Creatinine",
+          "1.0 mg/dL",
+          "1.3 mg/dL"
+        ]
+      ],
+      "answers": {
+        "A": "Increased renin release due to thromboxane A2 overproduction in the kidney",
+        "B": "Reduced hepatic metabolism of lisinopril by NSAID-mediated CYP inhibition",
+        "C": "Reduced renal prostaglandins causing sodium and fluid retention",
+        "D": "Stimulation of vasopressin release by NSAID-induced cytokine induction",
+        "E": "Upregulation of COX-2 in the vessel wall caused by ibuprofen therapy"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Thromboxane is not the cause; the problem is loss of renal prostaglandins.",
+        "B": "Lisinopril is not significantly hepatically metabolized, and the interaction is not through CYP.",
+        "C": "Correct. Renal prostaglandins maintain perfusion and sodium excretion; NSAIDs cause sodium and fluid retention and blunt antihypertensive and diuretic effects.",
+        "D": "This is not the mechanism of NSAID-related hypertension.",
+        "E": "Ibuprofen inhibits COX; it does not upregulate it."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-015",
+      "question": "A 56-year-old woman with rheumatoid arthritis has been stable on methotrexate for 2 years. Her primary care physician starts naproxen for knee pain. Two weeks later she has mouth ulcers and fatigue. The most likely explanation for her presentation is which of the following?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "WBC",
+          "2,900/mm3",
+          "4,500-11,000/mm3"
+        ],
+        [
+          "Platelets",
+          "95,000/mm3",
+          "150,000-400,000/mm3"
+        ],
+        [
+          "Creatinine",
+          "1.4 mg/dL",
+          "0.6-1.2 mg/dL"
+        ]
+      ],
+      "answers": {
+        "A": "Decreased methotrexate clearance leading to increased toxicity",
+        "B": "Induction of methotrexate metabolism leading to loss of efficacy",
+        "C": "Naproxen-induced Reye syndrome in an adult",
+        "D": "Salicylate poisoning from naproxen metabolites",
+        "E": "Synergistic anti-inflammatory effect causing excessive immunosuppression"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. NSAIDs can decrease methotrexate clearance and increase its toxicity (mucositis, cytopenias).",
+        "B": "A loss of efficacy would not cause mucosal toxicity.",
+        "C": "Reye syndrome is a pediatric post-viral problem associated with aspirin.",
+        "D": "Naproxen is a propionic acid derivative and is not metabolized to salicylate.",
+        "E": "Anti-inflammatory synergy does not cause mucositis; the interaction is pharmacokinetic."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-016",
+      "question": "A premature neonate has a hemodynamically significant patent ductus arteriosus on echocardiography. Closure with a drug that inhibits prostaglandin synthesis is planned. Which of the following drugs is used for this purpose?",
+      "answers": {
+        "A": "Celecoxib (Celebrex)",
+        "B": "Indomethacin",
+        "C": "Ketorolac (Toradol)",
+        "D": "Nabumetone (Relafen)",
+        "E": "Sulindac (Clinoril)"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Celecoxib is used in adults for arthritis and polyposis, not to close a PDA.",
+        "B": "Correct. Indomethacin inhibits prostaglandin synthesis, and prostaglandins keep the ductus open; it is a labeled use in neonates.",
+        "C": "Ketorolac is used for short-term analgesia, not PDA closure.",
+        "D": "Nabumetone is an oral prodrug for arthritis.",
+        "E": "Sulindac is used for arthritis and polyposis, not PDA closure."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-017",
+      "question": "A 24-year-old man with hundreds of colonic adenomatous polyps is diagnosed with familial adenomatous polyposis. COX-2 is found in colorectal tumors. Which of the following drugs would be expected to reduce polyp formation through selective inhibition of this enzyme?",
+      "answers": {
+        "A": "Acetaminophen",
+        "B": "Celecoxib",
+        "C": "Ketorolac",
+        "D": "Naproxen",
+        "E": "Zileuton"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Acetaminophen acts centrally and is not used to prevent polyps.",
+        "B": "Correct. Celecoxib selectively inhibits COX-2, which is expressed in colorectal tumors, and is used to prevent polyp formation in FAP.",
+        "C": "Ketorolac is a non-selective NSAID used for short-term analgesia.",
+        "D": "Naproxen is a non-selective NSAID used for arthritis and not polyposis prevention.",
+        "E": "Zileuton inhibits lipoxygenase and so does not act on COX-2."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-018",
+      "question": "A 62-year-old man with rheumatoid arthritis and known coronary artery disease needs chronic NSAID therapy. Studies of patients with serious coronary heart disease suggest which of the following NSAIDs had the most favorable cardiovascular safety?",
+      "answers": {
+        "A": "Celecoxib at high doses",
+        "B": "Diclofenac",
+        "C": "Ibuprofen",
+        "D": "Naproxen",
+        "E": "Rofecoxib"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Higher doses of celecoxib were worse than naproxen in this setting.",
+        "B": "Diclofenac had worse cardiovascular safety than naproxen.",
+        "C": "Ibuprofen had worse cardiovascular safety than naproxen.",
+        "D": "Correct. In patients recently hospitalized for serious coronary heart disease, naproxen had better cardiovascular safety than diclofenac, ibuprofen, and higher-dose celecoxib.",
+        "E": "Rofecoxib was withdrawn from the market because of cardiovascular risk."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-019",
+      "question": "A 36-year-old woman with a 3-day history of fever and myalgias takes aspirin and sweats profusely. Her temperature falls from 39.2 C to 37.4 C. Her husband, who is afebrile, takes the same dose for a headache and his temperature is unchanged. Which of the following best explains the fall in her temperature?",
+      "answers": {
+        "A": "Inhibition of bradykinin release from peripheral nociceptors in the skin and muscle",
+        "B": "Inhibition of PGE2 synthesis in the hypothalamus lowering the temperature set point",
+        "C": "Inhibition of platelet thromboxane A2 synthesis causing peripheral vasodilation",
+        "D": "Inhibition of spinal cord Ca2+ influx reducing substance P release in the dorsal horn",
+        "E": "Stabilization of lysosomes limiting proteolytic enzyme release from neutrophils"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Bradykinin modulation relates to peripheral analgesia, not temperature set point.",
+        "B": "Correct. Aspirin inhibits PGE2 synthesis in the preoptic hypothalamus, lowering the set point so heat is lost by vasodilation and sweating; it works only when temperature is elevated.",
+        "C": "This is the antiplatelet mechanism and does not lower the hypothalamic set point.",
+        "D": "This is the central analgesic mechanism of aspirin.",
+        "E": "Lysosomal stabilization contributes to anti-inflammatory action at very high doses."
+      }
+    },
+    {
+      "id": "msk-overview-of-non-opioid-analgesics-020",
+      "question": "A 38-year-old man has moderate acute pain after bunion surgery. His surgeon prescribes a new oral non-opioid analgesic that selectively blocks NaV1.8 sodium channels in the peripheral nervous system. He also takes clarithromycin for a respiratory infection. Which of the following best describes the concern with this combination?",
+      "answers": {
+        "A": "Clarithromycin and the analgesic both block COX enzymes within the CNS",
+        "B": "Clarithromycin blocks glucuronidation and sulfation of the analgesic",
+        "C": "Clarithromycin increases gastric ulcer risk through COX-1 inhibition",
+        "D": "Clarithromycin induces CYP3A4 and so reduces the analgesic efficacy",
+        "E": "Clarithromycin strongly inhibits CYP3A, which clears the analgesic"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Neither drug blocks COX in the CNS; suzetrigine targets NaV1.8.",
+        "B": "The relevant interaction is CYP3A4 inhibition.",
+        "C": "Clarithromycin does not inhibit COX; the new analgesic is also not an NSAID.",
+        "D": "Clarithromycin inhibits CYP3A; it is not an inducer.",
+        "E": "Correct. Suzetrigine is metabolized by CYP3A4 and is contraindicated with strong CYP3A inhibitors such as clarithromycin."
+      }
+    }
+  ]
+}
