@@ -333,7 +333,11 @@
       signin.onclick = () => {
         const google = new A.GoogleAuthProvider();
         google.setCustomParameters({ prompt: "select_account" });
-        A.signInWithPopup(auth, google).catch(() => {});
+        A.signInWithPopup(auth, google).catch(e => {
+          const code = e?.code || "";
+          if (code === "auth/cancelled-popup-request") return;
+          stateEl.textContent = code.replace("auth/", "").replace(/-/g, " ") || "sign-in failed";
+        });
       };
 
       A.onAuthStateChanged(auth, user => {

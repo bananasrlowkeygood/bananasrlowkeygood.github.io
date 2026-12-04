@@ -257,7 +257,7 @@
           resolve(res.user);
         } catch (e) {
           const code = (e && e.code) || '';
-          if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') return;
+          if (code === 'auth/cancelled-popup-request') return;
           note.textContent = code.replace('auth/', '').replace(/-/g, ' ') || 'sign-in failed';
           shake(veil);
         }
