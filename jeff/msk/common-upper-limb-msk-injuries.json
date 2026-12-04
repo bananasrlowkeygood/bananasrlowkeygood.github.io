@@ -1,0 +1,456 @@
+{
+  "lecture": "Common Upper Limb MSK Injuries",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-common-upper-limb-msk-injuries-001",
+      "question": "A 31-year-old woman in her third trimester of pregnancy has 6 weeks of numbness and tingling of the thumb, index and middle fingers that wakes her at night. Phalen's test reproduces her symptoms after 40 seconds. Light touch over the central palm is normal. Normal sensation over the palm is best explained by sparing of which nerve branch?",
+      "answers": {
+        "A": "Anterior interosseous nerve",
+        "B": "Deep branch of the ulnar nerve",
+        "C": "Palmar cutaneous branch of the median nerve",
+        "D": "Recurrent branch of the median nerve",
+        "E": "Superficial sensory branch of the radial nerve"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The anterior interosseous nerve is a motor branch in the forearm and carries no skin sensation from the palm.",
+        "B": "The deep branch of the ulnar nerve is motor to the intrinsic hand muscles and does not supply palmar skin.",
+        "C": "The palmar cutaneous branch leaves the median nerve before the wrist and does not pass through the carpal tunnel, so palm sensation is spared in carpal tunnel syndrome.",
+        "D": "The recurrent branch of the median nerve supplies the thenar muscles; it is motor and arises distal to the tunnel.",
+        "E": "The superficial radial nerve supplies the dorsoradial hand, not the central palm."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-002",
+      "question": "A 61-year-old man has had 8 months of numbness in the thumb, index and middle fingers and now drops small objects. A night splint, NSAIDs and an ultrasound-guided corticosteroid injection have not helped. Tinel sign at the wrist is positive. His hands are shown. Which of the following is the most appropriate next step in management?",
+      "image": {
+        "src": "images/common-upper-limb-msk-injuries/002.jpg",
+        "caption": "Both hands, palmar view",
+        "credit": "Slides p. 8"
+      },
+      "answers": {
+        "A": "Carpal tunnel release",
+        "B": "Cervical spine traction",
+        "C": "Eccentric wrist extensor program",
+        "D": "Repeat corticosteroid injection",
+        "E": "Ulnar nerve transposition"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Failed conservative care, symptoms over 3 months and thenar atrophy are indications for carpal tunnel release, surgical or ultrasound-guided.",
+        "B": "Cervical traction targets radiculopathy; his findings localize to the median nerve at the wrist.",
+        "C": "Eccentric wrist extensor exercise is the key treatment for chronic tennis elbow, not median nerve compression.",
+        "D": "A repeat injection is unlikely to help once there is thenar atrophy and injection has already failed.",
+        "E": "Ulnar transposition treats ulnar neuropathy at the elbow, which would affect the little finger and hypothenar side."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-003",
+      "question": "A 55-year-old electrician with carpal tunnel syndrome confirmed on nerve conduction studies also has neck pain radiating down the arm. Cervical spine imaging shows degenerative narrowing of the intervertebral foramina. His labs are shown. Which mechanism best explains why his median nerve is more vulnerable at the wrist?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference range"
+        ],
+        [
+          "HbA1c",
+          "5.3%",
+          "4.0-5.6%"
+        ],
+        [
+          "TSH",
+          "2.1 mIU/L",
+          "0.4-4.0 mIU/L"
+        ],
+        [
+          "Vitamin B12",
+          "520 pg/mL",
+          "200-900 pg/mL"
+        ]
+      ],
+      "answers": {
+        "A": "Antibody-mediated demyelination of the median nerve",
+        "B": "Impaired axonal transport from a proximal lesion",
+        "C": "Ischemia of the vasa nervorum from hyperglycemia",
+        "D": "Referred pain from visceral afferent fibers",
+        "E": "Tendon sheath swelling from fluid retention"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Antibody-mediated demyelination describes immune neuropathies, not a mechanical lesion at two sites.",
+        "B": "In double crush, a proximal lesion such as cervical radiculopathy interferes with axonal transport, making the distal nerve more susceptible to compression in the carpal tunnel.",
+        "C": "His HbA1c is normal, so diabetic microvascular nerve injury is unlikely.",
+        "D": "Visceral referral explains some shoulder pain, not median nerve vulnerability at the wrist.",
+        "E": "Fluid retention narrows the carpal tunnel in pregnancy but does not explain the link with his cervical disease."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-004",
+      "question": "A 38-year-old woman has 3 months of bilateral hand tingling in the thumb, index and middle fingers that is worse at night. She also reports fatigue, weight gain, cold intolerance and constipation. Tinel sign is positive at both wrists. Her labs are shown. Which underlying condition most likely contributes to her hand symptoms?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference range"
+        ],
+        [
+          "TSH",
+          "11.6 mIU/L",
+          "0.4-4.0 mIU/L"
+        ],
+        [
+          "Free T4",
+          "0.5 ng/dL",
+          "0.8-1.8 ng/dL"
+        ],
+        [
+          "Calcium",
+          "9.3 mg/dL",
+          "8.5-10.5 mg/dL"
+        ],
+        [
+          "Hemoglobin",
+          "12.8 g/dL",
+          "12-16 g/dL"
+        ],
+        [
+          "MCV",
+          "88 fL",
+          "80-100 fL"
+        ]
+      ],
+      "answers": {
+        "A": "Hyperparathyroidism",
+        "B": "Hypothyroidism",
+        "C": "Multiple sclerosis",
+        "D": "Pernicious anemia",
+        "E": "Primary hyperaldosteronism"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Hyperparathyroidism causes hypercalcemia; her calcium is normal and it is not a listed cause of carpal tunnel syndrome.",
+        "B": "Elevated TSH with low free T4 indicates hypothyroidism, which is associated with carpal tunnel syndrome.",
+        "C": "Multiple sclerosis can mimic carpal tunnel symptoms but would not explain her thyroid labs and positive Tinel sign at the wrists.",
+        "D": "Pernicious anemia causes B12 deficiency with a macrocytic anemia, which her labs do not show.",
+        "E": "Primary hyperaldosteronism causes hypertension and hypokalemia, not median nerve compression."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-005",
+      "question": "A 44-year-old hairdresser has 2 months of numbness in her right hand. The examiner taps just medial to the flexor carpi radialis tendon at the wrist, which produces tingling in the thumb, index, middle and radial half of the ring finger. The left wrist is tapped for comparison and causes no symptoms. Which of the following describes this finding?",
+      "answers": {
+        "A": "Cozen test",
+        "B": "Finkelstein test",
+        "C": "Froment sign",
+        "D": "Phalen test",
+        "E": "Tinel sign"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Cozen test is resisted wrist extension for tennis elbow.",
+        "B": "Finkelstein test stresses the first dorsal compartment tendons, not the median nerve.",
+        "C": "Froment sign tests adductor pollicis weakness from ulnar nerve palsy.",
+        "D": "Phalen test is held maximal wrist flexion for 1 minute, not tapping.",
+        "E": "Tinel sign is tapping over the carpal tunnel; tingling in the lateral 3 1/2 fingers is positive, compared with the uninvolved side."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-006",
+      "question": "A 40-year-old data-entry worker has 6 weeks of tingling in the thumb, index and middle fingers that wakes her from sleep. She has no thenar atrophy and normal thumb strength. Phalen's test is positive. Which of the following is the most appropriate initial management?",
+      "answers": {
+        "A": "Carpal tunnel release",
+        "B": "Corticosteroid injection",
+        "C": "Neutral-position wrist orthosis at night",
+        "D": "Oral prednisone taper",
+        "E": "Volar splint holding the wrist in full flexion"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Release is for extreme cases: failed conservative care, symptoms over 3 months, thenar atrophy or significant sensory loss.",
+        "B": "Injection is used when other interventions fail, not as the first step.",
+        "C": "A neutral wrist orthosis blocks the extremes of flexion and extension during sleep, which narrow the tunnel, and controls nocturnal pain.",
+        "D": "Systemic steroids are not part of first-line carpal tunnel management.",
+        "E": "Full flexion narrows the carpal tunnel and would worsen symptoms, as Phalen's test shows."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-007",
+      "question": "A 46-year-old plumber has 2 months of gradually worsening pain at the outer elbow. There is tenderness over and just distal to the lateral epicondyle, and resisted wrist extension with the elbow fully extended reproduces the pain. Inspection of the elbow is unremarkable. Which tendon is most likely involved?",
+      "answers": {
+        "A": "Anconeus",
+        "B": "Biceps brachii",
+        "C": "Brachioradialis",
+        "D": "Common flexor-pronator tendon origin",
+        "E": "Extensor carpi radialis brevis"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Anconeus assists elbow extension and is not the typical tendon in lateral epicondylitis.",
+        "B": "Biceps tendon problems cause anterior elbow pain with resisted supination or elbow flexion.",
+        "C": "Brachioradialis is an elbow flexor arising from the supracondylar ridge, not the usual site of tennis elbow.",
+        "D": "The common flexor tendon at the medial epicondyle is involved in medial, not lateral, elbow pain.",
+        "E": "Extensor carpi radialis brevis, part of the common extensor tendon, is the tendon most commonly involved in tennis elbow."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-008",
+      "question": "A 39-year-old carpenter develops lateral epicondylitis after a month of using a manual screwdriver for long hours. His physician explains that the most commonly involved tendon is especially vulnerable because of where it lies. Which mechanism best explains this vulnerability?",
+      "answers": {
+        "A": "Compression under the flexor retinaculum at the wrist",
+        "B": "Friction over the radial head with forearm rotation",
+        "C": "Ischemia from radial artery compression at the elbow",
+        "D": "Traction from repetitive forceful elbow flexion",
+        "E": "Valgus stress across the medial collateral ligament"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The flexor retinaculum roofs the carpal tunnel at the wrist, far from the lateral elbow.",
+        "B": "Extensor carpi radialis brevis lies superficial to the radial head, where supination and pronation create friction and overuse.",
+        "C": "Radial artery compression is not a mechanism of tennis elbow.",
+        "D": "Elbow flexion loads the flexors such as biceps and brachialis, not the common extensor origin.",
+        "E": "Valgus stress injures the medial elbow, not the lateral extensor origin."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-009",
+      "question": "A 50-year-old woman has had lateral elbow pain for 7 months despite activity modification and a Velcro-strap elbow brace. Resisted wrist extension and passive wrist flexion with the elbow extended both reproduce her pain. Which form of exercise is most likely to help her chronic symptoms?",
+      "answers": {
+        "A": "Active-assisted elbow range of motion",
+        "B": "Concentric wrist extensor curls",
+        "C": "Eccentric wrist extensor lowering",
+        "D": "Isometric grip squeezes",
+        "E": "Wrist flexor stretching"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Daily range of motion is part of acute tendonitis care to prevent loss of extensibility, not the key chronic treatment.",
+        "B": "Concentric (shortening) contraction has shown weaker effects than eccentric training.",
+        "C": "Heavy eccentric (lengthening) exercise of the involved wrist extensors, slowly lowering a dumbbell, is the key treatment for chronic tennis elbow.",
+        "D": "Isometric gripping is not the exercise the evidence favors for chronic lateral elbow tendinopathy.",
+        "E": "Stretching the wrist flexors does not load the injured extensor tendon."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-010",
+      "question": "A 37-year-old violinist has lateral elbow pain. While her elbow is extended, the examiner resists extension of her middle finger, which reproduces the pain at the lateral epicondyle. Which muscle does this maneuver selectively stress?",
+      "answers": {
+        "A": "Abductor pollicis longus",
+        "B": "Brachioradialis",
+        "C": "Extensor carpi ulnaris",
+        "D": "Extensor digitorum",
+        "E": "Supinator"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Abductor pollicis longus moves the thumb and is not tested by middle finger extension.",
+        "B": "Brachioradialis flexes the elbow and does not extend the fingers.",
+        "C": "Extensor carpi ulnaris extends and adducts the wrist, not the middle finger.",
+        "D": "Resisted third-digit extension (Maudsley's test) stresses the extensor digitorum, which can also be involved in tennis elbow.",
+        "E": "Supinator rotates the forearm and is not loaded by finger extension."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-011",
+      "question": "A 42-year-old woman who joined a cricket club 3 months ago is treated for acute lateral elbow tendonitis with ice massage, NSAIDs, daily range of motion and a cock-up splint. One week later her pain is slightly worse and now extends into the forearm and wrist. There is deep tenderness over the supinator, distal to the lateral epicondyle. Entrapment of which nerve best explains her symptoms?",
+      "answers": {
+        "A": "Anterior interosseous nerve",
+        "B": "Lateral cutaneous nerve of the forearm",
+        "C": "Median nerve at the pronator teres",
+        "D": "Posterior interosseous nerve",
+        "E": "Ulnar nerve at the cubital tunnel"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "The anterior interosseous nerve is a median branch on the flexor side of the forearm.",
+        "B": "The lateral cutaneous nerve of the forearm, the continuation of the musculocutaneous nerve, gives sensory symptoms over the lateral forearm and does not run in the supinator.",
+        "C": "Pronator teres compression causes median nerve symptoms in the hand, not lateral elbow pain.",
+        "D": "Radial tunnel syndrome is entrapment of the posterior interosseous nerve in the supinator and can mimic or accompany tennis elbow.",
+        "E": "Cubital tunnel compression gives medial elbow and little-finger symptoms."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-012",
+      "question": "A 45-year-old man has 3 days of lateral elbow pain after a weekend of pruning hedges. There is tenderness over the lateral epicondyle and pain with resisted wrist extension. He has not had any treatment. Which of the following is the most appropriate initial management?",
+      "answers": {
+        "A": "Corticosteroid injection",
+        "B": "Heavy eccentric wrist extensor loading",
+        "C": "Ice massage, rest and daily AROM",
+        "D": "Percutaneous needle tenotomy",
+        "E": "Surgical tenotomy"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Injection is reserved for when conservative care is ineffective, and its benefit is short-lived.",
+        "B": "Heavy eccentric loading is the key treatment for chronic, not acute, cases.",
+        "C": "Acute cases (3-5 days) are treated with rest, ice massage, NSAIDs, daily active range of motion and a cock-up splint if severe.",
+        "D": "Ultrasound-guided needle tenotomy is for refractory cases.",
+        "E": "Surgery is rarely needed for tennis elbow and never first-line."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-013",
+      "question": "A 49-year-old painter has anterolateral shoulder pain with overhead work. The examiner elevates his shoulder to 90 degrees and then rotates the arm medially, as shown, which reproduces his pain; the other side causes only a mild pinch. Pain with this maneuver arises because which part of the humerus moves under the coracoacromial arch?",
+      "image": {
+        "src": "images/common-upper-limb-msk-injuries/013.png",
+        "caption": "Provocative shoulder maneuver",
+        "credit": "Slides p. 41"
+      },
+      "answers": {
+        "A": "Coracoid process",
+        "B": "Glenoid rim",
+        "C": "Greater tubercle",
+        "D": "Lesser tubercle",
+        "E": "Surgical neck"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The coracoid process is part of the scapula and forms part of the arch itself.",
+        "B": "The glenoid rim is the scapular socket, not part of the humerus.",
+        "C": "In the Hawkins-Kennedy test, medial rotation brings the greater tubercle under the coracoacromial arch, narrowing the subacromial space and compressing the supraspinatus and bursa.",
+        "D": "The lesser tubercle lies anteriorly and does not pass under the arch in this maneuver.",
+        "E": "The surgical neck lies below the tubercles and does not approach the arch."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-014",
+      "question": "A 58-year-old man has 4 months of shoulder pain when reaching overhead. Exam shows a painful arc and positive Neer and Hawkins-Kennedy tests. Scapular motion is normal and there is no joint laxity. A radiograph shows a hooked acromion protruding into the subacromial space. Which of the following best classifies his impingement?",
+      "answers": {
+        "A": "Primary extrinsic impingement",
+        "B": "Primary intrinsic impingement",
+        "C": "Secondary impingement from glenohumeral instability",
+        "D": "Secondary impingement from scapular instability",
+        "E": "Stage 1 tendon impingement"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Acromion shape, especially a hooked (type III) acromion, and bony spurs are extrinsic causes of primary impingement, typical over age 40.",
+        "B": "Intrinsic causes are soft-tissue changes such as tendinopathy or a tight capsule, not bony shape.",
+        "C": "Glenohumeral instability causes secondary impingement in younger overhead athletes; he has no laxity.",
+        "D": "Scapular instability causes secondary impingement; his scapular motion is normal.",
+        "E": "Stage 1 is edema and hemorrhage of the tendon, a stage of tendon change, not a cause classification."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-015",
+      "question": "A 19-year-old college volleyball player has 6 weeks of shoulder pain when spiking. Exam shows scapular dyskinesis with weak shoulder girdle muscles, a painful arc and a positive empty can test. Radiographs show a flat acromion with no spurs. Which of the following is the most appropriate management?",
+      "answers": {
+        "A": "Arthroscopic acromioplasty",
+        "B": "Capsular shift",
+        "C": "Scapular stabilization physical therapy",
+        "D": "Subacromial subdeltoid steroid injection",
+        "E": "Ultrasound-guided barbotage and lavage"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Acromioplasty removes bursa and acromial osteophytes when conservative care fails; it does not correct scapular mechanics.",
+        "B": "Capsular shift treats shoulder instability from capsular laxity, which is not described.",
+        "C": "Secondary impingement in young overhead athletes comes from poor shoulder girdle muscle dynamics, so therapy to restore scapular stability is first-line.",
+        "D": "Steroid injection is for when conservative management is not effective.",
+        "E": "Barbotage and lavage treat calcific tendonitis, which the radiograph does not show."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-016",
+      "question": "A 47-year-old woman has shoulder pain when raising her arm to the side. Pain begins at about 60 degrees, eases above about 120 degrees, and is absent when the examiner moves her arm passively through the same range. Pain during the middle of the range is best explained by which of the following?",
+      "answers": {
+        "A": "Adhesion and contracture of the glenohumeral joint capsule",
+        "B": "Compression of the C5 nerve root in the foramen",
+        "C": "Degeneration of the acromioclavicular joint",
+        "D": "Greater tubercle approaching the coracoacromial arch",
+        "E": "Subluxation of the long head of the biceps tendon"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Capsular adhesion limits motion in all directions, including passive, rather than causing a midrange arc.",
+        "B": "Cervical root compression gives radiating arm pain that does not depend on the arc of shoulder motion.",
+        "C": "Acromioclavicular arthritis classically hurts at the top of the range, not in midrange.",
+        "D": "In midrange elevation the greater tubercle comes close to the coracoacromial arch, narrowing the subacromial space and causing the painful arc of impingement.",
+        "E": "Biceps subluxation causes anterior clicking with rotation, not a midrange arc on elevation."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-017",
+      "question": "A 34-year-old setter on a club volleyball team has 4 weeks of anterolateral shoulder pain that began after setting about 100 times in one practice. Three weeks of RICE, activity modification and NSAIDs have not helped, and he has quit the team. His radiograph is shown. Which of the following is the most appropriate next step?",
+      "image": {
+        "src": "images/common-upper-limb-msk-injuries/017.jpg",
+        "caption": "Shoulder radiograph",
+        "credit": "Slides p. 44"
+      },
+      "answers": {
+        "A": "Arthroscopic acromioplasty and bursectomy",
+        "B": "Capsular shift for instability",
+        "C": "Open rotator cuff tendon repair",
+        "D": "Sling immobilization for four weeks",
+        "E": "Ultrasound-guided barbotage and lavage"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Acromioplasty addresses bursa and bony spurs, and is a later option than a minimally invasive procedure for the deposit.",
+        "B": "Capsular shift is for shoulder instability.",
+        "C": "There is no evidence of a full-thickness tear needing repair.",
+        "D": "Immobilization risks stiffness and does not remove the deposit.",
+        "E": "The radiograph shows calcific tendonitis of the supraspinatus; after failed conservative care, ultrasound-guided barbotage and lavage removes the deposit, followed by physical therapy once pain improves."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-018",
+      "question": "A 56-year-old man has 1 year of shoulder impingement that has not improved with physical therapy, NSAIDs and an ultrasound-guided subacromial subdeltoid steroid injection. Imaging shows osteophytes on the undersurface of the acromion with a thickened subacromial bursa and no instability. Which surgical procedure is most appropriate?",
+      "answers": {
+        "A": "Arthroscopic acromioplasty",
+        "B": "Capsular shift",
+        "C": "Glenoid labral repair",
+        "D": "Reverse shoulder arthroplasty",
+        "E": "Ultrasound-guided barbotage"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Arthroscopic acromioplasty removes the subacromial bursa and osteophytes on the undersurface of the acromion, decompressing the subacromial space.",
+        "B": "Capsular shift removes or sutures a fold of capsule to treat instability, which he does not have.",
+        "C": "Labral repair treats labral tears with instability, not bony impingement.",
+        "D": "Arthroplasty replaces the joint for advanced arthritis or massive cuff disease, not for impingement from spurs.",
+        "E": "Barbotage treats calcific tendonitis, not bony spurs."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-019",
+      "question": "A 44-year-old house painter has 3 months of anterolateral shoulder pain with active overhead elevation. Inspection is unremarkable, passive elevation is painless, and there is a midrange painful arc. Palpation reveals tenderness just distal to the acromion. Which tendon is most likely affected?",
+      "answers": {
+        "A": "Biceps long head",
+        "B": "Infraspinatus",
+        "C": "Subscapularis",
+        "D": "Supraspinatus",
+        "E": "Teres minor"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "The long head of the biceps runs in the bicipital groove anteriorly; tenderness there is lower and more anterior.",
+        "B": "Infraspinatus can be involved when a full-thickness tear extends posteriorly, but it is not the usual site of impingement.",
+        "C": "Subscapularis inserts on the lesser tubercle anteriorly and is not the usual impinged tendon.",
+        "D": "The supraspinatus tendon is the most commonly impinged structure, with tenderness just distal to the acromion.",
+        "E": "Teres minor lies posteriorly and is involved only when a tear extends that far."
+      }
+    },
+    {
+      "id": "msk-common-upper-limb-msk-injuries-020",
+      "question": "A 52-year-old landscaper has 6 weeks of lateral elbow pain. The examiner extends the elbow, pronates the forearm and passively flexes the wrist, which reproduces pain at the lateral epicondyle. Which additional finding would most likely be present?",
+      "answers": {
+        "A": "Numbness of the lateral 3 1/2 fingers",
+        "B": "Pain with passive wrist extension",
+        "C": "Pain with resisted elbow flexion",
+        "D": "Pain with resisted wrist extension",
+        "E": "Visible swelling over the olecranon"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Numbness in the lateral 3 1/2 fingers points to median nerve compression at the carpal tunnel.",
+        "B": "Passive wrist extension shortens, rather than stresses, the common extensor tendon.",
+        "C": "Resisted elbow flexion loads the biceps and brachialis, not the wrist extensors.",
+        "D": "Resisted wrist extension (Cozen's test) reproduces tennis elbow pain because it loads the common extensor tendon.",
+        "E": "Inspection is usually unremarkable in tennis elbow; olecranon swelling suggests bursitis."
+      }
+    }
+  ]
+}
