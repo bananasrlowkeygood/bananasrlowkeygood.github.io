@@ -1,0 +1,517 @@
+{
+  "lecture": "Opioid Use Disorder",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-opioid-use-disorder-001",
+      "question": "A 52-year-old woman in Philadelphia describes her history of opioid use. She was first prescribed Oxycontin after a back injury in 2001, took more than prescribed, and over the next several years ran out of refills. Around 2010 she began buying heroin, which was pure and cheap in the city. Her first opioid exposure is most characteristic of which phase of the overdose crisis?",
+      "answers": {
+        "A": "Crack cocaine epidemic",
+        "B": "First wave: prescription opioids",
+        "C": "Fourth wave: fentanyl with stimulants",
+        "D": "Second wave: heroin",
+        "E": "Third wave: fentanyl"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The crack epidemic was a stimulant epidemic of earlier decades, cited in the lecture as a lesson in how a punitive response harmed communities of color, not as a phase of opioid exposure.",
+        "B": "Correct: the first wave, beginning in the early 2000s, was driven by prescription opioid painkillers (Vicodin, Percocet, Oxycontin) that are chemically similar to heroin and addictive.",
+        "C": "The fourth wave (from about 2015) is polysubstance overdose with fentanyl and stimulants, not a first exposure through a prescription.",
+        "D": "Her later switch to cheap, pure heroin around 2010 fits the second wave, but her first exposure was a prescription opioid.",
+        "E": "The third wave (from about 2013) is the rise of illicit synthetic fentanyl in the street supply, not prescribed Oxycontin."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-002",
+      "question": "A 28-year-old man who has used heroin daily for 6 years is found unresponsive in Kensington with pinpoint pupils and a respiratory rate of 4/min after using his usual amount of \"dope.\" He wakes after intranasal naloxone. He says his supply \"hasn't felt like heroin for years.\" Which substance has most likely replaced heroin in his supply and caused this overdose?",
+      "answers": {
+        "A": "Cocaine",
+        "B": "Fentanyl",
+        "C": "Methamphetamine",
+        "D": "Oxycodone",
+        "E": "Xylazine"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Cocaine is a stimulant; it does not cause opioid-type respiratory depression that reverses with naloxone.",
+        "B": "Correct: fentanyl, a synthetic opioid 50-100 times stronger than morphine, has supplanted heroin in Philadelphia's supply, so people now expect fentanyl rather than heroin; its potency makes a usual amount lethal.",
+        "C": "Methamphetamine is a stimulant and would not produce pinpoint pupils and apnea reversed by naloxone.",
+        "D": "Oxycodone is a prescription opioid of the first wave; it is not what replaced heroin in the street 'dope' supply.",
+        "E": "Xylazine is a veterinary tranquilizer added to fentanyl; it causes sedation that naloxone does not reverse, and it did not replace the opioid in dope."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-003",
+      "question": "A 41-year-old man is brought to the emergency department after a nonfatal overdose. He received naloxone in the field. He tells the team he buys fentanyl and methamphetamine separately and uses them together on purpose. His urine drug screen is shown. According to the lecture, which explanation accounts for most overdoses with this toxicology pattern today?",
+      "table": [
+        [
+          "Urine drug screen",
+          "Result"
+        ],
+        [
+          "Fentanyl",
+          "Positive"
+        ],
+        [
+          "Methamphetamine",
+          "Positive"
+        ],
+        [
+          "Opiates (morphine/heroin)",
+          "Negative"
+        ],
+        [
+          "Benzodiazepines",
+          "Negative"
+        ]
+      ],
+      "answers": {
+        "A": "Accidental fentanyl contamination of stimulants",
+        "B": "Counterfeit prescription pills containing fentanyl",
+        "C": "Intentional co-use of opioid and stimulant",
+        "D": "Medetomidine replacing xylazine in dope",
+        "E": "Xylazine adulteration of the fentanyl supply"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The lecture describes only some clusters of unintentional overdoses from fentanyl in the stimulant supply; most co-use is intentional.",
+        "B": "Counterfeit pills are a real source of fentanyl, but they do not explain the combined fentanyl and stimulant pattern of the fourth wave.",
+        "C": "Correct: the fourth wave is polysubstance overdose, an opioid overdose with a stimulant present, and this is almost certainly intentional co-use.",
+        "D": "Medetomidine replacing xylazine is a change in the tranquilizer adulterant, not an explanation for stimulant co-involvement.",
+        "E": "Xylazine adulterates fentanyl, but it is a tranquilizer, not a stimulant, so it does not explain methamphetamine in the screen."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-004",
+      "question": "A 35-year-old public health resident reviews national data showing that US overdose deaths, after peaking at more than 30 per 100,000, fell sharply in 2024-2025 to about 180 per day. She is asked to summarize the leading theories for this decline. Which factor is one of them?",
+      "table": [
+        [
+          "Year",
+          "US overdose deaths per 100,000"
+        ],
+        [
+          "2022",
+          "about 32"
+        ],
+        [
+          "2023",
+          "about 31"
+        ],
+        [
+          "2024",
+          "about 22"
+        ],
+        [
+          "2025",
+          "about 20"
+        ]
+      ],
+      "answers": {
+        "A": "A less potent drug supply",
+        "B": "A return to pure, cheap heroin",
+        "C": "A shift from smoking to injecting",
+        "D": "Fewer people using stimulants",
+        "E": "Reduced naloxone distribution"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct: a less potent supply is one of the driving theories for the decline, along with behavior change, naloxone and harm reduction, and greater access to treatment.",
+        "B": "Pure, cheap heroin characterized the second wave in Philadelphia; a return to heroin is not one of the theories for the recent decline.",
+        "C": "The theory runs the other way: behavior change from injecting to smoking is thought to contribute to the decline.",
+        "D": "Stimulant involvement has risen, not fallen; most overdoses now involve an opioid with a stimulant present.",
+        "E": "Increased, not reduced, naloxone distribution and other harm reduction measures are among the theories for the decline."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-005",
+      "question": "A 45-year-old city council member notes that stimulant-involved overdose deaths in Philadelphia are rising, particularly among non-Hispanic Black and Hispanic residents. She proposes increasing arrests and incarceration for drug possession in the most affected neighborhoods. The lecture warns that this response would repeat the mistakes of which earlier drug epidemic?",
+      "answers": {
+        "A": "Crack epidemic",
+        "B": "Fentanyl wave",
+        "C": "Heroin wave",
+        "D": "HIV epidemic",
+        "E": "Prescription opioid wave"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct: the crack epidemic was addressed in a more punitive, less public health way that disproportionately harmed communities of color, and the lecture says the same mistake must not be made twice.",
+        "B": "The fentanyl wave is part of the current crisis, not an earlier epidemic whose punitive handling is held up as a mistake.",
+        "C": "The heroin wave (around 2010) is the second wave of the current opioid crisis, not the earlier punitive response the lecture contrasts.",
+        "D": "HIV among people who inject drugs was addressed with syringe exchange, a public health success, not a punitive approach.",
+        "E": "The prescription opioid wave is the first wave of the current crisis; the lecture's cautionary example of a punitive response is the crack epidemic."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-006",
+      "question": "A 38-year-old woman who uses \"dope\" in Philadelphia comes to clinic with the forearm lesions shown. She says she smokes her drugs and does not inject. She also reports heavy sedation after using and that she has \"passed out on the train platform.\" Which adulterant in her supply is most likely responsible for these lesions?",
+      "image": {
+        "src": "images/opioid-use-disorder/006.jpg",
+        "caption": "Forearm of the patient",
+        "credit": "Slides p. 36"
+      },
+      "answers": {
+        "A": "Cocaine",
+        "B": "Fentanyl",
+        "C": "Medetomidine",
+        "D": "Methamphetamine",
+        "E": "Xylazine"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Cocaine is a stimulant; the lecture does not link it to these chronic necrotic wounds or to profound sedation.",
+        "B": "Fentanyl causes respiratory depression and overdose; the wounds come from the tranquilizer added to it.",
+        "C": "Medetomidine is the newer veterinary tranquilizer whose main concern is severe, hard-to-manage withdrawal, not these wounds.",
+        "D": "Methamphetamine is a stimulant and would not explain heavy sedation; the lecture does not link it to these wounds.",
+        "E": "Correct: xylazine, a veterinary tranquilizer in fentanyl, causes wounds even in people who do not inject, plus sedation, withdrawal and a confusing overdose response."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-007",
+      "question": "A 33-year-old man who uses fentanyl containing \"tranq\" is admitted for wound care. On hospital day 2, despite receiving opioid treatment, he describes feeling sick \"around the clock\" and says rehab programs cannot find anything to help, and that it takes 2 to 4 weeks to get off tranq. Which of the four concerns about xylazine adulteration does his account illustrate?",
+      "answers": {
+        "A": "Hepatitis C transmission",
+        "B": "Overdose response",
+        "C": "Sedation",
+        "D": "Withdrawal",
+        "E": "Wounds"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Hepatitis C transmission comes from a lack of sterile syringes; it is not one of the four xylazine concerns.",
+        "B": "The overdose-response concern is that xylazine sedation is mistaken for opioid overdose and naloxone does not reverse it; his account is about withdrawal.",
+        "C": "Sedation describes passing out, being robbed and falling after use, not prolonged sickness when stopping.",
+        "D": "Correct: xylazine withdrawal is described as one of the worst detoxes, hard to treat and lasting 2 to 4 weeks; the four concerns are wounds, sedation, withdrawal and overdose response.",
+        "E": "Wounds are a separate xylazine concern; his complaint is a sickness that persists despite opioid treatment."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-008",
+      "question": "A 47-year-old man is found slumped on a bench after using fentanyl adulterated with xylazine. He is breathing at 14/min, his oxygen saturation is 96% on room air, and he responds to his name with slurred but coherent words. Bystanders have already given two doses of naloxone without waking him and are about to give a third. Which statement best explains this situation?",
+      "answers": {
+        "A": "Naloxone has a shorter duration than fentanyl",
+        "B": "Xylazine blocks naloxone at opioid receptors",
+        "C": "Xylazine increases the potency of fentanyl",
+        "D": "Xylazine sedation is not an opioid effect",
+        "E": "Xylazine triggers false-positive test strips"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Naloxone's short duration explains re-sedation after initial reversal, not failure to wake a patient who is breathing adequately.",
+        "B": "Xylazine does not block naloxone at opioid receptors; it causes sedation through a separate, non-opioid mechanism.",
+        "C": "The lecture does not say xylazine makes fentanyl more potent; the problem is that its own sedation is mistaken for overdose.",
+        "D": "Correct: xylazine is an alpha-2 agonist tranquilizer, so its sedation does not respond to naloxone and makes it hard to tell whether someone is overdosing; a person still breathing and coherent does not need more naloxone.",
+        "E": "Fentanyl test strips detect fentanyl, and test-strip results have no bearing on whether this patient needs more naloxone."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-009",
+      "question": "A 36-year-old woman who uses \"dope\" in Philadelphia in 2026 is brought to the emergency department about 24 hours after her last use. She has been vomiting without stopping, is drenched in sweat, and is drowsy and slow to respond. Her vital signs are shown. Her drug supply is described locally as \"demon\" or \"trippy dope.\" Withdrawal from which adulterant best explains this presentation?",
+      "table": [
+        [
+          "Vital sign",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Blood pressure",
+          "212/124 mm Hg",
+          "<120/80 mm Hg"
+        ],
+        [
+          "Heart rate",
+          "128/min",
+          "60-100/min"
+        ],
+        [
+          "Temperature",
+          "37.4 C",
+          "36.5-37.5 C"
+        ],
+        [
+          "Respiratory rate",
+          "20/min",
+          "12-20/min"
+        ]
+      ],
+      "answers": {
+        "A": "Cocaine",
+        "B": "Fentanyl",
+        "C": "Medetomidine",
+        "D": "Methamphetamine",
+        "E": "Xylazine"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Cocaine is a stimulant; its withdrawal is not described in the lecture as causing intractable vomiting with hypertensive emergency.",
+        "B": "Opioid withdrawal can cause vomiting and sweating, but hypertensive emergency with hypoactive encephalopathy points to the newer tranquilizer adulterant.",
+        "C": "Correct: medetomidine, in about 85% of Philadelphia dope by 2026, causes severe withdrawal with intractable vomiting, excessive sweating, hypertensive emergency, hypoactive encephalopathy and tachycardia, needing higher levels of care.",
+        "D": "Methamphetamine is a stimulant and is not linked in the lecture to this withdrawal syndrome or to the 'demon' supply.",
+        "E": "Xylazine withdrawal is prolonged and hard to treat, but it has been largely replaced by medetomidine, the adulterant described with hypertensive emergency and encephalopathy."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-010",
+      "question": "A 31-year-old epidemiologist reviews Pennsylvania drug-checking data from 2023 to 2025. Xylazine was found in nearly all fentanyl samples until it was scheduled as a controlled substance. Over the following months, xylazine positivity fell sharply while a different alpha-2 agonist, medetomidine, rose to be present in most samples. Which concept presented in the lecture best describes this pattern?",
+      "answers": {
+        "A": "Harm reduction",
+        "B": "Intentional polysubstance co-use",
+        "C": "Iron law of prohibition",
+        "D": "Tip of the iceberg",
+        "E": "Words matter"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Harm reduction refers to interventions such as naloxone, syringe exchange and overdose prevention sites, not to replacement of one adulterant by another.",
+        "B": "Intentional polysubstance co-use describes intentional use of fentanyl with stimulants, the fourth wave, not substitution of one adulterant for another.",
+        "C": "Correct: the lecture uses the iron law of prohibition to describe how restricting one substance (xylazine) is followed by a new agent (medetomidine) taking its place in the supply.",
+        "D": "The 'tip of the iceberg' describes nonfatal harms (neonatal abstinence syndrome, nonfatal overdoses) beneath the count of deaths.",
+        "E": "'Words matter' refers to using non-stigmatizing, person-first language, not to changes in the drug supply."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-011",
+      "question": "A 30-year-old man who has injected drugs for 10 years asks a medical student why HIV became much less common among people who inject drugs in Philadelphia. The student shows him city surveillance data on new HIV diagnoses in this group, summarized below. Which intervention, begun in the city in 1992, is credited with this change?",
+      "table": [
+        [
+          "Year",
+          "New HIV diagnoses in people who inject drugs, Philadelphia"
+        ],
+        [
+          "1992",
+          "819"
+        ],
+        [
+          "2000",
+          "about 300"
+        ],
+        [
+          "2010",
+          "about 80"
+        ],
+        [
+          "2015",
+          "27"
+        ]
+      ],
+      "answers": {
+        "A": "Drug take-back programs",
+        "B": "Fentanyl test strips",
+        "C": "Naloxone distribution",
+        "D": "Person-first language",
+        "E": "Syringe exchange"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Take-back programs remove unused prescription medications from homes; they do not affect injection-related HIV transmission.",
+        "B": "Fentanyl test strips alert people to fentanyl in their drugs; they were not available in 1992 and do not prevent HIV transmission.",
+        "C": "Naloxone reverses opioid overdose and prevents death, but it does not prevent HIV transmission.",
+        "D": "Non-stigmatizing language improves care, but it is not the intervention credited with the fall in HIV among people who inject drugs.",
+        "E": "Correct: syringe exchange, opened in Philadelphia in 1992, reduced new HIV diagnoses among people who inject drugs by more than 95%, because access to sterile syringes is key to preventing transmission."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-012",
+      "question": "A 26-year-old woman who injects fentanyl reports that over the past year she has used a new, sterile syringe only \"about half the time.\" She has fatigue and dark urine. Her laboratory results are shown. Which intervention would most directly have prevented this infection?",
+      "table": [
+        [
+          "Test",
+          "Result",
+          "Reference"
+        ],
+        [
+          "ALT",
+          "612 U/L",
+          "7-56 U/L"
+        ],
+        [
+          "Anti-HCV antibody",
+          "Positive",
+          "Negative"
+        ],
+        [
+          "HCV RNA",
+          "Detected",
+          "Not detected"
+        ],
+        [
+          "HIV-1/2 Ag/Ab",
+          "Negative",
+          "Negative"
+        ],
+        [
+          "HBsAg",
+          "Negative",
+          "Negative"
+        ]
+      ],
+      "answers": {
+        "A": "Access to sterile syringes",
+        "B": "Carrying naloxone",
+        "C": "Drug take-back programs",
+        "D": "Fentanyl test strips",
+        "E": "Reducing opioid overprescribing"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct: a lack of sterile syringes contributes to hepatitis C transmission, and sterile syringe use in Philadelphia declined from 2012 to 2018; reliable access to sterile syringes prevents this.",
+        "B": "Naloxone prevents death from opioid overdose; it does nothing to prevent blood-borne infection from shared syringes.",
+        "C": "Take-back programs dispose of unused prescription medications; they do not address injection equipment.",
+        "D": "Fentanyl test strips detect fentanyl in a drug sample; they do not reduce transmission of hepatitis C.",
+        "E": "Reducing overprescribing lowers the number of people who develop opioid use disorder, but it does not directly prevent infection in someone already injecting."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-013",
+      "question": "A term newborn is evaluated at 48 hours of life for irritability, tremor and poor feeding. The 27-year-old mother used fentanyl throughout pregnancy. The team determines that the baby was born with physical dependency on the substance. The lecture cites this condition, along with nonfatal overdoses seen by health systems, as evidence that fatal overdoses are only the tip of the iceberg. Which condition does this newborn most likely have?",
+      "answers": {
+        "A": "Fetal alcohol syndrome",
+        "B": "Neonatal abstinence syndrome",
+        "C": "Neonatal hypoglycemia",
+        "D": "Neonatal opioid overdose",
+        "E": "Neonatal sepsis"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Fetal alcohol syndrome results from prenatal alcohol exposure and is a pattern of birth defects, not physical dependency on an opioid.",
+        "B": "Correct: neonatal abstinence syndrome is when a baby is born with physical dependency on a substance; it is one of the harms beneath the 'tip of the iceberg' of fatal overdoses.",
+        "C": "Neonatal hypoglycemia can cause jitteriness and poor feeding, but it is not physical dependency on a substance used in pregnancy.",
+        "D": "Overdose would cause sedation and respiratory depression, not irritability and tremor from dependency.",
+        "E": "Sepsis can cause irritability and poor feeding, but the history of fentanyl use and physical dependency points to abstinence syndrome."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-014",
+      "question": "A 24-year-old woman who uses cocaine is worried that her supply may contain fentanyl. At a harm reduction program she dissolves a small amount of her cocaine in water and dips a fentanyl test strip into it. After the liquid is drawn up the strip, exactly one red line appears in the test area. What is the correct interpretation of this result?",
+      "answers": {
+        "A": "Fentanyl is absent",
+        "B": "Fentanyl is present",
+        "C": "Medetomidine is present",
+        "D": "The test is invalid",
+        "E": "Xylazine is present"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Two red lines mean the sample is negative for fentanyl; a single line is the positive result.",
+        "B": "Correct: on these strips one red line means positive for fentanyl and two red lines mean negative; the strips, designed for urine drug testing, help inform and alert people to fentanyl in their drugs.",
+        "C": "Fentanyl test strips detect fentanyl only; they cannot detect medetomidine.",
+        "D": "The strip produced a readable result; one line is the defined positive result, not an invalid test.",
+        "E": "Fentanyl test strips detect fentanyl only; they do not identify xylazine."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-015",
+      "question": "A 50-year-old city health commissioner is weighing whether to open an overdose prevention site, a place where people who use drugs can use pre-obtained drugs under medical supervision and be referred to treatment. Opponents argue the site will worsen problems in the neighborhood. Based on years of research on existing sites, which outcome is expected?",
+      "answers": {
+        "A": "Increased discarded syringes",
+        "B": "Increased HIV and hepatitis C",
+        "C": "Increased public drug use",
+        "D": "Increased skin infections",
+        "E": "Increased treatment rates"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Research on overdose prevention sites shows fewer, not more, discarded syringes.",
+        "B": "Overdose prevention sites reduce HIV, hepatitis C and skin infections.",
+        "C": "Overdose prevention sites reduce public drug use.",
+        "D": "Overdose prevention sites reduce skin infections along with HIV and hepatitis C.",
+        "E": "Correct: overdose prevention sites save lives, reduce HIV, hepatitis C, skin infections, public drug use and discarded syringes, and increase treatment rates because staff engage people and refer them into treatment."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-016",
+      "question": "A 60-year-old man returns to orthopedic clinic 6 weeks after a knee replacement. His pain is well controlled with acetaminophen, and he still has 30 tablets of the oxycodone he was prescribed at discharge. He asks what he should do with the remaining tablets. Which advice best reflects the lecture?",
+      "answers": {
+        "A": "Bring them to a drug take-back site",
+        "B": "Give them to a relative with pain",
+        "C": "Keep them for a future injury",
+        "D": "Request a refill to keep on hand",
+        "E": "Store them in the medicine cabinet"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct: drug take-back programs, including the DEA's twice-yearly National Take Back Day, dispose of unused medications, including controlled substances, and should complement reducing prescribing up front.",
+        "B": "Sharing leftover prescription opioids is how unused pills reach people they were not prescribed for; disposal is advised.",
+        "C": "Keeping unused opioids at home leaves them available for misuse; most surgical patients have pills left over and should dispose of them.",
+        "D": "Requesting more opioids worsens overprescribing, which the lecture says providers still do despite corrections.",
+        "E": "Leftover opioids stored at home remain available for misuse; the lecture advises disposal through take-back programs."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-017",
+      "question": "A 44-year-old county health director has funding for one new program. Her goal is to reduce the number of people who develop an opioid use disorder in the first place, rather than to treat existing disorders or prevent deaths. Which public health approach most directly serves this goal?",
+      "answers": {
+        "A": "Expanding naloxone distribution",
+        "B": "Expanding syringe exchange",
+        "C": "Increasing treatment in primary care",
+        "D": "Opening overdose prevention sites",
+        "E": "Reducing opioid overprescribing"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Naloxone prevents fatal overdose in people who already use opioids; it does not prevent new cases of opioid use disorder.",
+        "B": "Syringe exchange prevents HIV and hepatitis C transmission among people already injecting drugs.",
+        "C": "Increasing treatment helps people with an existing substance use disorder; it does not prevent the disorder from developing.",
+        "D": "Overdose prevention sites serve people who already use drugs, preventing deaths and linking them to treatment.",
+        "E": "Correct: reducing overprescribing of opioids reduces the number of people who develop an opioid use disorder, one of the three public health approaches alongside more treatment and more naloxone."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-018",
+      "question": "A 19-year-old college student tells the student health nurse that her roommate uses pills bought from a friend, which she suspects contain fentanyl. She is afraid he will stop breathing one night before help arrives. Which action can she take that would most directly prevent his death if he overdoses?",
+      "answers": {
+        "A": "Bring his pills to a take-back site",
+        "B": "Get trained in and carry naloxone",
+        "C": "Have him test pills with test strips",
+        "D": "Refer him to a syringe exchange",
+        "E": "Use person-first language with him"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Take-back programs remove unused prescription drugs from circulation but do not help during an overdose that is already happening.",
+        "B": "Correct: naloxone reverses opioid overdose and prevents death; the lecture urges everyone to get trained in using it and to carry it, and it can be obtained from pharmacies.",
+        "C": "Fentanyl test strips inform and alert people about fentanyl before use, but they cannot reverse an overdose once it occurs.",
+        "D": "Syringe exchange prevents HIV and hepatitis C among people who inject; it does not reverse an overdose.",
+        "E": "Person-first language reduces stigma and improves care, but it does not prevent death during an overdose."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-019",
+      "question": "A 26-year-old medical student presents a patient on rounds: \"This is a 45-year-old former addict who had a dirty urine test today and has relapsed.\" The attending asks the student to restate the sentence using the language recommended by the National Institute on Drug Abuse. Which restatement is most appropriate?",
+      "answers": {
+        "A": "A former addict who had a positive test and a recurrence",
+        "B": "A person in recovery who had a dirty test and relapsed",
+        "C": "A person in recovery with a positive test and return to use",
+        "D": "A recovering drug abuser with a positive test and recurrence",
+        "E": "An ex-user with a clean test history who has relapsed"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "'Former addict' is a stigmatizing label; the recommended term is 'person in recovery.'",
+        "B": "'Dirty test' and 'relapse' are stigmatizing; use 'positive test' and 'return to use' or 'recurrence.'",
+        "C": "Correct: NIDA recommends 'person in recovery' instead of 'former addict,' 'positive test' instead of 'dirty test,' and 'return to use' or 'recurrence' instead of 'relapse.'",
+        "D": "'Drug abuser' and 'drug abuse' are stigmatizing; the recommended terms are 'substance use disorder' or 'drug use/misuse.'",
+        "E": "'User,' 'clean test' and 'relapse' are all terms that NIDA recommends replacing."
+      }
+    },
+    {
+      "id": "msk-opioid-use-disorder-020",
+      "question": "In a study, 516 clinicians attending a mental health conference read a short vignette about a man using drugs and alcohol. Half of the vignettes called him a \"substance abuser\" and half called him a \"person with substance use disorder\"; no other information differed. A 32-year-old resident is asked what the study showed. Which finding was reported?",
+      "answers": {
+        "A": "Both labels produced identical ratings",
+        "B": "Only nonclinicians were influenced by the label",
+        "C": "The 'abuser' was rated as deserving punishment",
+        "D": "The 'abuser' was seen as having a medical problem",
+        "E": "The 'person with SUD' was rated as more violent"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The labels did not produce identical ratings; the single word change shifted clinicians' judgments.",
+        "B": "The participants were clinicians, and they were influenced by the label, which is the point of the study.",
+        "C": "Correct: the 'substance abuser' was judged more likely to have a moral rather than medical problem, to be able to self-regulate, to be violent, to deserve punishment and to be personally culpable.",
+        "D": "The reverse was found: the 'substance abuser' was more likely to be seen as having a moral problem, not a medical one.",
+        "E": "The reverse was found: the 'substance abuser' was rated as more likely to be violent."
+      }
+    }
+  ]
+}
