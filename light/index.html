@@ -324,7 +324,7 @@
     {
       const SDK = "https://www.gstatic.com/firebasejs/10.12.2/";
       const [{ initializeApp }, A, F] = await Promise.all(["app", "auth", "firestore"].map(n => import(`${SDK}firebase-${n}.js`)));
-      const app = initializeApp({ apiKey: "AIzaSyABQzFqUc6Tks7byrwVrlAs-FUvuCK2_R0", authDomain: "bananasrlowkeygood.firebaseapp.com", projectId: "bananasrlowkeygood", appId: "1:708050063829:web:eb417cd3bdacb6df46ad5c" });
+      const app = initializeApp({ apiKey: "AIzaSyABQzFqUc6Tks7byrwVrlAs-FUvuCK2_R0", authDomain: "bananasrlowkeygood.github.io", projectId: "bananasrlowkeygood", appId: "1:708050063829:web:eb417cd3bdacb6df46ad5c" });
       const auth = A.getAuth(app);
       const db = F.getFirestore(app);
       const ref = F.doc(db, "light", DOC);

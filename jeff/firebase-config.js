@@ -7,7 +7,7 @@
  */
 window.FIREBASE_CONFIG = {
 	apiKey: "AIzaSyABQzFqUc6Tks7byrwVrlAs-FUvuCK2_R0",
-	authDomain: "bananasrlowkeygood.firebaseapp.com",
+	authDomain: "bananasrlowkeygood.github.io",
 	projectId: "bananasrlowkeygood",
 	storageBucket: "bananasrlowkeygood.firebasestorage.app",
 	messagingSenderId: "708050063829",
