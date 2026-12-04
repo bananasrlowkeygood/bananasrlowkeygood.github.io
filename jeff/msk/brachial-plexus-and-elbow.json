@@ -1,0 +1,475 @@
+{
+  "lecture": "Brachial Plexus and Elbow",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-brachial-plexus-and-elbow-001",
+      "question": "A 24-year-old man is thrown from his motorcycle and lands on his shoulder, forcing his head away from it. He cannot lift his arm away from his side or rotate it externally, and elbow flexion is weak. Hand grip and finger movements are normal. The rhomboids and serratus anterior are normal on testing. Which part of the brachial plexus is most likely injured?",
+      "table": [
+        [
+          "Movement",
+          "Strength (0-5)"
+        ],
+        [
+          "Shoulder abduction",
+          "1/5"
+        ],
+        [
+          "Shoulder external rotation",
+          "2/5"
+        ],
+        [
+          "Elbow flexion",
+          "3/5"
+        ],
+        [
+          "Finger flexion and abduction",
+          "5/5"
+        ],
+        [
+          "Scapular retraction (rhomboids)",
+          "5/5"
+        ]
+      ],
+      "answers": {
+        "A": "Lateral cord",
+        "B": "Lower trunk",
+        "C": "Medial cord",
+        "D": "Posterior cord",
+        "E": "Upper trunk"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "A lateral cord injury would weaken the musculocutaneous nerve and pectoralis major (lateral pectoral nerve) but spare the suprascapular and axillary nerves, so abduction and external rotation would be preserved.",
+        "B": "The lower trunk (C8-T1) supplies distal muscles of the hand, which are normal here.",
+        "C": "The medial cord gives the ulnar nerve, part of the median nerve and the medial pectoral and medial cutaneous nerves; it does not explain loss of shoulder abduction and external rotation.",
+        "D": "A posterior cord injury would weaken the deltoid and teres minor but also elbow and wrist extension, and it would spare the suprascapular nerve and elbow flexion.",
+        "E": "The upper trunk (C5-C6) gives off the suprascapular nerve (supraspinatus, infraspinatus) and carries C5-C6 fibres to the axillary and musculocutaneous nerves; intact rhomboids and serratus anterior show the roots proximal to the trunk are spared."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-002",
+      "question": "A 31-year-old woman has weakness after a neck injury. MRI shows a lesion involving the C5 ventral ramus before it joins C6. On examination, shoulder abduction and elbow flexion are weak. Weakness of which additional muscle would best confirm that the lesion is proximal to the formation of the upper trunk?",
+      "answers": {
+        "A": "Biceps brachii",
+        "B": "Deltoid",
+        "C": "Infraspinatus",
+        "D": "Rhomboid major",
+        "E": "Supraspinatus"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Biceps brachii is supplied by the musculocutaneous nerve, which carries C5 fibres through the upper trunk, so it is weak with either a root or a trunk lesion.",
+        "B": "The deltoid (axillary nerve) receives C5 fibres through the upper trunk and posterior cord, so its weakness does not localize the lesion to the root.",
+        "C": "Infraspinatus is supplied by the suprascapular nerve from the upper trunk, so it is weak with either a root or an upper trunk lesion.",
+        "D": "The dorsal scapular nerve branches directly from the C5 ventral ramus before the trunk forms and supplies the rhomboids and levator scapulae, so rhomboid weakness places the lesion at the root.",
+        "E": "Supraspinatus is supplied by the suprascapular nerve from the upper trunk, so it cannot separate a root lesion from a trunk lesion."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-003",
+      "question": "A 52-year-old woman undergoes a mastectomy. During dissection the surgeon divides a nerve that pierces the pectoralis minor muscle. Postoperatively, both pectoralis major and pectoralis minor show denervation on electromyography. From which part of the brachial plexus did the divided nerve arise?",
+      "answers": {
+        "A": "Lateral cord",
+        "B": "Lower trunk",
+        "C": "Medial cord",
+        "D": "Posterior cord",
+        "E": "Upper trunk"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The lateral cord's only collateral branch is the lateral pectoral nerve, which supplies pectoralis major alone and does not pierce pectoralis minor.",
+        "B": "No collateral branches arise from the lower trunk; both trunk branches (suprascapular nerve and nerve to subclavius) come from the upper trunk.",
+        "C": "The medial pectoral nerve (C8-T1), the most proximal branch of the medial cord, pierces pectoralis minor and supplies both pectoralis minor and major.",
+        "D": "The posterior cord gives the upper subscapular, thoracodorsal and lower subscapular nerves, which supply the posterior wall of the axilla, not the pectoral muscles.",
+        "E": "The upper trunk gives the suprascapular nerve and nerve to subclavius, neither of which supplies the pectoral muscles."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-004",
+      "question": "A 60-year-old man has an axillary lymph node dissection along the posterior wall of the axilla. Afterward he has difficulty pulling his arm down and backward, as when climbing a rope, and the lower border of the posterior axillary fold is flattened. Shoulder abduction and elbow extension are normal. Which nerve was most likely injured?",
+      "answers": {
+        "A": "Axillary nerve",
+        "B": "Long thoracic nerve",
+        "C": "Lower subscapular nerve",
+        "D": "Thoracodorsal nerve",
+        "E": "Upper subscapular nerve"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Axillary nerve injury weakens the deltoid and teres minor, so shoulder abduction would be impaired.",
+        "B": "The long thoracic nerve supplies serratus anterior, which protracts and stabilizes the scapula rather than extending and adducting the arm.",
+        "C": "The lower subscapular nerve supplies subscapularis and teres major; it would not flatten the latissimus dorsi in the posterior axillary fold.",
+        "D": "The thoracodorsal (middle subscapular) nerve, C6-C8 from the posterior cord, supplies latissimus dorsi, which extends and adducts the arm.",
+        "E": "The upper subscapular nerve supplies only subscapularis, a medial rotator of the arm."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-005",
+      "question": "A 45-year-old man has used poorly fitted axillary crutches for several weeks. He now has weakness of shoulder abduction, arm adduction and extension, elbow extension, and wrist extension. Elbow flexion and grip strength are normal. Which part of the brachial plexus is most likely compressed?",
+      "table": [
+        [
+          "Movement",
+          "Strength (0-5)"
+        ],
+        [
+          "Shoulder abduction",
+          "3/5"
+        ],
+        [
+          "Arm adduction and extension",
+          "3/5"
+        ],
+        [
+          "Elbow extension",
+          "2/5"
+        ],
+        [
+          "Wrist extension",
+          "2/5"
+        ],
+        [
+          "Elbow flexion",
+          "5/5"
+        ],
+        [
+          "Grip",
+          "5/5"
+        ]
+      ],
+      "answers": {
+        "A": "Lateral cord",
+        "B": "Lower trunk",
+        "C": "Medial cord",
+        "D": "Posterior cord",
+        "E": "Upper trunk"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "A lateral cord lesion would weaken elbow flexion (musculocutaneous nerve), which is normal here.",
+        "B": "A lower trunk lesion (C8-T1) would mainly weaken the intrinsic hand muscles and grip.",
+        "C": "A medial cord lesion would weaken ulnar-supplied hand muscles and grip, not extension or abduction.",
+        "D": "The posterior cord gives the axillary nerve (deltoid), radial nerve (all extensors of elbow and wrist) and thoracodorsal and subscapular nerves (latissimus dorsi, teres major), matching every deficit.",
+        "E": "An upper trunk lesion would weaken elbow flexion and external rotation but not wrist extension or latissimus dorsi."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-006",
+      "question": "A 48-year-old woman undergoes surgery in the axilla, during which a vessel running along the lateral chest wall to the serratus anterior is ligated together with a closely accompanying nerve. Weeks later, the medial border of her scapula lifts away from the chest wall when she pushes against a wall. The accompanying nerve arises from which spinal levels?",
+      "answers": {
+        "A": "C5 only",
+        "B": "C5-C6 via the upper trunk",
+        "C": "C5-C7 ventral rami",
+        "D": "C6-C8 via the posterior cord",
+        "E": "C8-T1 via the medial cord"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "C5 alone gives rise to the dorsal scapular nerve, which supplies the rhomboids and levator scapulae, not serratus anterior.",
+        "B": "The upper trunk (C5-C6) gives the suprascapular nerve to supraspinatus and infraspinatus.",
+        "C": "The long thoracic nerve arises directly from the C5-C7 ventral rami, runs with the lateral thoracic artery, and supplies serratus anterior.",
+        "D": "C6-C8 from the posterior cord forms the thoracodorsal nerve to latissimus dorsi.",
+        "E": "C8-T1 from the medial cord forms the medial pectoral and medial cutaneous nerves."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-007",
+      "question": "A 27-year-old man sustains a stab wound high in the axilla that injures the nerve piercing the coracobrachialis. On examination, elbow flexion and forearm supination are markedly weak. Where would a sensory deficit most likely be found?",
+      "answers": {
+        "A": "Dorsum of the lateral hand",
+        "B": "Lateral forearm",
+        "C": "Lateral shoulder",
+        "D": "Medial arm",
+        "E": "Medial forearm"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Dorsum of the lateral three-and-a-half digits is radial nerve territory.",
+        "B": "The musculocutaneous nerve continues as the lateral antebrachial cutaneous nerve, which supplies the skin of the lateral forearm.",
+        "C": "Skin over the lateral shoulder is supplied by the axillary nerve.",
+        "D": "The medial arm is supplied by the medial brachial cutaneous nerve from the medial cord.",
+        "E": "The medial forearm is supplied by the medial antebrachial cutaneous nerve from the medial cord."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-008",
+      "question": "A 34-year-old man has a knife wound to the medial side of the mid-arm with brisk bleeding from the brachial artery, which is repaired. He then notices numbness over the lateral palm and the palmar surface of the thumb, index, middle and half of the ring finger. Which nerve that travels with the brachial artery in the arm was most likely injured?",
+      "answers": {
+        "A": "Medial antebrachial cutaneous nerve",
+        "B": "Median nerve",
+        "C": "Musculocutaneous nerve",
+        "D": "Radial nerve",
+        "E": "Ulnar nerve"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The medial antebrachial cutaneous nerve supplies only skin of the medial forearm.",
+        "B": "The median nerve runs with the brachial artery in the medial arm and supplies the lateral palm and palmar lateral three-and-a-half digits.",
+        "C": "The musculocutaneous nerve lies between biceps and brachialis and supplies the lateral forearm, not the palm.",
+        "D": "The radial nerve lies posteriorly in the spiral groove and supplies the dorsum of the lateral hand.",
+        "E": "The ulnar nerve supplies the medial one-and-a-half digits, not the lateral palm."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-009",
+      "question": "A 3-year-old girl is brought in after her father lifted her by the hand to swing her over a curb. She now refuses to use the arm and holds it slightly flexed and pronated at her side. Radiographs are normal. Displacement of the radial head from which structure best explains her presentation?",
+      "answers": {
+        "A": "Annular ligament",
+        "B": "Bicipital aponeurosis",
+        "C": "Interosseous membrane",
+        "D": "Radial collateral ligament",
+        "E": "Ulnar collateral ligament"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "The annular ligament forms a sling around the radial head, holding it in the radial notch of the ulna; slipping out of it is the slipped (nursemaid's) elbow.",
+        "B": "The bicipital aponeurosis is a sheet from the biceps that covers the cubital fossa; it does not hold the radial head.",
+        "C": "The interosseous membrane joins the shafts of the radius and ulna and does not encircle the radial head.",
+        "D": "The radial collateral ligament runs from the lateral epicondyle to the proximal radius and resists varus stress; it is not the sling around the radial head.",
+        "E": "The ulnar collateral ligament runs from the medial epicondyle to the proximal ulna and resists valgus stress."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-010",
+      "question": "A 19-year-old college baseball pitcher has medial elbow pain that began during a game and has worsened over several weeks. Pain is reproduced when the examiner applies stress that pushes the elbow joint medially while the forearm is pulled laterally. Reconstruction of which structure is most likely to be needed?",
+      "answers": {
+        "A": "Annular ligament",
+        "B": "Biceps brachii tendon",
+        "C": "Common extensor tendon",
+        "D": "Radial collateral ligament",
+        "E": "Ulnar collateral ligament"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "The annular ligament holds the radial head in the radial notch and is injured in slipped elbow, not by valgus stress.",
+        "B": "The biceps tendon inserts on the radial tuberosity; its rupture causes weak flexion and supination, not medial instability.",
+        "C": "The common extensor tendon arises from the lateral epicondyle, on the opposite side of the elbow.",
+        "D": "The radial collateral ligament is on the lateral side and resists varus stress.",
+        "E": "The ulnar collateral ligament, from the medial epicondyle to the proximal ulna, resists valgus stress and is the ligament reconstructed in Tommy John surgery."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-011",
+      "question": "A 72-year-old woman falls on her outstretched arm. Radiographs show a fracture through the surgical neck of the humerus. She has numbness over a patch of skin on the lateral shoulder and cannot abduct the arm. Which artery is most likely to be injured along with the affected nerve?",
+      "explanationImage": {
+        "src": "images/brachial-plexus-and-elbow/011-exp.png",
+        "caption": "Humeral fracture sites and the nerve and artery at risk at each",
+        "credit": "Slides p. 26"
+      },
+      "answers": {
+        "A": "Anterior circumflex humeral artery",
+        "B": "Lateral thoracic artery",
+        "C": "Posterior circumflex humeral artery",
+        "D": "Profunda brachii artery",
+        "E": "Subscapular artery"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The anterior circumflex humeral artery supplies the proximal humerus and anastomoses with the posterior circumflex, but it does not travel with the axillary nerve.",
+        "B": "The lateral thoracic artery runs with the long thoracic nerve on the chest wall.",
+        "C": "The posterior circumflex humeral artery runs with the axillary nerve through the quadrangular space around the surgical neck, so both are at risk in this fracture.",
+        "D": "The profunda brachii artery runs with the radial nerve in the spiral groove and is at risk in midshaft fractures.",
+        "E": "The subscapular artery divides into the circumflex scapular and thoracodorsal arteries and is not related to the surgical neck."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-012",
+      "question": "A 9-year-old boy falls from a tree and has severe arm pain. Radiographs show an angulated fracture of the middle of the humeral shaft impinging on the neurovascular bundle in the spiral groove. Besides the nerve in this bundle, which vessel is most at risk?",
+      "answers": {
+        "A": "Anterior circumflex humeral artery",
+        "B": "Brachial artery",
+        "C": "Posterior circumflex humeral artery",
+        "D": "Profunda brachii artery",
+        "E": "Superior ulnar collateral artery"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "The anterior circumflex humeral artery lies at the surgical neck, far proximal to the spiral groove.",
+        "B": "The brachial artery runs in the medial arm with the median nerve and is at risk in supracondylar fractures.",
+        "C": "The posterior circumflex humeral artery is at risk with surgical neck fractures.",
+        "D": "The profunda (deep) brachial artery runs with the radial nerve on the bone in the spiral groove and supplies the posterior compartment.",
+        "E": "The superior ulnar collateral artery runs with the ulnar nerve medially toward the medial epicondyle."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-013",
+      "question": "A 40-year-old man sustains a midshaft humeral fracture. His surgeon notes that the injured nerve carries posterior division fibres from C5-C8 and that most branches to the triceps brachii leave the nerve before it reaches the spiral groove. Which finding is most likely to dominate his examination?",
+      "table": [
+        [
+          "Movement",
+          "Strength (0-5)"
+        ],
+        [
+          "Elbow extension",
+          "4/5"
+        ],
+        [
+          "Wrist extension",
+          "1/5"
+        ],
+        [
+          "Finger extension at MCP joints",
+          "1/5"
+        ],
+        [
+          "Elbow flexion",
+          "5/5"
+        ]
+      ],
+      "explanationImage": {
+        "src": "images/brachial-plexus-and-elbow/013-exp.jpg",
+        "caption": "Wrist drop",
+        "credit": "Slides p. 37"
+      },
+      "answers": {
+        "A": "Elbow flexion weakness",
+        "B": "Finger abduction weakness",
+        "C": "Shoulder abduction weakness",
+        "D": "Wrist extension weakness",
+        "E": "Wrist flexion weakness"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Elbow flexion is produced by anterior compartment muscles supplied by the musculocutaneous nerve, which is not injured.",
+        "B": "Finger abduction is performed by the interossei, supplied by the ulnar nerve.",
+        "C": "Shoulder abduction is by the deltoid (axillary nerve), whose branch leaves the plexus well above the fracture.",
+        "D": "The radial nerve in the spiral groove has already supplied most of the triceps, so elbow extension is only slightly weakened and the predominant deficit is downstream: wrist drop.",
+        "E": "Wrist flexors are anterior forearm muscles supplied by the median and ulnar nerves."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-014",
+      "question": "A 6-year-old girl falls onto her outstretched hand from monkey bars. Radiographs show a displaced fracture of the humerus just above the epicondyles. Her radial pulse is weak. Which nerve is most at risk of injury along with the artery?",
+      "answers": {
+        "A": "Axillary nerve",
+        "B": "Median nerve",
+        "C": "Musculocutaneous nerve",
+        "D": "Radial nerve",
+        "E": "Ulnar nerve"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The axillary nerve is at risk with fractures of the surgical neck.",
+        "B": "In a supracondylar fracture the median nerve and the brachial artery, which travel together anterior to the distal humerus, are at risk.",
+        "C": "The musculocutaneous nerve has become the lateral antebrachial cutaneous nerve by this level and is lateral to the biceps tendon.",
+        "D": "The radial nerve is at risk in midshaft fractures in the spiral groove.",
+        "E": "The ulnar nerve is at risk with fractures of the medial epicondyle."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-015",
+      "question": "A 15-year-old boy falls on his elbow during a basketball game. Radiographs show a fracture of the medial epicondyle of the humerus. Which sensory finding is most likely if the nerve related to this site is injured?",
+      "answers": {
+        "A": "Loss over the dorsum of the lateral three-and-a-half digits",
+        "B": "Loss over the lateral forearm",
+        "C": "Loss over the lateral palm and three-and-a-half digits",
+        "D": "Loss over the medial arm",
+        "E": "Loss over the medial one-and-a-half digits"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "The dorsum of the lateral three-and-a-half digits is radial nerve territory.",
+        "B": "The lateral forearm is supplied by the lateral antebrachial cutaneous nerve (musculocutaneous).",
+        "C": "The lateral palm and palmar lateral three-and-a-half digits are median nerve territory.",
+        "D": "The medial arm is supplied by the medial brachial cutaneous nerve, which is not at the epicondyle.",
+        "E": "The ulnar nerve, at risk at the medial epicondyle, supplies the medial one-and-a-half digits on both the palmar and dorsal sides."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-016",
+      "question": "A 26-year-old man doing heavy biceps curls feels a pop near his elbow and loses control of the weight. Examination shows a contracted mass of muscle in the anterior arm and no sensory loss. Besides elbow flexion, which movement is most likely to be weak?",
+      "answers": {
+        "A": "Elbow extension",
+        "B": "Forearm pronation",
+        "C": "Forearm supination",
+        "D": "Shoulder abduction",
+        "E": "Wrist extension"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Elbow extension is produced by the triceps brachii in the posterior compartment, which is intact.",
+        "B": "Pronation is produced by pronator teres and pronator quadratus, not the biceps.",
+        "C": "The biceps tendon inserts on the radial tuberosity and is a major supinator, so a distal biceps rupture weakens supination as well as elbow flexion.",
+        "D": "Shoulder abduction is produced by the deltoid and supraspinatus.",
+        "E": "Wrist extension is produced by posterior forearm muscles supplied by the radial nerve."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-017",
+      "question": "A 66-year-old man has an angiogram for arm claudication. It shows an occlusion of the axillary artery in the segment lying distal to the lateral border of the pectoralis minor muscle. Which branch arises from this segment?",
+      "answers": {
+        "A": "Lateral thoracic artery",
+        "B": "Subscapular artery",
+        "C": "Superior thoracic artery",
+        "D": "Thoracoacromial trunk",
+        "E": "Thyrocervical trunk"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The lateral thoracic artery arises from the second part, deep to pectoralis minor.",
+        "B": "The third part of the axillary artery (distal to pectoralis minor) gives the subscapular artery and the anterior and posterior circumflex humeral arteries.",
+        "C": "The superior thoracic artery is the single branch of the first part, proximal to pectoralis minor.",
+        "D": "The thoracoacromial trunk arises from the second part, deep to pectoralis minor.",
+        "E": "The thyrocervical trunk is a branch of the subclavian artery, proximal to the first rib."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-018",
+      "question": "A 72-year-old man with end-stage renal disease needs an arteriovenous graft for hemodialysis. The cephalic vein is not usable, so the surgeon evaluates the other major superficial vein of the arm, which runs along its medial side. This vein joins which vessel to form the axillary vein?",
+      "answers": {
+        "A": "Brachial vein",
+        "B": "Cephalic vein",
+        "C": "Median cubital vein",
+        "D": "Radial vein",
+        "E": "Subclavian vein"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "The basilic vein joins the brachial vein (formed by the radial and ulnar veins) to form the axillary vein.",
+        "B": "The cephalic vein runs between deltoid and pectoralis major and drains into the axillary vein after it has formed.",
+        "C": "The median cubital vein connects the cephalic and basilic veins in the cubital fossa.",
+        "D": "The radial vein joins the ulnar vein to form the brachial vein.",
+        "E": "The subclavian vein is the continuation of the axillary vein, not a tributary that forms it."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-019",
+      "question": "A 58-year-old woman in the intensive care unit needs arterial blood gas sampling at the elbow. The resident palpates a firm cord in the cubital fossa that tightens when the patient flexes against resistance, then moves just medial to it to find the brachial pulse. Which structure did the resident palpate first?",
+      "answers": {
+        "A": "Biceps brachii tendon",
+        "B": "Brachioradialis",
+        "C": "Median nerve",
+        "D": "Pronator teres",
+        "E": "Ulnar nerve"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "From lateral to medial the cubital fossa contains the biceps brachii tendon, the brachial artery and the median nerve, so the tendon lies just lateral to the artery.",
+        "B": "Brachioradialis forms the lateral border of the fossa and is a muscle belly, not a cord immediately beside the artery.",
+        "C": "The median nerve lies medial to the brachial artery, not lateral to it.",
+        "D": "Pronator teres forms the medial border of the fossa.",
+        "E": "The ulnar nerve passes behind the medial epicondyle and is not in the cubital fossa."
+      }
+    },
+    {
+      "id": "msk-brachial-plexus-and-elbow-020",
+      "question": "A 35-year-old man has weakness of finger and thumb extension after a fracture of the proximal radius, with no sensory loss. The injured nerve is a branch that the radial nerve gives off after entering the cubital fossa anterior to the lateral epicondyle. Which muscle does this branch pierce?",
+      "answers": {
+        "A": "Anconeus",
+        "B": "Brachialis",
+        "C": "Brachioradialis",
+        "D": "Pronator teres",
+        "E": "Supinator"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Anconeus is a small muscle on the posterior elbow; the lecture groups it with the posterior forearm, and the deep radial branch does not pierce it.",
+        "B": "Brachialis forms part of the floor of the cubital fossa and is not pierced by the radial nerve's branches.",
+        "C": "The superficial (sensory) branch of the radial nerve runs deep to brachioradialis rather than piercing it.",
+        "D": "Pronator teres is pierced by the median nerve, not the radial nerve.",
+        "E": "The deep (motor) branch of the radial nerve pierces supinator to reach the posterior forearm, so its injury weakens extensors without sensory loss."
+      }
+    }
+  ]
+}
