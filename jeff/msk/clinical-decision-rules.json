@@ -1,0 +1,469 @@
+{
+  "lecture": "Clinical Decision Rules",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-clinical-decision-rules-001",
+      "question": "A 24-year-old woman comes to the emergency department 1 hour after inverting her right ankle while running. She walked in unassisted and took four steps in triage without difficulty. There is swelling over the lateral ankle. Palpation shows bony tenderness along the posterior edge of the distal fibula, 3 cm above the tip of the lateral malleolus. There is no medial malleolar tenderness. According to the Ottawa Ankle Rules, which is the most appropriate next step?",
+      "answers": {
+        "A": "CT of the ankle",
+        "B": "Discharge with rest, ice and compression",
+        "C": "MRI of the ankle",
+        "D": "Plain radiography of the ankle",
+        "E": "Repeat examination in one week"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "The Ottawa Ankle Rules decide whether plain radiography is needed; CT is not the imaging the rule directs.",
+        "B": "Discharge without imaging is appropriate only when no Ottawa criterion is met; she has posterior fibular bone tenderness.",
+        "C": "MRI is not part of the Ottawa pathway, which is a two-way rule for plain X-ray.",
+        "D": "Malleolar-zone pain plus bone tenderness along the distal 6 cm of the posterior edge of the fibula meets an Ottawa criterion, so an X-ray is indicated even though she can bear weight.",
+        "E": "Deferring evaluation ignores a positive criterion; any one criterion plus malleolar pain means X-ray now."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-002",
+      "question": "A 31-year-old man comes to the emergency department after twisting his left ankle playing basketball. He walked in and bears weight normally. He points to pain just below the lateral malleolus. Examination shows edema and tenderness anterior and inferior to the lateral malleolus, an intact neurovascular examination, and no tenderness along the posterior edge or tip of either malleolus. He asks for an X-ray. Which finding best explains why radiography is not indicated?",
+      "answers": {
+        "A": "Intact distal neurovascular examination",
+        "B": "Lateral location of the ankle pain",
+        "C": "No posterior malleolar tenderness",
+        "D": "Soft-tissue swelling of the ankle",
+        "E": "Sports-related mechanism of injury"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Neurovascular status is not an Ottawa criterion; it does not decide the need for radiography.",
+        "B": "Lateral pain is still malleolar-zone pain; side alone does not decide imaging, bone tenderness and weight bearing do.",
+        "C": "With weight bearing intact, the absence of bone tenderness at the posterior edge or tip of both malleoli means no Ottawa criterion is met, so no X-ray is needed.",
+        "D": "Edema is not an Ottawa criterion; swelling is present in many sprains with and without fracture.",
+        "E": "Mechanism is not part of the Ottawa Ankle Rules, unlike the Canadian Head CT Rule."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-003",
+      "question": "A 45-year-old man comes to the emergency department after stepping off a ladder awkwardly and injuring his right ankle. He could not walk immediately after the injury and, in the department, cannot take four steps even with encouragement. He has pain in the malleolar zone. Careful palpation of the posterior edges and tips of both malleoli elicits no bony tenderness. Which finding indicates the need for radiography under the Ottawa Ankle Rules?",
+      "answers": {
+        "A": "Age over 40 years",
+        "B": "Fall from a ladder",
+        "C": "Inability to walk four steps",
+        "D": "Pain located in the malleolar zone",
+        "E": "Swelling over the lateral ankle"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Age is not an Ottawa criterion; the rule even applies to children as young as 2 years.",
+        "B": "Mechanism of injury is not an Ottawa criterion; it is a criterion in the Canadian Head CT Rule instead.",
+        "C": "Inability to bear weight both immediately after the trauma and in the ED for four steps is an Ottawa criterion on its own, so an X-ray is indicated despite no bone tenderness.",
+        "D": "Malleolar-zone pain is the entry condition, but it requires one additional criterion to indicate an X-ray.",
+        "E": "Swelling is not an Ottawa criterion and does not by itself indicate radiography."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-004",
+      "question": "A 4-year-old girl is brought to the emergency department after falling off a playground slide and hurting her left ankle. She has pain around the ankle, is walking with a limp, and her parents ask whether she needs an X-ray. The physician considers using the Ottawa Ankle Rules. Which statement about using the rule in this patient is most accurate?",
+      "answers": {
+        "A": "Inapplicable to anyone under age 18",
+        "B": "Replaced by clinician gestalt in children",
+        "C": "Requires the child to be unable to walk",
+        "D": "Usable only after a fracture is seen on film",
+        "E": "Valid, as it is used in children from age 2"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "That restriction applies to rules validated only in adults; the Ottawa Ankle Rule has been used in young children.",
+        "B": "Clinician judgment always remains, but the rule itself is applicable at this age.",
+        "C": "Inability to bear weight is only one of three criteria, not a requirement for applying the rule.",
+        "D": "The rule decides whether to obtain the X-ray in the first place, so it is used before any imaging.",
+        "E": "The lecture notes that, unusually, the Ottawa Ankle Rule can be used in children as young as two years."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-005",
+      "question": "A 68-year-old woman is brought to the emergency department after tripping on a curb and striking her head on the sidewalk. A bystander saw her lose consciousness for about 30 seconds. She has a mild headache, has not vomited, remembers the events before the fall, and takes no anticoagulants. Examination shows no palpable skull deformity and no signs of basilar skull fracture. Findings are shown. Which is the most appropriate next step?",
+      "table": [
+        [
+          "Finding",
+          "Value"
+        ],
+        [
+          "GCS on arrival",
+          "15"
+        ],
+        [
+          "GCS at 2 hours",
+          "15"
+        ],
+        [
+          "Episodes of vomiting",
+          "0"
+        ],
+        [
+          "Retrograde amnesia",
+          "None"
+        ]
+      ],
+      "answers": {
+        "A": "Discharge with head-injury precautions",
+        "B": "MRI of the brain",
+        "C": "Noncontrast head CT",
+        "D": "Observation for 24 hours without imaging",
+        "E": "Skull radiographs"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Discharge without imaging requires no high- or medium-risk criteria; her age is a high-risk criterion.",
+        "B": "The Canadian Head CT Rule directs CT imaging, not MRI, for patients who meet a criterion.",
+        "C": "She meets inclusion criteria and her age of 65 or older is a high-risk Canadian Head CT Rule criterion, so a head CT is indicated.",
+        "D": "Observation without imaging does not follow the rule when a high-risk criterion is present.",
+        "E": "Plain skull films are not the imaging the rule directs; it determines the need for head CT."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-006",
+      "question": "A 52-year-old man with atrial fibrillation who takes apixaban is brought to the emergency department after slipping in his kitchen and striking his head on a countertop. His wife saw him lose consciousness for a few seconds. He has a mild headache and has not vomited. His GCS is 15, and there are no signs of skull fracture. Which statement best describes use of the Canadian Head CT Rule in this patient?",
+      "answers": {
+        "A": "High risk, so CT is indicated",
+        "B": "Low risk, so no CT is needed",
+        "C": "Medium risk, so CT is indicated",
+        "D": "Rule not applicable due to anticoagulation",
+        "E": "Uninterpretable until 2 hours after injury"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "None of the five high-risk criteria are present, and he is excluded from the rule regardless.",
+        "B": "Using the rule's negative result here is a misuse, because anticoagulation excludes him from the rule.",
+        "C": "He has neither retrograde amnesia of 30 minutes nor a dangerous mechanism, and he is excluded anyway.",
+        "D": "Coagulopathy, including being on anticoagulation, is an exclusion criterion, so the rule cannot be used to decide on CT.",
+        "E": "Timing is not the issue; the exclusion for anticoagulation makes the rule inapplicable at any time."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-007",
+      "question": "A 42-year-old man is brought to the emergency department after being punched in the head during an altercation. A friend saw him lose consciousness briefly. Since arrival he has had a headache and has vomited twice. He cannot recall the 10 minutes before the punch. His GCS is 15, and he has a small occipital scalp hematoma. He takes no medications. Which finding in this patient is a high-risk criterion of the Canadian Head CT Rule?",
+      "answers": {
+        "A": "Headache since arrival",
+        "B": "Occipital scalp hematoma",
+        "C": "Retrograde amnesia of 10 minutes",
+        "D": "Two episodes of vomiting",
+        "E": "Witnessed loss of consciousness"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Headache is not a criterion in the Canadian Head CT Rule.",
+        "B": "A scalp hematoma is not a criterion; only suspected open or depressed skull fracture or signs of basilar fracture are.",
+        "C": "Retrograde amnesia counts only at 30 minutes or more, and then as a medium-risk criterion.",
+        "D": "Vomiting more than one episode is one of the five high-risk criteria for neurosurgical intervention.",
+        "E": "Witnessed loss of consciousness is an inclusion criterion for the rule, not a risk criterion."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-008",
+      "question": "A 29-year-old woman comes to the emergency department after walking into a metal pole and striking her forehead. A coworker saw her lose consciousness for a few seconds. She has not vomited, her GCS is 15, and there are no signs of skull fracture. She cannot remember anything from the 45 minutes before the impact. She is 29 years old and takes no medications. This amnesia meets a Canadian Head CT Rule criterion that screens primarily for which outcome?",
+      "answers": {
+        "A": "Clinically important brain injury",
+        "B": "Need for neurosurgical intervention",
+        "C": "Post-concussive syndrome",
+        "D": "Skull fracture needing repair",
+        "E": "Spinal cord injury"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Retrograde amnesia of 30 minutes or more is a medium-risk criterion, and the medium-risk criteria rule out clinically important brain injury.",
+        "B": "The five high-risk criteria address neurosurgical intervention; amnesia of 30 minutes or more is a medium-risk criterion.",
+        "C": "The rule predicts findings that need imaging, not later symptom syndromes.",
+        "D": "Skull fracture signs are themselves high-risk criteria; amnesia screens for clinically important brain injury.",
+        "E": "The Canadian Head CT Rule addresses brain injury on head CT, not spinal injury."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-009",
+      "question": "A 35-year-old man is brought to the emergency department after falling down a flight of 7 stairs at home and striking his head. His roommate saw him lose consciousness for about 20 seconds. He has a mild headache, has not vomited, and remembers the events before the fall. His GCS is 15 on arrival and at 2 hours, and there are no signs of skull fracture. He takes no medications. Which feature of his presentation indicates the need for a head CT?",
+      "answers": {
+        "A": "Brief witnessed loss of consciousness",
+        "B": "Fall down 7 stairs",
+        "C": "GCS of 15 on arrival and at 2 hours",
+        "D": "Male sex and age of 35 years",
+        "E": "Mild headache after the injury"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Witnessed loss of consciousness is an inclusion criterion, not a risk criterion that indicates CT.",
+        "B": "A fall from more than 5 stairs is a dangerous mechanism, a medium-risk criterion that rules out clinically important brain injury, so CT is indicated.",
+        "C": "A GCS below 15 at 2 hours would be high risk; a GCS of 15 at 2 hours is reassuring.",
+        "D": "Sex is not a criterion in the Canadian Head CT Rule.",
+        "E": "Headache is not a Canadian Head CT Rule criterion."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-010",
+      "question": "A 14-year-old boy is brought to the emergency department after being checked into the boards during a hockey game and striking his head. A teammate saw him lose consciousness for a few seconds. He has not vomited, his GCS is 15, there are no signs of skull fracture, and he takes no medications. The resident wants to use the Canadian Head CT Rule to decide on imaging. Why is the rule not appropriate for this patient?",
+      "answers": {
+        "A": "Age of 15 years or younger",
+        "B": "GCS that is too high",
+        "C": "No episodes of vomiting",
+        "D": "Sports-related mechanism",
+        "E": "Witnessed loss of consciousness"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Inclusion requires age over 15 years, so a 14-year-old falls outside the population the rule was derived and validated in.",
+        "B": "An initial GCS of 13 to 15 is an inclusion criterion, so a GCS of 15 is eligible.",
+        "C": "Vomiting is a high-risk criterion, not an inclusion requirement; its absence does not affect eligibility.",
+        "D": "The mechanism does not exclude him; only specific dangerous mechanisms count, and as risk criteria.",
+        "E": "Witnessed loss of consciousness is an inclusion criterion, so it supports using the rule."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-011",
+      "question": "A 37-year-old woman is brought to the emergency department after falling from standing height on a wet floor and striking the side of her head. A bystander saw her lose consciousness briefly. Her GCS is 15. Examination shows bruising over the right mastoid process and blood behind the right tympanic membrane. She has not vomited and takes no medications. In which category of the Canadian Head CT Rule do these examination findings place her?",
+      "answers": {
+        "A": "Excluded from the rule",
+        "B": "High-risk category",
+        "C": "Low-risk category",
+        "D": "Medium-risk category",
+        "E": "Pending GCS at 2 hours"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "She meets inclusion criteria (GCS 13 to 15, witnessed loss of consciousness, age over 15) and has no exclusion.",
+        "B": "Battle's sign and hemotympanum are signs of basilar skull fracture, a high-risk criterion that rules out the need for neurosurgical intervention.",
+        "C": "Any sign of basilar skull fracture is a criterion, so she is not low risk.",
+        "D": "The medium-risk criteria are retrograde amnesia of 30 minutes or more and dangerous mechanism, not basilar skull fracture signs.",
+        "E": "Only the GCS criterion is timed at 2 hours; basilar skull fracture signs count at any time."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-012",
+      "question": "A 33-year-old man comes to the emergency department after slipping on ice and hitting his head on the ground. A bystander saw him lose consciousness for about one minute. He has a mild headache and denies weakness, numbness, or changes in vision or speech. He remembers the event except for the loss of consciousness and takes no blood thinners. Examination findings are shown, with no palpable skull fracture and no signs of basilar skull fracture. Which is the most appropriate imaging decision?",
+      "table": [
+        [
+          "Finding",
+          "Value"
+        ],
+        [
+          "GCS on arrival",
+          "15"
+        ],
+        [
+          "GCS at 2 hours",
+          "15"
+        ],
+        [
+          "Episodes of vomiting",
+          "0"
+        ],
+        [
+          "Retrograde amnesia",
+          "None"
+        ],
+        [
+          "Fall height",
+          "Standing"
+        ]
+      ],
+      "answers": {
+        "A": "CT of the head",
+        "B": "CT of the head and cervical spine",
+        "C": "MRI of the brain",
+        "D": "No head imaging",
+        "E": "Skull radiographs"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "He meets inclusion criteria but has no high- or medium-risk criterion, so the rule does not call for CT.",
+        "B": "Nothing in the presentation meets a Canadian Head CT Rule criterion, so no CT is indicated.",
+        "C": "The rule addresses head CT; with no criteria present, no imaging is indicated.",
+        "D": "He is eligible (witnessed LOC, GCS 15, age over 15, no exclusion) and meets no high- or medium-risk criterion, so the rule supports not imaging.",
+        "E": "Skull films are not part of the rule and are not indicated in a rule-negative patient."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-013",
+      "question": "A 50-year-old man is screened for a disease using a two-stage strategy. Everyone gets test 1, and only those who test positive on test 1 go on to test 2. A person is diagnosed only if positive on both tests. The characteristics of the two tests are shown. What is the net sensitivity of this testing strategy?",
+      "table": [
+        [
+          "Test",
+          "Sensitivity",
+          "Specificity"
+        ],
+        [
+          "Test 1",
+          "80%",
+          "70%"
+        ],
+        [
+          "Test 2",
+          "90%",
+          "95%"
+        ]
+      ],
+      "answers": {
+        "A": "72%",
+        "B": "80%",
+        "C": "85%",
+        "D": "90%",
+        "E": "98%"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "In sequential testing, net sensitivity is the product of the two sensitivities: 0.8 x 0.9 = 0.72.",
+        "B": "This is the sensitivity of test 1 alone; requiring a second positive test loses some true positives.",
+        "C": "This is the average of the two sensitivities, which is not how sequential testing combines them.",
+        "D": "This is the sensitivity of test 2 alone; it ignores the cases test 1 already missed.",
+        "E": "This would be the net sensitivity if the tests were given simultaneously (1 - 0.2 x 0.1)."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-014",
+      "question": "A 46-year-old woman with chest pain has two screening tests ordered at the same time. She will be considered negative only if both tests are negative. The test characteristics are shown. What is the net specificity of using both tests simultaneously?",
+      "table": [
+        [
+          "Test",
+          "Sensitivity",
+          "Specificity"
+        ],
+        [
+          "Test A",
+          "75%",
+          "70%"
+        ],
+        [
+          "Test B",
+          "85%",
+          "80%"
+        ]
+      ],
+      "answers": {
+        "A": "50%",
+        "B": "56%",
+        "C": "70%",
+        "D": "80%",
+        "E": "94%"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "This subtracts both false-positive rates (30% and 20%) from 100%, which is not how the tests combine; the specificities are multiplied.",
+        "B": "In simultaneous testing a non-diseased person is negative only if negative on both, so net specificity is 0.7 x 0.8 = 0.56.",
+        "C": "This is test A's specificity alone; adding a second test can only create more false positives.",
+        "D": "This is test B's specificity alone; simultaneous testing lowers net specificity below either test.",
+        "E": "This would be the net specificity of sequential testing (1 - 0.3 x 0.2)."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-015",
+      "question": "A 65-year-old man comes to the emergency department with sudden chest pain. The physician is concerned about aortic dissection and orders a chest X-ray and a D-dimer at the same time. Both tests come back negative. The physician feels reassured and discharges the patient. Which property of this testing strategy best explains the reassurance?",
+      "answers": {
+        "A": "Net decrease in sensitivity",
+        "B": "Net decrease in specificity",
+        "C": "Net increase in prevalence",
+        "D": "Net increase in sensitivity",
+        "E": "Net increase in specificity"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Lower sensitivity would make a negative result less reassuring, not more.",
+        "B": "Simultaneous testing does lower specificity, but that affects positive results, not the value of two negatives.",
+        "C": "Testing strategy does not change disease prevalence in the population.",
+        "D": "Simultaneous testing increases net sensitivity, and a negative result on a highly sensitive strategy helps rule out disease.",
+        "E": "A net gain in specificity comes from sequential testing, and specificity mainly helps rule in."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-016",
+      "question": "A 50-year-old man with obesity is screened for diabetes. He first has a blood sugar test, and only if that is positive does he undergo a glucose tolerance test. He is diagnosed only if both tests are positive. Compared with either test used alone, which best describes the net effect of this strategy?",
+      "answers": {
+        "A": "Both sensitivity and specificity decrease",
+        "B": "Both sensitivity and specificity increase",
+        "C": "Neither sensitivity nor specificity changes",
+        "D": "Sensitivity falls and specificity rises",
+        "E": "Sensitivity rises and specificity falls"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Sequential testing trades sensitivity for specificity; specificity does not fall.",
+        "B": "No combination of tests raises both; each strategy gains one at the cost of the other.",
+        "C": "Requiring two positive tests changes both measures.",
+        "D": "Sequential (screening then diagnostic) testing gives a net gain in specificity, while net sensitivity falls because cases missed by either test are lost.",
+        "E": "This is the effect of simultaneous testing, where either positive test counts."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-017",
+      "question": "A research team derives a clinical decision rule to predict ankle fracture in 1,200 adults aged 18 to 80 years who present with acute ankle injury. Emergency physicians record predictor findings on a standard form. The radiologists who read the X-rays to determine the outcome are given each patient's completed predictor form before interpreting the films. Which requirement for deriving a clinical decision rule is most clearly violated?",
+      "answers": {
+        "A": "Clinical need for the rule",
+        "B": "Outcome assessor blinding",
+        "C": "Reliability of the predictors",
+        "D": "Sound mathematical technique",
+        "E": "Wide spectrum of subjects"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Ankle injury is common, so there is a need based on prevalence and current practice.",
+        "B": "The outcome must be assessed without knowledge of the predictor variables; radiologists who see the predictor form are not blinded.",
+        "C": "Reliability (kappa) concerns agreement between examiners on predictors, not what the outcome assessors knew.",
+        "D": "Nothing in the scenario describes the statistical method used to derive the rule.",
+        "E": "Enrolling adults aged 18 to 80 with acute injury gives a broad spectrum of patients."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-018",
+      "question": "During derivation of a decision rule for knee injuries, two emergency physicians independently examine the same 300 patients aged 20 to 60 years, each recording whether a candidate predictor, joint-line tenderness, is present. The investigators want to report how reproducible this finding is between examiners. Which statistic should they report?",
+      "answers": {
+        "A": "Hazard ratio",
+        "B": "Kappa",
+        "C": "Likelihood ratio",
+        "D": "Odds ratio",
+        "E": "Relative risk"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "A hazard ratio compares event rates over time between groups, not agreement between observers.",
+        "B": "The reliability or reproducibility of predictor findings is usually reported as kappa, which measures agreement between examiners beyond chance.",
+        "C": "A likelihood ratio describes how a finding changes the odds of disease, not agreement between examiners.",
+        "D": "Odds ratios measure how strongly each factor is associated with the outcome, which is a different derivation step.",
+        "E": "Relative risk compares outcome rates between groups, not agreement between observers."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-019",
+      "question": "A clinical decision rule for evaluating minor wrist injuries in adults aged 18 to 65 has been derived from prospective data and then validated in a single emergency department in a limited patient setting. The investigators now plan the next study before the rule can reach the highest level of evidence. Which is the next step in the rule's development?",
+      "answers": {
+        "A": "Immediate adoption into guidelines",
+        "B": "Implementation trial of outcomes",
+        "C": "Regression analysis of predictors",
+        "D": "Repeat derivation with new factors",
+        "E": "Validation in a broader setting"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Adoption before broader validation and impact analysis skips required steps in rule development.",
+        "B": "An implementation (impact) trial comes last, after broader validation.",
+        "C": "Logistic regression is part of derivation, which has already been done.",
+        "D": "Derivation is already complete; repeating it does not advance the rule toward validation.",
+        "E": "After validation in a limited setting (level 3), the rule is validated in a broader setting (level 2) before an impact analysis (level 1)."
+      }
+    },
+    {
+      "id": "msk-clinical-decision-rules-020",
+      "question": "A 34-year-old woman who takes oral contraceptives comes to the emergency department with pleuritic chest pain and mild dyspnea. The physician is considering pulmonary embolism and applies the pulmonary embolism rule-out criteria (PERC). Because of her estrogen use, she is PERC positive. What does the PERC rule indicate about further testing for this patient?",
+      "answers": {
+        "A": "CT angiography is required",
+        "B": "D-dimer testing is required",
+        "C": "No recommendation either way",
+        "D": "Pulmonary embolism is confirmed",
+        "E": "Pulmonary embolism is ruled out"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "PERC does not prescribe a test for PERC-positive patients; it only guides testing in PERC-negative patients.",
+        "B": "A PERC-positive result does not dictate D-dimer testing; the rule makes no judgment in this case.",
+        "C": "PERC is a one-way rule: it can support no testing when negative but makes no judgment about what to do when positive.",
+        "D": "A rule-out tool cannot confirm disease; a positive result just means it cannot be ruled out with PERC.",
+        "E": "Only a PERC-negative patient can have testing withheld under the rule."
+      }
+    }
+  ]
+}
