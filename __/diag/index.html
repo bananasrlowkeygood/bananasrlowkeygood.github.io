@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>diag running</title></head><body><pre id="o"></pre>
+<script>
+(async () => {
+  const out = {};
+  out.href = location.href; out.host = location.hostname; out.ua = navigator.userAgent;
+  try {
+    const r = await fetch("https://identitytoolkit.googleapis.com/v1/projects?key=AIzaSyABQzFqUc6Tks7byrwVrlAs-FUvuCK2_R0", { headers: { "X-Client-Version": "Safari/JsCore/10.12.2/FirebaseCore-web" } });
+    out.status = r.status; out.body = (await r.text()).replace(/\s+/g, " ").slice(0, 400);
+  } catch (e) { out.fetchError = String(e); }
+  const s = JSON.stringify(out);
+  document.getElementById("o").textContent = s;
+  document.title = "DIAG " + s;
+})();
+</script></body></html>
