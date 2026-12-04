@@ -2,6 +2,21 @@
   "block": "msk",
   "lectures": [
     {
+      "file": "approach-to-low-back-pain.json",
+      "name": "Approach to Low Back Pain",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.08-CM-Approach-to-Low-Back-Pain---Notes-b7e58fb01d.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.08-CM-Approach-to-Low-Back-Pain---Slides-502eaaf2d6.pdf"
+        }
+      ]
+    },
+    {
       "file": "common-lower-limb-musculoskeletal-injuries.json",
       "name": "Common Lower Limb Musculoskeletal Injuries",
       "count": 20,
@@ -128,6 +143,21 @@
         {
           "label": "slides",
           "file": "12.01-CM-Metabolic-Bone-Disease---Slides-eb22fd7905.pdf"
+        }
+      ]
+    },
+    {
+      "file": "opioid-use-disorder.json",
+      "name": "Opioid Use Disorder",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.10-HSS-Opioid-Use-Disorder---Notes-be6efbd96d.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.10-HSS-Opioid-Use-Disorder---Slides-86992aea89.pdf"
         }
       ]
     },
