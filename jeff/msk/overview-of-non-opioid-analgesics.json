@@ -567,5 +567,6 @@
         "E": "Correct. Suzetrigine is metabolized by CYP3A4 and is contraindicated with strong CYP3A inhibitors such as clarithromycin."
       }
     }
-  ]
+  ],
+  "notice": "Generated with Sonnet 5.5 instead of Opus 5.5, because Opus 5.5's safety filter blocked this lecture (a false positive on standard pharmacology content). Warning: this quiz had less cross-checking than the others, so verify answers against the lecture."
 }

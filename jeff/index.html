@@ -315,6 +315,11 @@
     .picked > .tick::before, .tick.on::before { background: #5c4f7a; opacity: 1; }
     .lecture-link.picked { background: rgba(92,79,122,0.16); }
     .lecture-link > .lecture-name { flex: 1 1 auto; min-width: 0; }
+    .notice {
+      flex: 0 0 auto; width: 15px; height: 15px; border-radius: 50%;
+      border: 1.5px solid #5c4f7a; color: #5c4f7a; font-size: 10px; font-weight: 700;
+      line-height: 12px; text-align: center; cursor: help; align-self: center;
+    }
 
     .pickbar {
       position: fixed;
@@ -576,6 +581,7 @@
       return `<a class="lecture-link" data-block="${block.id}" data-file="${esc(l.file)}" href="quiz.html?block=${block.id}&lecture=${encodeURIComponent(l.file)}">` +
         `<button class="tick" type="button" role="checkbox" aria-checked="false" aria-label="Add to a custom set"></button>` +
         `<span class="lecture-name">${esc(l.name)} (${l.count || 0} Qs)</span>` +
+        (l.notice ? `<span class="notice" title="${esc(l.notice)}" aria-label="${esc(l.notice)}">!</span>` : '') +
         `<span class="lecture-stat" data-doc="${esc(STORE.docId(block.id, l.file))}" data-count="${l.count || 0}"></span></a>`;
     }
 

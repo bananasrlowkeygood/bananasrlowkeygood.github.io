@@ -100,6 +100,8 @@ for block in sorted(p for p in ROOT.iterdir() if p.is_dir()):
             if owner.setdefault(qid(i), i) != i:
                 raise SystemExit(f"{i} and {owner[qid(i)]} share the short id {qid(i)}; rename one")
         qids[f"{block.name}/{f.name}"] = [qid(i) for i in ids]
+        if data.get("notice"):
+            entry["notice"] = data["notice"]
         if pdfs:
             entry["pdfs"] = pdfs
         lectures.append(entry)
