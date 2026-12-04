@@ -1,0 +1,525 @@
+{
+  "lecture": "Pathology of Primary Bone Tumors",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-001",
+      "question": "A 16-year-old boy has had 2 months of aching pain in his right thigh that wakes him from sleep. The pain disappears within 30 minutes of taking aspirin and is worse after he drinks alcohol at parties. Examination is normal. A radiograph shows a 0.9-cm lucency in the cortex of the proximal femoral diaphysis surrounded by dense sclerotic bone. Overproduction of which substance by the lesion best explains the response of his pain to aspirin?",
+      "answers": {
+        "A": "Bradykinin",
+        "B": "Histamine",
+        "C": "Prostaglandin E2",
+        "D": "Serotonin",
+        "E": "Substance P"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Bradykinin is a kinin produced in inflamed tissue; it is not the mediator implicated in osteoid osteoma pain and is not blocked by aspirin.",
+        "B": "Histamine release from mast cells is not the basis of osteoid osteoma pain and is not inhibited by aspirin.",
+        "C": "This is osteoid osteoma (night pain, <2 cm cortical nidus with surrounding sclerosis); the tumor is rich in prostaglandins (PGE2, PGI2) and COX-2, so COX inhibition by aspirin relieves the pain.",
+        "D": "Serotonin is a vasoactive amine from platelets and enterochromaffin cells and is not implicated in the pain of osteoid osteoma.",
+        "E": "Substance P is a neuropeptide pain transmitter, but aspirin does not block it; the lecture ties osteoid osteoma pain to prostaglandins."
+      },
+      "explanationImage": {
+        "src": "images/pathology-of-primary-bone-tumors/001-exp.jpg",
+        "caption": "Osteoid osteoma: well-vascularized nidus sharply separated from surrounding reactive bone",
+        "credit": "Slides p. 17"
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-002",
+      "question": "A 22-year-old man has had 6 months of dull, progressive low back pain. Ibuprofen has given him no relief. CT shows a 3.5-cm well-circumscribed, round, radiolucent lesion in the posterior elements of the L4 vertebra, confined by a thin shell of reactive bone. Curettage specimens show interconnecting trabeculae of osteoid and woven bone lined by plump osteoblasts in a vascular stroma, with no atypia. Which of the following is the most likely diagnosis?",
+      "answers": {
+        "A": "Chondroblastoma",
+        "B": "Enchondroma",
+        "C": "Osteoblastoma",
+        "D": "Osteoid osteoma",
+        "E": "Osteosarcoma"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Chondroblastoma is an epiphyseal cartilage tumor of skeletally immature patients with coffee-bean nuclei and chicken wire calcification, not osteoid trabeculae.",
+        "B": "Enchondroma is a medullary hyaline cartilage tumor, usually in the small bones of the hand, without osteoid production.",
+        "C": "Osteoblastoma looks like osteoid osteoma histologically but is larger than 2 cm, favors the posterior elements of the spine and sacrum, and its pain is not relieved by NSAIDs.",
+        "D": "Osteoid osteoma has the same histology but is under 2 cm, cortical in a long bone, and its pain responds dramatically to NSAIDs.",
+        "E": "Osteosarcoma has malignant, atypical cells producing osteoid with permeative growth; this lesion is bland and well circumscribed."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-003",
+      "question": "A 15-year-old boy has had 2 months of pain and swelling above his right knee, which now has a limited range of motion. A radiograph is shown, and laboratory results are below. Which of the following is the most likely diagnosis?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Alkaline phosphatase",
+          "610 U/L",
+          "100-390 U/L (adolescent)"
+        ],
+        [
+          "Calcium",
+          "9.6 mg/dL",
+          "8.5-10.5 mg/dL"
+        ],
+        [
+          "Phosphorus",
+          "4.5 mg/dL",
+          "3.0-5.5 mg/dL"
+        ]
+      ],
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/003.jpg",
+        "caption": "Radiograph, right knee",
+        "credit": "Slides p. 21"
+      },
+      "answers": {
+        "A": "Chondrosarcoma",
+        "B": "Ewing sarcoma",
+        "C": "Giant cell tumor of bone",
+        "D": "Osteochondroma",
+        "E": "Osteosarcoma"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Chondrosarcoma affects adults in the 4th to 6th decades, favors the pelvis, and shows lobulated lytic lesions with ring-like calcifications rather than an osteoblastic metaphyseal mass.",
+        "B": "Ewing sarcoma is usually diaphyseal and lytic and destructive, not osteoblastic in the distal femoral metaphysis.",
+        "C": "Giant cell tumor of bone is lytic, epiphyseal-metaphyseal, and occurs in skeletally mature adults (20-45 years) with little periosteal reaction.",
+        "D": "Osteochondroma is a cartilage-capped surface outgrowth continuous with the host cortex and marrow, not an aggressive mineralizing intramedullary mass.",
+        "E": "An osteoblastic distal femoral metaphyseal lesion with aggressive periosteal reaction in a teenager, with elevated alkaline phosphatase (raised in about half of cases), is classic osteosarcoma."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-004",
+      "question": "A 19-year-old man has a large mass of the distal right femur with cortical breakthrough and soft tissue extension on MRI. A core needle biopsy is shown. Which histologic finding is essential, in any amount, to establish the diagnosis of his tumor?",
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/004.jpg",
+        "caption": "Core biopsy of the femoral lesion, H&E",
+        "credit": "Slides p. 25"
+      },
+      "answers": {
+        "A": "Chicken wire matrix calcification",
+        "B": "Evenly spaced osteoclast-like giant cells",
+        "C": "Hyaline cartilage nodules with atypia",
+        "D": "Malignant cells producing osteoid",
+        "E": "Sheets of small round blue cells"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Chicken wire calcification around individual cells is characteristic of chondroblastoma, a benign epiphyseal tumor.",
+        "B": "Evenly distributed osteoclast-like giant cells among bland mononuclear cells define giant cell tumor of bone.",
+        "C": "Atypical hyaline cartilage nodules define chondrosarcoma; osteosarcoma may contain malignant cartilage, but that is not what makes the diagnosis.",
+        "D": "Osteosarcoma is defined by neoplastic cells that make bone; malignant osteoid formed directly by tumor cells is essential to the diagnosis and any quantity is sufficient.",
+        "E": "Sheets of small round blue cells with little stroma are seen in Ewing sarcoma, which does not produce osteoid."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-005",
+      "question": "A 17-year-old girl develops a painful mass of the proximal tibia that is diagnosed as osteosarcoma. Her mother had breast cancer at age 31, and her maternal uncle died of a brain tumor at age 25. Genetic counseling is recommended. A germline mutation in which gene is most likely in this family?",
+      "answers": {
+        "A": "BLM",
+        "B": "EXT1",
+        "C": "GNAS",
+        "D": "RB1",
+        "E": "TP53"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "BLM is a RECQ helicase mutated in Bloom syndrome, which predisposes to osteosarcoma but presents with short stature and photosensitive rash, not this pattern of early cancers.",
+        "B": "EXT1 loss causes multiple hereditary osteochondromatosis, with chondrosarcoma rather than osteosarcoma as the malignant risk.",
+        "C": "GNAS activating mutations are somatic and cause fibrous dysplasia and McCune-Albright syndrome, not a familial cancer syndrome.",
+        "D": "Germline RB1 mutation (hereditary retinoblastoma) predisposes to osteosarcoma, but the family history would include retinoblastoma rather than early breast and brain cancers.",
+        "E": "Early-onset osteosarcoma, breast cancer and brain tumors across a family point to Li-Fraumeni syndrome, caused by germline TP53 mutation."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-006",
+      "question": "A 68-year-old man has had years of bone pain and an enlarging hat size. Over the past 2 months he has developed rapidly worsening pain and a firm mass over his right iliac crest. Radiographs show a thickened, coarsened pelvis with a new destructive lesion that contains fluffy mineralized matrix. Laboratory results are below. Which of the following is the most likely diagnosis?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Alkaline phosphatase",
+          "1,240 U/L",
+          "40-130 U/L"
+        ],
+        [
+          "Calcium",
+          "9.8 mg/dL",
+          "8.5-10.5 mg/dL"
+        ],
+        [
+          "PSA",
+          "1.1 ng/mL",
+          "<4.0 ng/mL"
+        ]
+      ],
+      "answers": {
+        "A": "Chondrosarcoma arising in an enchondroma",
+        "B": "Ewing sarcoma",
+        "C": "Metastatic prostate carcinoma",
+        "D": "Osteosarcoma secondary to Paget disease",
+        "E": "Primary fibrous dysplasia"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Secondary chondrosarcoma arises from enchondroma or osteochondroma and shows ring-like cartilage calcifications; there is no pre-existing cartilage tumor here.",
+        "B": "Ewing sarcoma is a tumor of patients aged 10-25 and would be lytic without bone-forming matrix.",
+        "C": "Metastatic prostate carcinoma is blastic, but the long history of pain, enlarging skull and coarsened bone point to Paget disease with a new sarcoma.",
+        "D": "In patients over 60, osteosarcoma is almost always secondary, arising in Paget disease or after radiation; a new destructive, mineralizing mass in Pagetic bone fits.",
+        "E": "Fibrous dysplasia presents in childhood or young adults with ground glass lesions, not in late adulthood with a coarsened skeleton."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-007",
+      "question": "A 14-year-old girl with conventional osteosarcoma of the distal femur receives preoperative chemotherapy, followed by limb-salvage resection with negative margins. The pathologist reports that 95% of the tumor in the resection specimen is necrotic. Which of the following is the best interpretation of this finding?",
+      "answers": {
+        "A": "Adjuvant radiation is now required",
+        "B": "Amputation should have been performed",
+        "C": "Good response, favorable prognosis",
+        "D": "Poor response, change regimens",
+        "E": "Tumor necrosis is unrelated to outcome"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Radiation is usually not used in osteosarcoma; adjuvant radiation is considered only when margins are positive.",
+        "B": "Amputation is reserved for tumors involving major vessels and nerves, unreconstructable regions, or contaminated tissue; limb salvage with negative margins is optimal.",
+        "C": "Tumor-induced necrosis of 90% or more after neoadjuvant chemotherapy is a good response and an important favorable prognostic indicator.",
+        "D": "A poor response would be necrosis below 90%; 95% exceeds the threshold.",
+        "E": "Necrosis after neoadjuvant chemotherapy is one of the most important prognostic indicators in osteosarcoma."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-008",
+      "question": "A 26-year-old woman has noticed a hard, slowly enlarging lump below her left knee that aches when she kneels. A radiograph is shown. The lesion is excised, and a cartilage cap covers a bony stalk. Which imaging feature most reliably identifies this lesion?",
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/008.jpg",
+        "caption": "Radiograph, left tibia",
+        "credit": "Slides p. 35"
+      },
+      "answers": {
+        "A": "Central nidus with surrounding sclerosis",
+        "B": "Codman triangle at the lesion edge",
+        "C": "Cortex and marrow shared with host bone",
+        "D": "Ground glass matrix with thinned cortex",
+        "E": "Multiloculated soap bubble expansion"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "A sclerotic cortical lesion with a central nidus is osteoid osteoma.",
+        "B": "Codman triangles form where an aggressive tumor such as osteosarcoma lifts the periosteum.",
+        "C": "Osteochondroma is a surface outgrowth whose cortex and medullary cavity are continuous with the underlying bone and which grows away from the joint.",
+        "D": "A ground glass lesion with a thinned, expanded cortex is fibrous dysplasia.",
+        "E": "A lytic, expansile soap bubble lesion at the epiphyseal-metaphyseal junction is giant cell tumor of bone."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-009",
+      "question": "A 12-year-old boy is evaluated for multiple hard, painless bony bumps around his knees, ankles and shoulders. His forearms are shortened and bowed. His father and paternal aunt have similar lumps, and the father had one removed after it became a chondrosarcoma. The genes most likely mutated in this family normally participate in which process?",
+      "answers": {
+        "A": "Activation of adenylyl cyclase signaling",
+        "B": "Heparan sulfate proteoglycan synthesis",
+        "C": "Histone H3 methylation of lysine 36",
+        "D": "Isocitrate metabolism in the TCA cycle",
+        "E": "Repair of DNA by RECQ helicases"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Adenylyl cyclase activation via Gs alpha (GNAS) is constitutive in fibrous dysplasia, not multiple osteochondromas.",
+        "B": "Multiple hereditary osteochondromatosis is autosomal dominant, caused by EXT1 or EXT2 defects; these genes make heparan sulfate proteoglycans that modulate endochondral ossification.",
+        "C": "Reduced H3K36 methylation follows the H3F3B K36M mutation of chondroblastoma.",
+        "D": "IDH1/IDH2 mutations (isocitrate dehydrogenase) occur in enchondroma, enchondromatosis and chondrosarcoma, and are not inherited.",
+        "E": "RECQ helicase defects (Bloom, Werner, Rothmund-Thomson) predispose to osteosarcoma, not multiple osteochondromas."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-010",
+      "question": "A 45-year-old woman has a radiograph and CT of the left femur after a fall. She has no pain at the site. The lesion is shown. It has well-defined margins and no cortical erosion, periosteal reaction or soft tissue mass. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/010.jpg",
+        "caption": "Radiograph (left) and CT (right), femur",
+        "credit": "Slides p. 47"
+      },
+      "answers": {
+        "A": "Chondrosarcoma",
+        "B": "Enchondroma",
+        "C": "Fibrous dysplasia",
+        "D": "Giant cell tumor of bone",
+        "E": "Osteoid osteoma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Chondrosarcoma has similar calcifications but is usually painful with cortical erosion or destruction; their absence favors a benign lesion.",
+        "B": "An incidental, well-defined medullary lucency with dense speckled arcs and rings calcification and no cortical erosion is enchondroma.",
+        "C": "Fibrous dysplasia has a lucent ground glass appearance rather than stippled cartilage calcification.",
+        "D": "Giant cell tumor of bone is a lytic, expansile, soap bubble lesion at the end of a long bone without matrix calcification.",
+        "E": "Osteoid osteoma is a small painful cortical lesion with a nidus and dense surrounding sclerosis."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-011",
+      "question": "A 24-year-old man has multiple enchondromas of the hands and a femur, along with several bluish, compressible soft tissue masses on his fingers that are vascular on biopsy. Neither parent is affected. Mutations in which gene are most likely present in his cartilage tumors?",
+      "answers": {
+        "A": "EXT1",
+        "B": "GNAS",
+        "C": "H3F3A",
+        "D": "IDH1",
+        "E": "TP53"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "EXT1 inactivation causes osteochondromas, which are surface outgrowths rather than medullary enchondromas.",
+        "B": "GNAS activating mutations cause fibrous dysplasia and McCune-Albright syndrome.",
+        "C": "H3F3A G34W mutation is the driver of giant cell tumor of bone.",
+        "D": "Multiple enchondromas with soft tissue hemangiomas is Maffucci syndrome; it is not inherited, and its tumors carry mosaic IDH1 or IDH2 mutations.",
+        "E": "TP53 germline mutation (Li-Fraumeni) predisposes to osteosarcoma, not enchondromatosis."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-012",
+      "question": "A 14-year-old boy has 4 months of pain around his left shoulder. A radiograph shows an eccentric, sharply bordered radiolucent lesion in the epiphysis of the proximal humerus; the growth plate is open. Curettage specimen histology is shown; some areas have fine calcification around individual cells and scattered osteoclast-type giant cells. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/012.jpg",
+        "caption": "Curettage specimen, H&E",
+        "credit": "Slides p. 52"
+      },
+      "answers": {
+        "A": "Chondroblastoma",
+        "B": "Chondrosarcoma",
+        "C": "Enchondroma",
+        "D": "Ewing sarcoma",
+        "E": "Giant cell tumor of bone"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "An epiphyseal lesion in a skeletally immature patient with sheets of round cells with grooved, coffee-bean nuclei and chicken wire calcification is chondroblastoma.",
+        "B": "Chondrosarcoma affects adults in the 4th to 6th decades and usually involves the pelvis or the metaphysis/diaphysis of long bones.",
+        "C": "Enchondroma is a medullary hyaline cartilage tumor, usually in the small bones of the hand, without sheets of chondroblasts.",
+        "D": "Ewing sarcoma is a diaphyseal, destructive tumor of small round blue cells without matrix calcification.",
+        "E": "Giant cell tumor of bone is also epiphyseal and has giant cells, but it occurs in skeletally mature adults (20-45) and lacks chondroid matrix."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-013",
+      "question": "A 60-year-old man has 6 months of deep, aching left shoulder pain. A CT scan is shown; the lesion contains ring-like chondroid calcifications and has eroded the cortex. Biopsy shows atypical hyaline cartilage invading the surrounding bone. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/013.jpg",
+        "caption": "CT, left shoulder",
+        "credit": "Slides p. 55"
+      },
+      "answers": {
+        "A": "Chondroblastoma",
+        "B": "Chondrosarcoma",
+        "C": "Enchondroma",
+        "D": "Osteochondroma",
+        "E": "Osteosarcoma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Chondroblastoma is an epiphyseal tumor of patients aged 10-25 and does not invade bone.",
+        "B": "A painful, expansile, lucent lesion with chondroid matrix and cortical erosion in a flat bone of a 60-year-old with atypical invasive cartilage is chondrosarcoma.",
+        "C": "Enchondroma is usually asymptomatic, mostly in the hands, and lacks cortical erosion and atypia.",
+        "D": "Osteochondroma is a surface outgrowth continuous with host bone, typically in younger patients near the knee.",
+        "E": "Osteosarcoma is defined by malignant osteoid, not cartilage, and peaks in the 2nd decade."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-014",
+      "question": "A 52-year-old woman has a medullary cartilage tumor in the distal femur. Biopsy shows lobules of well-differentiated hyaline cartilage with mild cellularity, and the pathologist cannot distinguish a benign from a low-grade malignant tumor on histology alone. Which additional finding would most strongly favor chondrosarcoma over enchondroma?",
+      "answers": {
+        "A": "Arcs-and-rings matrix calcification",
+        "B": "Cortical erosion on imaging",
+        "C": "IDH1 mutation in the tumor",
+        "D": "Lobular cartilage architecture",
+        "E": "Medullary location of the tumor"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Arcs-and-rings (stippled) calcification marks cartilage matrix and is seen in both enchondroma and chondrosarcoma.",
+        "B": "Well-differentiated chondrosarcoma can look like enchondroma, so radiologic correlation is essential; cortical erosion or destruction favors chondrosarcoma.",
+        "C": "IDH1 or IDH2 mutations occur in about half of both enchondromas and chondrosarcomas, so they do not separate them.",
+        "D": "Lobular (multinodular) architecture is shared by both benign and malignant cartilage tumors.",
+        "E": "Both enchondroma and central chondrosarcoma arise in the medullary cavity."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-015",
+      "question": "A 32-year-old woman has worsening pain in her right knee. A radiograph shows an 8-cm lytic, expansile lesion with a multiloculated soap bubble appearance extending from the epiphysis into the metaphysis of the distal femur, with little periosteal reaction. The curettage specimen is shown. Laboratory results are below. Which of the following is the most likely diagnosis?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Calcium",
+          "9.4 mg/dL",
+          "8.5-10.5 mg/dL"
+        ],
+        [
+          "Phosphorus",
+          "3.6 mg/dL",
+          "2.5-4.5 mg/dL"
+        ],
+        [
+          "PTH",
+          "38 pg/mL",
+          "15-65 pg/mL"
+        ]
+      ],
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/015.jpg",
+        "caption": "Curettage specimen, H&E",
+        "credit": "Slides p. 69"
+      },
+      "answers": {
+        "A": "Brown tumor of hyperparathyroidism",
+        "B": "Chondroblastoma",
+        "C": "Giant cell tumor of bone",
+        "D": "Osteochondroma",
+        "E": "Osteosarcoma"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "A brown tumor also contains giant cells, but normal calcium and PTH make hyperparathyroidism unlikely.",
+        "B": "Chondroblastoma is epiphyseal and contains giant cells but occurs in skeletally immature patients with chondroid matrix and chicken wire calcification.",
+        "C": "A lytic epiphyseal-metaphyseal soap bubble lesion in a skeletally mature adult, with plump mononuclear cells and evenly distributed osteoclast-like giant cells, is giant cell tumor of bone.",
+        "D": "Osteochondroma is a cartilage-capped surface outgrowth, not a lytic epiphyseal lesion.",
+        "E": "Osteosarcoma is metaphyseal, produces malignant osteoid, and shows atypia."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-016",
+      "question": "A 38-year-old man has a giant cell tumor of the sacrum that cannot be resected without unacceptable neurologic loss. His oncologist starts a monoclonal antibody given subcutaneously. Which of the following is the mechanism of this drug?",
+      "answers": {
+        "A": "Binds and neutralizes RANK ligand",
+        "B": "Blocks the EWSR1-FLI1 fusion protein",
+        "C": "Inhibits mutant IDH1 enzyme activity",
+        "D": "Inhibits the H3.3 G34W histone variant",
+        "E": "Inhibits VEGF-driven tumor angiogenesis"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Denosumab binds RANK ligand and is used for unresectable and metastatic giant cell tumor of bone, whose osteoclast-like giant cells depend on RANKL signaling.",
+        "B": "EWSR1-FLI1 is the aberrant transcription factor of Ewing sarcoma; no antibody against it is used.",
+        "C": "Mutant IDH1 occurs in cartilage tumors such as enchondroma and chondrosarcoma, not giant cell tumor.",
+        "D": "H3.3 G34W is the driver mutation of giant cell tumor, but it is a diagnostic marker (immunostain), not the target of the lecture's therapy.",
+        "E": "VEGF inhibition is not the therapy the lecture names for giant cell tumor of bone."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-017",
+      "question": "A 6-year-old girl is evaluated for breast development and vaginal bleeding. She has large, irregularly bordered café-au-lait macules on her trunk. Radiographs show multiple lucent ground glass lesions in the femurs and pelvis, one with a healing pathologic fracture. Laboratory studies are below. Which of the following best explains the bone lesions?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Estradiol",
+          "62 pg/mL",
+          "<10 pg/mL (prepubertal)"
+        ],
+        [
+          "LH",
+          "<0.1 mIU/mL",
+          "<0.3 mIU/mL (prepubertal)"
+        ],
+        [
+          "FSH",
+          "<0.5 mIU/mL",
+          "<3 mIU/mL (prepubertal)"
+        ]
+      ],
+      "answers": {
+        "A": "Activating Gs alpha mutation raising cAMP",
+        "B": "Biallelic loss of EXT1 heparan sulfate synthesis",
+        "C": "EWSR1 fusion creating an aberrant transcription factor",
+        "D": "Germline TP53 loss impairing apoptosis",
+        "E": "Mosaic IDH1 mutation producing 2-hydroxyglutarate"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "McCune-Albright syndrome (polyostotic fibrous dysplasia, precocious puberty, café-au-lait spots) is caused by a somatic activating GNAS1 mutation of the Gs alpha subunit, which raises cAMP in affected cells.",
+        "B": "EXT1/EXT2 loss causes multiple osteochondromas, which are surface outgrowths, not ground glass lesions.",
+        "C": "EWSR1 fusions drive Ewing sarcoma, a destructive malignant tumor of adolescents.",
+        "D": "Germline TP53 mutation (Li-Fraumeni) predisposes to osteosarcoma, not fibrous dysplasia with endocrine dysfunction.",
+        "E": "Mosaic IDH1/IDH2 mutations cause enchondromatosis (Ollier, Maffucci), not ground glass lesions with endocrine features."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-018",
+      "question": "A 24-year-old man fractures his left femoral neck after a minor fall. Imaging shows a well-marginated, lucent lesion with a ground glass quality that thins and slightly expands the cortex; no other lesions are found. Histology of the lesion is shown. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/018.jpg",
+        "caption": "Lesional tissue, H&E",
+        "credit": "Slides p. 76"
+      },
+      "answers": {
+        "A": "Enchondroma",
+        "B": "Fibrous dysplasia",
+        "C": "Giant cell tumor of bone",
+        "D": "Osteoblastoma",
+        "E": "Osteosarcoma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Enchondroma consists of lobules of hyaline cartilage with stippled calcifications, not woven bone in fibrous stroma.",
+        "B": "Curvilinear trabeculae of woven bone without osteoblastic rimming in bland fibrous stroma, in a ground glass lesion presenting with pathologic fracture, is monostotic fibrous dysplasia.",
+        "C": "Giant cell tumor of bone shows sheets of mononuclear cells with evenly distributed osteoclast-like giant cells.",
+        "D": "Osteoblastoma has osteoid trabeculae prominently rimmed by osteoblasts; fibrous dysplasia characteristically lacks osteoblastic rimming.",
+        "E": "Osteosarcoma has atypical malignant cells producing osteoid with permeative, destructive growth."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-019",
+      "question": "A 15-year-old boy has several weeks of left thigh pain and low-grade fevers. A radiograph shows a destructive, lytic lesion in the diaphysis of the left femur with cortical erosion and a soft tissue mass. Biopsy is shown, and immunostaining for CD99 is strongly positive. Which of the following is the best next step to establish a definitive diagnosis?",
+      "image": {
+        "src": "images/pathology-of-primary-bone-tumors/019.jpg",
+        "caption": "Biopsy of the femoral lesion, H&E",
+        "credit": "Slides p. 82"
+      },
+      "answers": {
+        "A": "Bone scan for additional lesions",
+        "B": "FISH for EWSR1 rearrangement",
+        "C": "Immunostain for histone G34W",
+        "D": "Repeat biopsy for more CD99",
+        "E": "Serum alkaline phosphatase level"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "A bone scan helps with staging but does not establish the tissue diagnosis.",
+        "B": "Sheets of small round blue cells suggest Ewing sarcoma, but CD99 is not specific; molecular confirmation of EWSR1 rearrangement (FISH or NGS) is the definitive test.",
+        "C": "The H3 G34W immunostain identifies giant cell tumor of bone, which is epiphyseal and has giant cells.",
+        "D": "More CD99 staining adds nothing, because CD99 is positive in many other small round cell tumors.",
+        "E": "Alkaline phosphatase is elevated in about half of osteosarcomas and does not diagnose Ewing sarcoma."
+      }
+    },
+    {
+      "id": "msk-pathology-of-primary-bone-tumors-020",
+      "question": "A 20-year-old man has low back pain and right lower quadrant pain. MRI shows a 14-cm destructive mass centered in the right iliac bone that extends into the iliacus and gluteal muscles. Biopsy shows sheets of closely packed small round cells with scant cytoplasm that are positive for CD99 and FLI1 by immunohistochemistry. Which of the following genetic abnormalities is most likely present in the tumor cells?",
+      "answers": {
+        "A": "Activating GNAS1 point mutation",
+        "B": "Biallelic EXT1 inactivation",
+        "C": "H3F3B p.Lys36Met mutation",
+        "D": "IDH1 point mutation",
+        "E": "t(11;22) EWSR1-FLI1 fusion"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Activating GNAS1 mutations cause fibrous dysplasia, a benign fibro-osseous lesion.",
+        "B": "EXT1 inactivation causes osteochondroma, a benign cartilage-capped surface lesion.",
+        "C": "H3F3B K36M is found in more than 95% of chondroblastomas, benign epiphyseal tumors of adolescents.",
+        "D": "IDH1 mutations are found in enchondroma and chondrosarcoma, which are cartilage-forming tumors.",
+        "E": "A destructive pelvic small round cell tumor in a young adult positive for CD99 and FLI1 is Ewing sarcoma; about 90% carry t(11;22)(q24;q12) creating the EWSR1-FLI1 fusion, an aberrant transcription factor."
+      }
+    }
+  ]
+}
