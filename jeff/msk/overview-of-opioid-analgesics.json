@@ -1,0 +1,409 @@
+{
+  "lecture": "Overview of Opioid Analgesics",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-overview-of-opioid-analgesics-001",
+      "question": "A 62-year-old man with metastatic prostate cancer receives intravenous morphine for severe pain. Over several days he develops constipation unresponsive to dietary changes, while his pupils remain 2 mm and his pain is well controlled. Which statement best explains why constipation and miosis persist despite continued dosing?",
+      "answers": {
+        "A": "Morphine is converted to a metabolite that acts only on the gut",
+        "B": "Mu receptors are downregulated in the gut but upregulated in the pupil",
+        "C": "Opioid-induced hyperalgesia selectively sensitizes visceral and ocular tissue",
+        "D": "Tolerance does not develop to the constipating and miotic effects of opioids",
+        "E": "Withdrawal produces a rebound parasympathetic state"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Metabolites such as M-3-G and M-6-G have morphine-like effects but this does not explain persistence of miosis.",
+        "B": "Receptor regulation of this kind is not the mechanism described; the effects persist because tolerance fails to develop.",
+        "C": "Hyperalgesia lowers nociceptor threshold and worsens pain; it does not cause constipation or miosis.",
+        "D": "Tolerance develops to analgesia and many side effects but not to miosis or constipation, so these persist.",
+        "E": "Withdrawal causes autonomic hyperactivity with diarrhea and mydriasis-type features, not constipation."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-002",
+      "question": "A 34-year-old woman is brought to the emergency department with a respiratory rate of 6/min, pinpoint pupils, and unresponsiveness after an overdose. A drug is administered intravenously and her respiratory rate rapidly improves, but she becomes agitated, tachycardic, vomits, and develops diarrhea. Which drug was most likely given?",
+      "answers": {
+        "A": "Buprenorphine",
+        "B": "Methylnaltrexone",
+        "C": "Nalbuphine",
+        "D": "Naloxone",
+        "E": "Naltrexone"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "As a high-affinity partial agonist it may precipitate withdrawal, but it is not used for rapid reversal of overdose.",
+        "B": "A peripherally restricted antagonist that does not cross into the CNS, so it would not reverse respiratory depression.",
+        "C": "A mixed agonist-antagonist; it can reverse some effects but is not the standard pure antagonist for rapid reversal.",
+        "D": "A pure opioid antagonist reverses respiratory depression but can precipitate acute withdrawal in a dependent patient.",
+        "E": "An oral, long-acting antagonist, not used for acute intravenous reversal of overdose."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-003",
+      "question": "A 45-year-old man on long-term oral opioid therapy for chronic back pain has been escalated repeatedly with no added benefit. His pain is now diffuse and worse than before, and a clinician lowers the dose. Which finding would most support opioid-induced hyperalgesia?",
+      "answers": {
+        "A": "Pain began only after the first dose, with immediate onset of euphoria",
+        "B": "Pain improves after the opioid dose is reduced",
+        "C": "Pain is isolated to muscle spasm and responds to naloxone",
+        "D": "Pain is relieved promptly by a further dose increase",
+        "E": "Pupils are dilated and he has diarrhea"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Hyperalgesia develops progressively with persistent exposure, not with the first dose.",
+        "B": "In opioid-induced hyperalgesia, lowering the dose paradoxically decreases hyperalgesia and improves pain control.",
+        "C": "Muscle spasm pain is not opioid-responsive, and this does not describe hyperalgesia.",
+        "D": "Escalation usually worsens hyperalgesia; relief with a higher dose suggests tolerance instead.",
+        "E": "These are signs of withdrawal, not hyperalgesia."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-004",
+      "question": "A 28-year-old man dependent on heroin presents in withdrawal with lacrimation, rhinorrhea, chills, and abdominal cramps. After he receives a drug, his withdrawal symptoms improve and his craving decreases, without a high. The same drug given to a patient taking full-dose methadone would be expected to worsen withdrawal. Which drug is this?",
+      "answers": {
+        "A": "Buprenorphine",
+        "B": "Loperamide",
+        "C": "Meperidine",
+        "D": "Morphine",
+        "E": "Tapentadol"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A high-affinity partial mu agonist treats withdrawal and craving when withdrawal is present but displaces full agonists and can precipitate withdrawal.",
+        "B": "A peripherally acting opioid used for diarrhea that does not enter the CNS meaningfully.",
+        "C": "A full agonist with a neurotoxic metabolite; it would not precipitate withdrawal in a methadone patient.",
+        "D": "A full agonist would relieve withdrawal but would not precipitate it in another opioid-dependent patient.",
+        "E": "A full mu agonist with norepinephrine reuptake inhibition; it would not displace methadone to precipitate withdrawal."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-005",
+      "question": "A 70-year-old woman with renal failure is given an opioid for postoperative pain and develops myoclonus and a generalized seizure. Her serum values are shown below. Which drug most likely caused the seizure?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Creatinine",
+          "4.8 mg/dL",
+          "0.6-1.2 mg/dL"
+        ],
+        [
+          "BUN",
+          "68 mg/dL",
+          "7-20 mg/dL"
+        ],
+        [
+          "Potassium",
+          "5.0 mEq/L",
+          "3.5-5.0 mEq/L"
+        ]
+      ],
+      "answers": {
+        "A": "Fentanyl",
+        "B": "Hydromorphone",
+        "C": "Meperidine",
+        "D": "Naloxone",
+        "E": "Tapentadol"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "It has no active metabolites and is not associated with metabolite-induced seizures.",
+        "B": "It has no active major metabolites, making it useful in renal impairment.",
+        "C": "Its metabolite normeperidine is neurotoxic and renally excreted, so it accumulates in renal impairment and causes seizures.",
+        "D": "It is a pure antagonist and is not the cause of seizures from accumulation in renal failure.",
+        "E": "It lacks serotonergic activity and so does not cause seizures."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-006",
+      "question": "A 52-year-old man taking phenelzine for depression is given an opioid for a kidney stone and develops agitation, fever, and convulsions within hours. Which opioid was most likely administered?",
+      "answers": {
+        "A": "Hydromorphone",
+        "B": "Meperidine",
+        "C": "Morphine",
+        "D": "Nalbuphine",
+        "E": "Oxycodone"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "It has no recognized dangerous interaction with MAO inhibitors in this lecture.",
+        "B": "Meperidine combined with MAO inhibitors causes convulsions and is contraindicated.",
+        "C": "It does not cause convulsions with MAO inhibitors.",
+        "D": "A mixed agonist-antagonist with no MAO inhibitor interaction described.",
+        "E": "It is not associated with this MAO inhibitor interaction."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-007",
+      "question": "A 67-year-old obese man with undiagnosed obstructive sleep apnea receives an opioid after surgery and is found apneic during the night with a normal respiratory rate on the previous check. Which mechanism most accurately explains the unreliability of respiratory rate in this setting?",
+      "answers": {
+        "A": "Opioids can decrease tidal volume, so rate alone may not reflect hypoventilation",
+        "B": "Opioids increase the sensitivity of medullary chemoreceptors to carbon dioxide",
+        "C": "Opioids selectively inhibit the pontine reticular formation during non-REM sleep",
+        "D": "Respiratory depression produced by opioids always lowers arterial pCO2",
+        "E": "Respiratory rate is the most sensitive indicator because tolerance develops quickly"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Respiratory depression may result from reduced rate, reduced tidal volume, or both, so rate alone is unreliable.",
+        "B": "Opioids decrease, not increase, chemoreceptor sensitivity to carbon dioxide.",
+        "C": "The pontine reticular formation is already inactive during non-REM sleep; opioid effects are described differently.",
+        "D": "Opioid respiratory depression raises arterial pCO2.",
+        "E": "Tolerance to respiratory depression does not make rate a reliable indicator."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-008",
+      "question": "A 38-year-old man with chronic pain is hospitalized for acute pancreatitis. A kappa agonist is considered because he has cramping, poorly localized abdominal pain that responds poorly to a standard mu agonist. Which type of pain is this?",
+      "answers": {
+        "A": "Inflammatory pain",
+        "B": "Muscle spasm pain",
+        "C": "Neuropathic pain",
+        "D": "Nociceptive pain",
+        "E": "Visceral pain"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Inflammatory pain is deep and throbbing, with opioids working but not as well as other agents.",
+        "B": "Muscle spasm pain is ineffectively treated by opioids but is described as spasms.",
+        "C": "Neuropathic pain is burning and radiating, and opioids are poor agents for it.",
+        "D": "Nociceptive pain is sharp and responds well to opioids.",
+        "E": "Visceral pain is cramping, squeezing, and poorly localized; opioids are poor visceral analgesics except perhaps kappa agonists."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-009",
+      "question": "A 25-year-old man receives an intravenous opioid that binds mu receptors and hyperpolarizes dorsal horn neurons. Which pair of ion movements best explains this hyperpolarization?",
+      "answers": {
+        "A": "Decreased Ca2+ influx and increased K+ efflux",
+        "B": "Decreased K+ efflux and increased Ca2+ influx",
+        "C": "Increased Ca2+ influx and increased Na+ influx",
+        "D": "Increased Cl- efflux and decreased Na+ efflux",
+        "E": "Increased Na+ influx and decreased K+ efflux"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Opioid receptor activation increases K+ efflux and decreases Ca2+ influx, hyperpolarizing the cell and reducing pain neurotransmitter release.",
+        "B": "This would depolarize the neuron and increase neurotransmitter release.",
+        "C": "This depolarizes neurons, as occurs through NMDA receptors.",
+        "D": "This is not the mechanism of opioid receptor signaling.",
+        "E": "This would produce depolarization."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-010",
+      "question": "A 41-year-old man is prescribed a drug for diarrhea. It is a phenyl-N-methylpiperidine derivative that is poorly soluble, undergoes efficient enterohepatic circulation, and has low systemic levels with little brain distribution. At the recommended dose he has no euphoria. Which drug is this?",
+      "answers": {
+        "A": "Fentanyl",
+        "B": "Loperamide",
+        "C": "Meperidine",
+        "D": "Methadone",
+        "E": "Morphine"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "It is highly lipophilic and crosses the blood-brain barrier rapidly.",
+        "B": "Its low solubility and enterohepatic circulation give low systemic levels and little CNS penetration.",
+        "C": "It has central opioid effects and a neurotoxic metabolite.",
+        "D": "It is a different chemical entity with central actions and a long half-life.",
+        "E": "It is the prototype central opioid with analgesic and euphoric effects."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-011",
+      "question": "A 55-year-old man with opioid use disorder is considering a buprenorphine-containing sublingual product that also contains a second drug. What is the purpose of the second drug in this product?",
+      "answers": {
+        "A": "Loperamide to prevent constipation",
+        "B": "Methadone to extend the half-life",
+        "C": "Naloxone sequestered to deter abuse",
+        "D": "Naltrexone to treat concurrent alcoholism",
+        "E": "Tramadol to add serotonergic analgesia"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Loperamide is not part of this product.",
+        "B": "Methadone is not included.",
+        "C": "Suboxone contains naloxone, which is sequestered when taken as intended and deters misuse by injection.",
+        "D": "Naltrexone is a separate oral antagonist and is not in this product.",
+        "E": "Tramadol is not included."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-012",
+      "question": "A 30-year-old woman receives a drug for postoperative pain. The drug is a mu agonist that also inhibits norepinephrine reuptake. Her pharmacist notes it does not require P450-2D6 activation and does not affect serotonin. Which drug is this?",
+      "answers": {
+        "A": "Codeine",
+        "B": "Nalbuphine",
+        "C": "Oliceridine",
+        "D": "Tapentadol",
+        "E": "Tramadol"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "It requires P450-2D6 for activation and is not a norepinephrine reuptake inhibitor.",
+        "B": "It is a mixed agonist-antagonist without reuptake inhibition.",
+        "C": "It is a G protein-biased mu agonist without monoamine reuptake inhibition.",
+        "D": "It is a dual-action mu agonist and NE reuptake inhibitor, active as the parent drug, with no 5-HT activity.",
+        "E": "It inhibits serotonin reuptake as well and requires P450-2D6 activation."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-013",
+      "question": "A 36-year-old man taking an opioid and an SSRI for depression develops agitation, tremor, hyperthermia, and diarrhea. The opioid is a weak mu agonist that inhibits norepinephrine and serotonin reuptake. Which opioid was he most likely prescribed?",
+      "answers": {
+        "A": "Butorphanol",
+        "B": "Fentanyl",
+        "C": "Hydromorphone",
+        "D": "Naloxone",
+        "E": "Tramadol"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "A mixed agonist-antagonist without reuptake inhibition.",
+        "B": "A potent mu agonist with no meaningful monoamine reuptake inhibition.",
+        "C": "A mu agonist without serotonergic activity.",
+        "D": "A pure antagonist that does not cause serotonin syndrome.",
+        "E": "It inhibits serotonin and norepinephrine reuptake and may precipitate serotonin syndrome."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-014",
+      "question": "A patient receives a new opioid and the clinical trial reports that analgesia is preserved while respiratory depression and constipation are reduced. Which mechanism most likely explains this profile?",
+      "answers": {
+        "A": "Antagonism at the kappa receptor with no mu activity",
+        "B": "Increased recruitment of beta-arrestin-2",
+        "C": "Peripheral restriction preventing entry to the CNS",
+        "D": "Reduced recruitment of beta-arrestin-2 with preserved G protein signaling",
+        "E": "Selective delta receptor agonism in the periphery"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Kappa antagonism alone does not produce analgesia.",
+        "B": "Beta-arrestin recruitment drives respiratory depression and constipation.",
+        "C": "Peripheral restriction would eliminate central analgesia.",
+        "D": "A G protein-biased ligand such as oliceridine spares the beta-arrestin pathway that drives typical opioid side effects.",
+        "E": "No clinically available delta agonist exists and this is not the described mechanism."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-015",
+      "question": "A 60-year-old woman recovering from colectomy develops postoperative ileus after receiving opioids. She needs ongoing central analgesia. Which drug would best treat the ileus without reducing her analgesia?",
+      "answers": {
+        "A": "Alvimopan",
+        "B": "Naloxone",
+        "C": "Naltrexone",
+        "D": "Pentazocine",
+        "E": "Tramadol"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A peripherally restricted mu antagonist increases GI motility while preserving central analgesia.",
+        "B": "It crosses into the CNS and would reverse analgesia.",
+        "C": "It is centrally acting and would reverse analgesia and precipitate withdrawal.",
+        "D": "A mixed agonist-antagonist with central effects that does not treat ileus.",
+        "E": "A dual-action opioid that would not treat opioid-induced ileus."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-016",
+      "question": "A 48-year-old man who recovered from heroin addiction is started on an oral drug that is a pure opioid antagonist with a long duration of action and is also used for alcohol use disorder. Which adverse effect should be monitored?",
+      "answers": {
+        "A": "Hepatotoxicity",
+        "B": "Ileus",
+        "C": "Respiratory depression",
+        "D": "Serotonin syndrome",
+        "E": "Torsades de pointes"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Naltrexone is metabolized by the liver and can cause liver toxicity.",
+        "B": "This is an opioid agonist effect, not an antagonist effect.",
+        "C": "Pure antagonists do not depress respiration in a drug-free person.",
+        "D": "This is a feature of tramadol and tapentadol, not of naltrexone.",
+        "E": "This is not a described adverse effect of naltrexone in this lecture."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-017",
+      "question": "A 29-year-old woman maintained on methadone for opioid use disorder has her dose increased and is found sedated and bradypneic five days later. Which property of methadone best explains this late respiratory depression?",
+      "answers": {
+        "A": "Active glucuronide metabolites that accumulate in the kidney",
+        "B": "Ceiling effect on respiratory depression",
+        "C": "Long half-life, with about 5 days to reach steady state",
+        "D": "Rapid onset of tolerance to respiratory effects",
+        "E": "Release of histamine causing delayed bronchospasm"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "This describes morphine-type metabolites, not the main issue with methadone.",
+        "B": "Methadone does not have a ceiling for respiratory depression.",
+        "C": "Methadone accumulates slowly, so respiratory depression can appear late and dose titration must be slow.",
+        "D": "Tolerance would reduce, not delay, respiratory depression.",
+        "E": "Methadone does not liberate histamine."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-018",
+      "question": "A 35-year-old man takes a mixed agonist-antagonist opioid for pain. He later receives morphine for a procedure and has little analgesia, and when opioid-dependent he becomes agitated after a dose. Which receptor activity of the mixed agonist-antagonist explains both observations?",
+      "answers": {
+        "A": "Agonism at the delta receptor only",
+        "B": "Antagonism at the kappa receptor",
+        "C": "Antagonism at the mu receptor in the presence of a full agonist",
+        "D": "Full agonism at the mu receptor",
+        "E": "Inhibition of norepinephrine reuptake"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Delta agonism does not account for antagonizing morphine.",
+        "B": "These drugs are kappa agonists.",
+        "C": "These drugs act as antagonists at mu receptors when a full agonist is present, reducing analgesia and precipitating withdrawal in dependent patients.",
+        "D": "A full mu agonist would add to morphine's effect, not oppose it.",
+        "E": "This is a property of dual-action opioids, not mixed agonist-antagonists."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-019",
+      "question": "A 44-year-old woman receives an opioid that produces dysphoria, hallucinations, and diuresis, with spinal analgesia. Stimulation of which receptor most likely accounts for these effects?",
+      "answers": {
+        "A": "Alpha-2 adrenergic",
+        "B": "Delta",
+        "C": "Kappa",
+        "D": "Mu",
+        "E": "NK-1"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "This mediates tramadol and clonidine effects, not these opioid effects.",
+        "B": "Delta activation produces supraspinal and spinal analgesia without these effects.",
+        "C": "Kappa activation causes spinal analgesia, sedation, dysphoria, diuresis, and psychotomimetic effects.",
+        "D": "Mu activation produces supraspinal analgesia, euphoria, respiratory depression, and miosis.",
+        "E": "This is the receptor for substance P in the dorsal horn, not an opioid receptor."
+      }
+    },
+    {
+      "id": "msk-overview-of-opioid-analgesics-020",
+      "question": "A 58-year-old man undergoes surgery and is treated with a rescue opioid regimen. His surgeon wants to limit long-term use. According to the lecture, after how many days of prescription opioids can persistent use at six months begin?",
+      "answers": {
+        "A": "1 day",
+        "B": "14 days",
+        "C": "30 days",
+        "D": "5 days",
+        "E": "90 days"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "The lecture states risk rises each day, but identifies five days as the point where persistent use begins.",
+        "B": "This is longer than the minimum stated in the lecture.",
+        "C": "This is much longer than the minimum stated.",
+        "D": "Persistent opioid use at six months can begin with as little as five days of prescription opioids.",
+        "E": "This is much longer than the minimum stated."
+      }
+    }
+  ]
+}
