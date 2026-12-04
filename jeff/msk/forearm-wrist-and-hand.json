@@ -1,0 +1,392 @@
+{
+  "lecture": "Forearm Wrist and Hand",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "questions": [
+    {
+      "id": "msk-forearm-wrist-and-hand-001",
+      "question": "A 4-year-old boy is brought to the emergency department after his parents swung him by the hands at a playground and he screamed in pain. Sensation throughout the limb is normal. He holds the elbow slightly flexed and the forearm pronated. When asked to reach for a toy, he cannot extend the wrist or the fingers at the metacarpophalangeal joints, although elbow flexion is intact. Compression of which structure best explains these findings?",
+      "answers": {
+        "A": "Anterior interosseous nerve by a dislocated distal radioulnar joint",
+        "B": "Deep radial branch by a subluxated head of the radius",
+        "C": "Median nerve by a lunate dislocated into the carpal tunnel",
+        "D": "Posterior cord by an anteriorly dislocated humeral head",
+        "E": "Ulnar nerve by a fractured hook of the hamate"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The anterior interosseous nerve supplies the lateral FDP, flexor pollicis longus and pronator quadratus, so its loss weakens flexion, not extension.",
+        "B": "Traction subluxates the radial head out of the annular ligament, and the deep branch of the radial nerve (the posterior interosseous nerve) passing around it supplies the wrist and finger extensors and carries no skin sensation.",
+        "C": "Median nerve compression in the carpal tunnel causes lateral palm-side digit paresthesia and thenar weakness, not loss of extension.",
+        "D": "A posterior cord injury would also affect the axillary nerve and the proximal radial nerve (triceps) and would cause cutaneous sensory loss.",
+        "E": "Ulnar compression at Guyon's canal weakens intrinsic hand muscles and numbs the medial one and a half digits; it does not cause wrist drop."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-002",
+      "question": "A 48-year-old man is evaluated before a radial forearm free flap. The examiner compresses the vessels at the medial and lateral aspects of the distal forearm while the patient clenches the fist, and the palm blanches (image a). Pressure is then released only from the lateral vessel while the medial vessel stays compressed, and the palm flushes red within seconds (image b). Which conclusion is best supported by this finding?",
+      "image": {
+        "src": "images/forearm-wrist-and-hand/002.jpg",
+        "caption": "Allen test: (a) both vessels compressed, (b) lateral vessel released",
+        "credit": "Lecture notes p. 2"
+      },
+      "answers": {
+        "A": "Radial artery is occluded and does not reach the palmar arches",
+        "B": "Radial artery is patent and perfuses the palmar arches",
+        "C": "Superficial palmar arch receives no supply from the radial artery",
+        "D": "Ulnar artery is occluded and does not reach the palmar arches",
+        "E": "Ulnar artery is patent and perfuses the palmar arches"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "If the radial artery were occluded, releasing it would not restore color to the hand.",
+        "B": "The lateral vessel is the radial artery; rapid reperfusion with the ulnar artery still compressed shows the radial artery is open and fills the arches (mainly the deep arch, with a branch to the superficial arch).",
+        "C": "Whole-palm reperfusion through the radial artery shows its flow reaches both arches through their anastomoses.",
+        "D": "The ulnar artery was compressed the whole time, so its patency cannot be judged from this step.",
+        "E": "The ulnar artery stayed compressed during reperfusion, so this test step says nothing about it."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-003",
+      "question": "A 41-year-old man falls backward onto his outstretched hand during a football game. He has severe tenderness in the triangular depression on the dorsolateral wrist that appears when the thumb is extended. Radiographs confirm a displaced fracture of the bone forming the floor of this depression. Which complication is this patient at greatest risk of developing?",
+      "answers": {
+        "A": "Acute compression of the median nerve in the carpal tunnel",
+        "B": "Avascular necrosis of the proximal fracture fragment",
+        "C": "Compression of the ulnar nerve in Guyon's canal",
+        "D": "Injury to the superficial branch of the radial nerve",
+        "E": "Tear of the triangular fibrocartilaginous complex"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Acute carpal tunnel compression follows a lunate dislocation, not a scaphoid fracture.",
+        "B": "The scaphoid is supplied by a radial artery branch entering distally and flowing proximally, so a displaced fracture can cut off the proximal segment.",
+        "C": "Ulnar nerve impingement at the wrist follows a hook of hamate fracture.",
+        "D": "This branch runs in the subcutis over the snuffbox and is not the main concern of the fracture itself.",
+        "E": "The TFCC lies on the ulnar side of the wrist; it can tear in a FOOSH but is not the complication of a scaphoid fracture."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-004",
+      "question": "A 27-year-old woman who plays tennis competitively has elbow pain that becomes unbearable by the end of each match. Examination shows point tenderness over the lateral epicondyle of the humerus, and pain worsens with resisted wrist extension. The muscle most likely involved shares its proximal attachment with which other muscle?",
+      "answers": {
+        "A": "Brachioradialis",
+        "B": "Extensor carpi radialis longus",
+        "C": "Extensor carpi ulnaris",
+        "D": "Extensor pollicis longus",
+        "E": "Flexor carpi radialis"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Brachioradialis arises from the lateral supraepicondylar ridge, not the common extensor tendon.",
+        "B": "ECRL arises from the lateral supraepicondylar ridge, above the common extensor tendon.",
+        "C": "Tennis elbow is overuse of the common extensor tendon on the lateral epicondyle, shared by ECRB, extensor digitorum, extensor digiti minimi and extensor carpi ulnaris.",
+        "D": "EPL is a deep-layer muscle arising from the posterior middle third of the ulna.",
+        "E": "FCR arises from the medial epicondyle via the common flexor tendon, the site of golfer's elbow."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-005",
+      "question": "A 35-year-old man falls from a ladder onto his outstretched, hyperextended hand. Within hours he develops tingling and numbness over the palmar surface of the thumb, index and middle fingers. A lateral radiograph shows that one carpal bone of the proximal row has been displaced anteriorly while the others remain posterior. Which bone is most likely displaced?",
+      "answers": {
+        "A": "Hamate",
+        "B": "Lunate",
+        "C": "Pisiform",
+        "D": "Scaphoid",
+        "E": "Trapezium"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The hamate is the second most fractured carpal bone, usually at its hook, which affects the ulnar nerve.",
+        "B": "The lunate is the most frequently dislocated carpal bone; it is extruded anteriorly into the carpal tunnel and compresses the median nerve.",
+        "C": "The pisiform sits on the triquetrum and is not part of the wrist joint or the carpal tunnel floor.",
+        "D": "The scaphoid is the most frequently fractured carpal bone; its main risk is avascular necrosis, not median nerve compression.",
+        "E": "The trapezium is a distal-row bone forming the lateral wall of the carpal tunnel and is not classically dislocated."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-006",
+      "question": "A 52-year-old woman has 6 months of nighttime tingling and numbness in the palmar surfaces of the thumb, index, middle and lateral half of the ring finger. On examination the thenar eminence is wasted, but sensation over the lateral palm itself is normal. Which feature of the nerve explains the preserved sensation over the lateral palm?",
+      "answers": {
+        "A": "Its anterior interosseous branch supplies the palmar skin",
+        "B": "Its digital branches travel through Guyon's canal at the wrist",
+        "C": "Its palmar branch passes superficial to the flexor retinaculum",
+        "D": "Its recurrent branch arises proximal to the flexor retinaculum",
+        "E": "Its superficial branch runs deep to the brachioradialis"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The anterior interosseous nerve is motor to deep forearm flexors and gives sensory fibers only to the carpal bones.",
+        "B": "Guyon's canal carries the ulnar nerve and artery, not branches of the median nerve.",
+        "C": "The palmar branch of the median nerve leaves just proximal to the carpal tunnel and runs over the flexor retinaculum, so it escapes compression.",
+        "D": "The recurrent branch arises in the hand and supplies the thenar muscles, which are weak here.",
+        "E": "That describes the superficial branch of the radial nerve, which supplies the dorsolateral hand."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-007",
+      "question": "A 30-year-old man has a deep laceration of the anterior forearm just distal to the elbow. Afterward he cannot form a circle with the tip of his thumb and index finger; he can flex the index finger at the PIP joint but not at the DIP joint, and he cannot flex the thumb at the interphalangeal joint. Sensation of the hand is normal. Weakness of which additional muscle is most likely?",
+      "answers": {
+        "A": "Abductor pollicis brevis",
+        "B": "Extensor carpi radialis longus",
+        "C": "Flexor carpi ulnaris",
+        "D": "Palmar interossei",
+        "E": "Pronator quadratus"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Abductor pollicis brevis is supplied by the recurrent branch of the median nerve in the hand.",
+        "B": "ECRL is supplied by the radial nerve.",
+        "C": "Flexor carpi ulnaris is supplied by the ulnar nerve, which is intact.",
+        "D": "The palmar interossei are supplied by the deep branch of the ulnar nerve.",
+        "E": "This is an anterior interosseous nerve injury; the AIN supplies the lateral half of FDP, flexor pollicis longus and pronator quadratus."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-008",
+      "question": "A 45-year-old man rests his elbows on a hard desk for long hours. He now has numbness over the medial one and a half fingers. With the PIP joint of the little finger held in extension by the examiner, he cannot flex its DIP joint, but he can still flex the index finger's DIP joint. Which muscle explains the DIP finding?",
+      "answers": {
+        "A": "Flexor digiti minimi brevis",
+        "B": "Flexor digitorum profundus",
+        "C": "Flexor digitorum superficialis",
+        "D": "Lumbrical of the fifth digit",
+        "E": "Palmar interosseous of the fifth digit"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Flexor digiti minimi brevis flexes digit 5 only at the MCP joint.",
+        "B": "FDP is the only muscle that flexes the DIP joints; its medial half (digits 4 and 5) is supplied by the ulnar nerve and its lateral half by the anterior interosseous nerve.",
+        "C": "FDS inserts on the middle phalanges and flexes the PIP joints, and it is supplied by the median nerve.",
+        "D": "Lumbricals flex the MCP joints and extend the IP joints.",
+        "E": "Palmar interossei adduct the digits at the MCP joints."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-009",
+      "question": "A 38-year-old cyclist completes a week-long ride, leaning on the handlebars for hours each day. He now has numbness over the palmar and dorsal surfaces of the little finger and medial half of the ring finger, and he cannot hold a sheet of paper between his extended fingers against resistance. Sensation over the medial palm is intact. Where is the nerve most likely compressed?",
+      "answers": {
+        "A": "Between the heads of the flexor carpi ulnaris",
+        "B": "Between the heads of the pronator teres",
+        "C": "Deep to the flexor retinaculum in the carpal tunnel",
+        "D": "Within Guyon's canal at the wrist",
+        "E": "Within the supinator muscle"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Compression at the elbow would also weaken FDP to digits 4 and 5 and the flexor carpi ulnaris, which the vignette does not describe.",
+        "B": "The median nerve passes between the pronator teres heads; its compression does not affect the interossei.",
+        "C": "The carpal tunnel holds the median nerve, which supplies the lateral digits.",
+        "D": "Handlebar palsy compresses the ulnar nerve in Guyon's canal; the palmar cutaneous branch leaves before the canal, so medial palm sensation is spared while the interossei are weakened.",
+        "E": "The deep branch of the radial nerve passes through the supinator and supplies extensors, not intrinsic hand muscles."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-010",
+      "question": "A 62-year-old woman with osteoporosis trips and falls onto her outstretched hand. Her wrist is swollen and deformed. A lateral radiograph shows a transverse fracture of the distal radius with the distal fragment displaced posteriorly; the ulna is intact. Which diagnosis is most likely?",
+      "answers": {
+        "A": "Colles fracture",
+        "B": "Hamate hook fracture",
+        "C": "Nightstick fracture",
+        "D": "Scaphoid fracture",
+        "E": "Smith fracture"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A distal radius fracture with the distal fragment displaced posteriorly is a Colles fracture, a classic FOOSH injury.",
+        "B": "A hook of hamate fracture is a carpal fracture that can impinge on the ulnar nerve and artery.",
+        "C": "A nightstick fracture is an isolated fracture of the ulna, often from direct trauma.",
+        "D": "A scaphoid fracture causes snuffbox tenderness and does not involve the radius.",
+        "E": "A Smith fracture is a distal radius fracture with the distal fragment displaced anteriorly."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-011",
+      "question": "A 36-year-old man has a penetrating injury to the palm that damages the deep branch of the ulnar nerve. With the hand flat on the table, he cannot move his middle finger toward the thumb or toward the little finger, although he can flex and extend it normally. Which muscles explain this deficit?",
+      "answers": {
+        "A": "Dorsal interossei",
+        "B": "Extensor digitorum",
+        "C": "Flexor digitorum superficialis",
+        "D": "Lumbricals",
+        "E": "Palmar interossei"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Two dorsal interossei act on digit 3, and movement of the middle finger away from its own axis in either direction counts as abduction; all are supplied by the deep ulnar branch.",
+        "B": "Extensor digitorum is supplied by the deep branch of the radial nerve and extends the digits.",
+        "C": "FDS flexes the PIP joints and is supplied by the median nerve.",
+        "D": "The lumbricals flex the MCP joints and extend the IP joints; they do not move the digits side to side.",
+        "E": "The palmar interossei adduct digits 2, 4 and 5; the middle finger has none."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-012",
+      "question": "A 48-year-old golfer has 2 months of medial elbow pain that worsens with gripping the club. Examination shows tenderness just distal to the medial epicondyle, and pain is reproduced by resisted wrist flexion. Which muscle most likely shares the inflamed tendon of origin?",
+      "answers": {
+        "A": "Brachioradialis",
+        "B": "Extensor carpi radialis brevis",
+        "C": "Flexor carpi radialis",
+        "D": "Flexor pollicis longus",
+        "E": "Pronator quadratus"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Brachioradialis arises from the lateral supraepicondylar ridge.",
+        "B": "ECRB arises from the lateral epicondyle via the common extensor tendon, the site of tennis elbow.",
+        "C": "Golfer's elbow is inflammation of the common flexor tendon on the medial epicondyle, the origin of flexor carpi radialis among others.",
+        "D": "FPL arises from the anterior radius and lateral interosseous membrane.",
+        "E": "Pronator quadratus arises from the distal anterior ulna."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-013",
+      "question": "A 24-year-old woman lacerates the base of her thenar eminence on broken glass. Afterward she cannot touch the tip of her thumb to the pad of her little finger. She can adduct her thumb against resistance, and sensation of the thumb and lateral palm is normal. Which nerve was most likely cut?",
+      "answers": {
+        "A": "Anterior interosseous nerve",
+        "B": "Deep branch of the ulnar nerve",
+        "C": "Palmar branch of the median nerve",
+        "D": "Recurrent branch of the median nerve",
+        "E": "Superficial branch of the radial nerve"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "The AIN supplies deep forearm flexors, including flexor pollicis longus, not the thenar muscles.",
+        "B": "The deep ulnar branch supplies adductor pollicis, which is intact here.",
+        "C": "The palmar branch is cutaneous to the lateral palm, which has normal sensation.",
+        "D": "The recurrent branch supplies opponens pollicis, abductor pollicis brevis and flexor pollicis brevis; it is purely motor, so sensation is spared.",
+        "E": "This branch is cutaneous to the dorsolateral hand and has no motor function."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-014",
+      "question": "A 33-year-old man has an injury that compresses a nerve near the elbow. He reports numbness over the lateral dorsum of the hand, but he can extend his wrist and fingers normally, and grip strength is normal. Which nerve was most likely injured?",
+      "answers": {
+        "A": "Anterior interosseous nerve",
+        "B": "Deep branch of the radial nerve",
+        "C": "Palmar branch of the ulnar nerve",
+        "D": "Recurrent branch of the median nerve",
+        "E": "Superficial branch of the radial nerve"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "The AIN is motor to deep anterior forearm muscles and has no skin territory on the dorsum.",
+        "B": "The deep branch supplies the extensors, which are working normally.",
+        "C": "This branch supplies skin of the medial palm.",
+        "D": "The recurrent branch is motor to the thenar muscles.",
+        "E": "The superficial radial branch runs deep to brachioradialis and is cutaneous to the lateral dorsum of the hand, with no motor fibers."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-015",
+      "question": "A 26-year-old woman has a stab wound to the posterior forearm that injures a nerve just after it emerges from the supinator muscle. On examination she can extend her wrist, but she cannot extend her thumb or extend the index finger independently of the other digits. According to the scheme taught, which muscle is spared because it is supplied before this point?",
+      "answers": {
+        "A": "Abductor pollicis longus",
+        "B": "Extensor carpi ulnaris",
+        "C": "Extensor indicis",
+        "D": "Extensor pollicis brevis",
+        "E": "Extensor pollicis longus"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "APL is supplied by the posterior interosseous nerve, distal to the supinator.",
+        "B": "In the scheme taught, ECU is supplied by the deep branch of the radial nerve before it becomes the posterior interosseous nerve.",
+        "C": "Extensor indicis is supplied by the posterior interosseous nerve, so it is weak here.",
+        "D": "EPB is supplied by the posterior interosseous nerve, so it is weak here.",
+        "E": "EPL is supplied by the posterior interosseous nerve, so it is weak here."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-016",
+      "question": "A 22-year-old man is stabbed in the dorsolateral wrist, in the depression bounded by the tendons of extensor pollicis brevis anteriorly and extensor pollicis longus posteriorly. There is brisk pulsatile bleeding from the wound. Which vessel is most likely injured?",
+      "answers": {
+        "A": "Anterior interosseous artery",
+        "B": "Princeps pollicis artery",
+        "C": "Radial artery",
+        "D": "Superficial palmar arch",
+        "E": "Ulnar artery"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The anterior interosseous artery runs on the anterior interosseous membrane with the AIN.",
+        "B": "The princeps pollicis arises from the radial artery in the palm at the origin of the deep arch.",
+        "C": "The radial artery passes through the anatomical snuffbox and gives off a dorsal carpal branch there.",
+        "D": "The superficial palmar arch lies in the palm, continued mainly from the ulnar artery.",
+        "E": "The ulnar artery enters the hand on the medial side through Guyon's canal."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-017",
+      "question": "A 55-year-old woman with carpal tunnel syndrome undergoes surgical release. The surgeon divides the band forming the anterior boundary of the tunnel, exposing the median nerve. Which other structure is most likely found within the tunnel beside the nerve?",
+      "answers": {
+        "A": "Flexor carpi ulnaris tendon",
+        "B": "Flexor pollicis longus tendon",
+        "C": "Palmar branch of the median nerve",
+        "D": "Palmaris longus tendon",
+        "E": "Ulnar nerve and artery"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Flexor carpi ulnaris inserts on the pisiform, hamate and metacarpal 5 and does not pass through the tunnel.",
+        "B": "The carpal tunnel holds the median nerve and nine tendons: four FDS, four FDP and flexor pollicis longus.",
+        "C": "The palmar branch runs superficial to the flexor retinaculum, outside the tunnel.",
+        "D": "Palmaris longus inserts into the palmar aponeurosis, superficial to the flexor retinaculum.",
+        "E": "The ulnar nerve and artery pass through Guyon's canal, not the carpal tunnel."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-018",
+      "question": "A 58-year-old man has an injury to the deep branch of the ulnar nerve in the palm. Examination shows that he can still flex the index and middle fingers at the MCP joints with the interphalangeal joints extended, but this movement is weak in the ring and little fingers. Which statement explains the preserved movement in the index and middle fingers?",
+      "answers": {
+        "A": "Their dorsal interossei are supplied by the median nerve",
+        "B": "Their flexor digitorum profundus is supplied by the ulnar nerve",
+        "C": "Their lumbricals are supplied by the median nerve",
+        "D": "Their palmar interossei are supplied by the radial nerve",
+        "E": "Their superficialis tendons are supplied by the ulnar nerve"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "All seven interossei are supplied by the deep branch of the ulnar nerve.",
+        "B": "FDP to digits 2 and 3 is supplied by the anterior interosseous nerve, and FDP flexes the IP joints, not MCP flexion with IP extension.",
+        "C": "The lumbricals of digits 2 and 3 are supplied by digital branches of the median nerve, those of digits 4 and 5 by the deep ulnar branch.",
+        "D": "The radial nerve supplies no intrinsic hand muscles.",
+        "E": "FDS is entirely supplied by the median nerve and flexes the PIP joints."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-019",
+      "question": "A 40-year-old woman undergoes surgery on the forearm. The surgeon traces the ulnar artery and finds a short branch that approaches the interosseous membrane and divides into two vessels. One branch runs on the anterior surface of the membrane alongside a branch of the median nerve. Which muscle does this accompanying nerve supply?",
+      "answers": {
+        "A": "Flexor carpi ulnaris",
+        "B": "Flexor digitorum superficialis",
+        "C": "Flexor pollicis longus",
+        "D": "Palmaris longus",
+        "E": "Pronator teres"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Flexor carpi ulnaris is supplied by the ulnar nerve.",
+        "B": "FDS is supplied by the main median nerve, not the AIN.",
+        "C": "The common interosseous artery gives the anterior interosseous artery, which runs with the anterior interosseous nerve; the AIN supplies flexor pollicis longus, the lateral FDP and pronator quadratus.",
+        "D": "Palmaris longus is supplied by the main median nerve.",
+        "E": "Pronator teres is supplied by the main median nerve as it passes between its two heads."
+      }
+    },
+    {
+      "id": "msk-forearm-wrist-and-hand-020",
+      "question": "A 19-year-old man falls onto his outstretched hand while skateboarding. He has pain and tenderness on the ulnar side of the wrist, just distal to the ulna, which worsens with ulnar deviation and forearm rotation. Radiographs show no fracture. Which structure is most likely injured?",
+      "answers": {
+        "A": "Annular ligament",
+        "B": "Flexor retinaculum",
+        "C": "Interosseous membrane",
+        "D": "Palmar carpal ligament",
+        "E": "Triangular fibrocartilaginous complex"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "The annular ligament holds the radial head in place at the proximal radioulnar joint.",
+        "B": "The flexor retinaculum forms the roof of the carpal tunnel.",
+        "C": "The interosseous membrane joins the shafts of the radius and ulna, with fibers running from superior radius to inferior ulna.",
+        "D": "The palmar carpal ligament is the anterior boundary of Guyon's canal.",
+        "E": "The TFCC (radioulnar ligaments, articular disc and ulnar collateral ligament) secures the distal ulna and is injured by overuse or a FOOSH."
+      }
+    }
+  ]
+}
