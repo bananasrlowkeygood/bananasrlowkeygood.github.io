@@ -124,6 +124,15 @@
       aspect-ratio: 16 / 9;
     }
 
+    .week-group { display: flex; flex-direction: column; gap: 0.65rem; }
+    .week-group + .week-group { margin-top: 1.2rem; }
+    .week-title {
+      display: flex; align-items: baseline; gap: 0.5rem;
+      padding: 0 0.25rem; color: #14111a; font-size: 0.9rem;
+    }
+    .week-dates { font-size: 0.76rem; color: #5c4f7a; opacity: 0.6; white-space: nowrap; }
+    .week-count { margin-left: auto; font-size: 0.74rem; color: #5c4f7a; opacity: 0.55; white-space: nowrap; }
+
     .note {
       font-size: 0.85rem;
       color: #5c4f7a;
@@ -167,18 +176,43 @@
     // "1 Bone Remodeling Cycle.mp4" -> "Bone Remodeling Cycle"
     function label(file) { return file.replace(/\.mp4$/i, "").replace(/^\d+\s+/, ""); }
 
-    function render(data) {
-      const stems = Object.keys(data).sort();
-      if (!stems.length) { note("no videos yet"); return; }
-      list.innerHTML = stems.map(stem => {
-        const { date, course, title } = split(stem);
-        const rows = data[stem].map(f =>
-          `<button type="button" class="video-link" data-src="${esc(HOST + "videos/" + encodeURIComponent(stem) + "/" + encodeURIComponent(f))}">${esc(label(f))}</button>`
-        ).join("");
-        return `<div class="card">
+    // "11/30 – 12/4" -> a range of month*32+day, so "12.01" can be placed in it.
+    function ord(m, d) { return Number(m) * 32 + Number(d); }
+    function inWeek(date, dates) {
+      const r = (dates || "").match(/(\d+)\/(\d+)\D+(\d+)\/(\d+)/);
+      if (!r) return false;
+      const [mm, dd] = date.split(".");
+      const x = ord(mm, dd), a = ord(r[1], r[2]), b = ord(r[3], r[4]);
+      return a <= b ? (x >= a && x <= b) : (x >= a || x <= b);
+    }
+
+    function card(stem, files) {
+      const { date, course, title } = split(stem);
+      const rows = files.map(f =>
+        `<button type="button" class="video-link" data-src="${esc(HOST + "videos/" + encodeURIComponent(stem) + "/" + encodeURIComponent(f))}">${esc(label(f))}</button>`
+      ).join("");
+      return `<div class="card">
           <div class="card-head"><span class="lecture-name">${esc(title)}</span><span class="lecture-meta">${esc((date + " " + course).trim())}</span></div>
           <div class="video-list">${rows}</div>
         </div>`;
+    }
+
+    // Grouped by the same weeks as the quizzes (jeff's weeks.json); anything
+    // outside every week still shows, under its own heading.
+    function render(data, weeks) {
+      const stems = Object.keys(data).sort();
+      if (!stems.length) { note("no videos yet"); return; }
+      const left = new Set(stems), groups = [];
+      weeks.forEach(w => {
+        const items = stems.filter(s => left.has(s) && inWeek(split(s).date, w.dates));
+        items.forEach(s => left.delete(s));
+        if (items.length) groups.push({ name: w.name, dates: w.dates, items });
+      });
+      if (left.size) groups.push({ name: groups.length ? "Not yet scheduled" : "", dates: "", items: [...left] });
+      list.innerHTML = groups.map(g => {
+        const n = g.items.reduce((s, x) => s + data[x].length, 0);
+        const head = g.name ? `<div class="week-title"><span>${esc(g.name)}</span>${g.dates ? `<span class="week-dates">${esc(g.dates)}</span>` : ""}<span class="week-count">${n} video${n !== 1 ? "s" : ""}</span></div>` : "";
+        return `<div class="week-group">${head}${g.items.map(s => card(s, data[s])).join("")}</div>`;
       }).join("");
     }
 
@@ -200,9 +234,13 @@
       b.after(v);
     });
 
-    fetch(HOST + "videos.json?t=" + Date.now())
-      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(render)
+    const weeks = fetch("../jeff/msk/weeks.json?t=" + Date.now())
+      .then(r => r.ok ? r.json() : {}).then(d => Array.isArray(d.weeks) ? d.weeks : []).catch(() => []);
+    Promise.all([
+      fetch(HOST + "videos.json?t=" + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      weeks,
+    ])
+      .then(([data, w]) => render(data, w))
       .catch(() => note("couldn't load the videos"));
   </script>
 </body>
