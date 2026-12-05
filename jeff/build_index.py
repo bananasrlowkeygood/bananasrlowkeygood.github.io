@@ -93,8 +93,9 @@ for block in sorted(p for p in ROOT.iterdir() if p.is_dir()):
             "name": data.get("lecture") or f.name,
             "count": len(data.get("questions") or []),
         }
-        # A lecture may name its PDFs itself, for files whose names do not carry its title.
-        pdfs = data.get("pdfs") or pdfs_for(f.stem, pdf_files)
+        # A lecture may name its PDFs itself, for files whose names do not carry its title,
+        # or pin [] so another block's same-named PDF (week-1-cbl) is not matched to it.
+        pdfs = data["pdfs"] if "pdfs" in data else pdfs_for(f.stem, pdf_files)
         ids = [q["id"] for q in data.get("questions") or [] if q.get("id")]
         for i in ids:
             if owner.setdefault(qid(i), i) != i:

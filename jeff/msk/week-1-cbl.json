@@ -1,0 +1,1159 @@
+{
+  "lecture": "CBL Week 1: Osteoporosis and Hip Fracture",
+  "block": "msk",
+  "generated": "2026-12-04",
+  "pdfs": [
+    {
+      "label": "notes",
+      "file": "CBL-Week-1-Osteoporosis-and-Hip-Fracture---Notes-8ac6f89b1b.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "msk-week-1-cbl-001",
+      "question": "A 61-year-old man with stage 4 chronic kidney disease has bone pain and itching. He takes no supplements. Laboratory studies are shown. Which mechanism best explains his elevated PTH?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Calcium",
+          "7.9 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "Phosphate",
+          "6.8 mg/dL",
+          "2.5–4.5"
+        ],
+        [
+          "PTH",
+          "410 pg/mL",
+          "10–65"
+        ],
+        [
+          "1,25-(OH)₂ vitamin D",
+          "12 pg/mL",
+          "18–72"
+        ],
+        [
+          "eGFR",
+          "22 mL/min/1.73 m²",
+          "> 60"
+        ]
+      ],
+      "answers": {
+        "A": "Autonomous secretion from a parathyroid adenoma",
+        "B": "Excess calcitonin from C-cell hyperplasia",
+        "C": "Increased calcium-sensing receptor sensitivity",
+        "D": "Low calcitriol and phosphate retention",
+        "E": "Vitamin D intoxication with suppressed resorption"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "An adenoma causes high calcium with low phosphate; this patient's calcium is low and phosphate high.",
+        "B": "Calcitonin lowers calcium and phosphate and does not raise PTH; C cells play little physiologic role in adult bone.",
+        "C": "A more sensitive CaSR would suppress PTH at a given calcium, not raise it.",
+        "D": "Failing kidneys retain phosphate and make less calcitriol, so calcium falls and the parathyroids respond: secondary hyperparathyroidism.",
+        "E": "Vitamin D intoxication causes hypercalcemia and suppresses PTH; this patient's calcitriol is low."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-002",
+      "question": "A 54-year-old woman, 3 years past her last menstrual period, has a DXA scan showing a lumbar spine T-score of −2.8. She takes no medications and has no other medical conditions. Laboratory studies are shown. Which mechanism best explains her bone loss?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Calcium",
+          "9.4 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "Phosphate",
+          "3.6 mg/dL",
+          "2.5–4.5"
+        ],
+        [
+          "Alkaline phosphatase",
+          "88 U/L",
+          "40–120"
+        ],
+        [
+          "PTH",
+          "42 pg/mL",
+          "10–65"
+        ]
+      ],
+      "answers": {
+        "A": "Decreased osteoid mineralization from low calcitriol",
+        "B": "Defective type I collagen synthesis by osteoblasts",
+        "C": "Increased PTH secretion from chronic hypocalcemia",
+        "D": "RANKL-driven increase in osteoclast formation",
+        "E": "Reduced osteoclast acidification of resorption pits"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Defective mineralization (osteomalacia) gives low phosphate, high ALP and high PTH; her labs are normal.",
+        "B": "Defective collagen is osteogenesis imperfecta, a childhood disorder with blue sclerae and early fractures.",
+        "C": "Secondary hyperparathyroidism would show high PTH and often high ALP; hers are normal.",
+        "D": "Estrogen normally lowers RANKL and raises OPG; after menopause RANKL activity rises, osteoclasts multiply and trabecular bone is lost, with normal labs.",
+        "E": "Failed osteoclast acidification is osteopetrosis, which makes bone denser, not thinner."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-003",
+      "question": "A 24-year-old man is evaluated for continued linear growth. He is 203 cm tall with eunuchoid proportions, and his growth plates remain open on X-ray. Serum testosterone is elevated and estradiol is undetectable. Genetic testing shows loss of aromatase function. Which hormone is normally responsible for closing his growth plates?",
+      "answers": {
+        "A": "Calcitonin",
+        "B": "Dihydrotestosterone",
+        "C": "Estradiol",
+        "D": "Growth hormone",
+        "E": "Testosterone"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Calcitonin inhibits osteoclasts and has no role in epiphyseal closure.",
+        "B": "Dihydrotestosterone drives external genital and prostate development, not growth plate closure.",
+        "C": "In both sexes, estrogen closes the epiphyses; in males, aromatase converts testosterone to estradiol, so without aromatase the plates stay open.",
+        "D": "Growth hormone drives growth plate chondrocyte proliferation; it does not close the plates.",
+        "E": "His testosterone is high, yet his plates are open, showing testosterone cannot close them without conversion to estradiol."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-004",
+      "question": "A 4-year-old boy is brought to the emergency department with a femur fracture after tripping on a rug. Skeletal survey shows healing fractures of different ages, thin cortices and several wormian bones in the skull sutures. The sclerae are blue, and his father wore hearing aids from age 30. Which molecular defect most likely explains this condition?",
+      "answers": {
+        "A": "Gain-of-function mutation in FGFR3",
+        "B": "Glycine substitution in type I collagen",
+        "C": "Impaired osteoclast acidification of bone",
+        "D": "Mutation in the fibrillin-1 gene",
+        "E": "Vitamin D deficiency with defective mineralization"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "FGFR3 gain of function causes achondroplasia: short limbs and normal bone density, not fragile bones.",
+        "B": "Osteogenesis imperfecta: a glycine substitution in the Gly-X-Y collagen triple helix spoils normal chains too (dominant negative), giving fragile bone, blue sclerae and ossicle damage. Blue sclerae and wormian bones point away from abuse.",
+        "C": "Failed osteoclast acidification is osteopetrosis, with dense bone, not thin cortices.",
+        "D": "Fibrillin-1 mutation is Marfan syndrome: tall stature and lens dislocation, without recurrent fractures.",
+        "E": "Rickets causes metaphyseal cupping and fraying, not blue sclerae or wormian bones."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-005",
+      "question": "A newborn boy has short upper arms and thighs with a normal-sized trunk, a large head with frontal bossing and trident hands. Both parents are of average height; his father is 51 years old. Bone density on imaging is normal. This infant is at greatest risk of sudden death from which mechanism?",
+      "answers": {
+        "A": "Brainstem compression at a narrow foramen magnum",
+        "B": "Cardiac arrhythmia from aortic root dilation",
+        "C": "Hypocalcemic seizure from impaired bone resorption",
+        "D": "Respiratory failure from rib fractures at birth",
+        "E": "Sepsis from marrow failure and neutropenia"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "In achondroplasia (FGFR3 gain of function, often a new mutation with an older father), the endochondral skull base stays small, so foramen magnum stenosis compresses the brainstem and causes central apnea.",
+        "B": "Aortic root dilation is a feature of osteogenesis imperfecta and Marfan syndrome, not achondroplasia.",
+        "C": "Hypocalcemia from failed bone resorption occurs in infantile osteopetrosis.",
+        "D": "Rib fractures from minimal force suggest osteogenesis imperfecta; achondroplastic bone is not fragile.",
+        "E": "Marrow failure with neutropenia occurs in osteopetrosis, when dense bone fills the marrow space."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-006",
+      "question": "A 6-month-old girl has poor feeding, failure to thrive and roving eye movements from vision loss. Exam shows hepatosplenomegaly. X-rays show diffusely dense bones with a bone-within-bone appearance. Laboratory studies are shown. Which treatment can cure this condition?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Hemoglobin",
+          "7.8 g/dL",
+          "10.5–13.5"
+        ],
+        [
+          "WBC",
+          "3,100/µL",
+          "6,000–17,500"
+        ],
+        [
+          "Platelets",
+          "48,000/µL",
+          "150,000–450,000"
+        ],
+        [
+          "Calcium",
+          "7.6 mg/dL",
+          "8.8–10.8"
+        ]
+      ],
+      "answers": {
+        "A": "Calcitriol and calcium supplements",
+        "B": "Hematopoietic stem cell transplant",
+        "C": "Intravenous zoledronic acid infusion",
+        "D": "Teriparatide daily injections",
+        "E": "Vosoritide daily injections"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Calcitriol does not fix the osteoclast defect.",
+        "B": "Infantile osteopetrosis: osteoclasts come from the monocyte lineage, so donor marrow supplies working osteoclasts (except in RANKL deficiency).",
+        "C": "Bisphosphonates further inhibit osteoclasts and would worsen a disease of too little resorption.",
+        "D": "Teriparatide is an anabolic osteoporosis drug and would add bone.",
+        "E": "Vosoritide treats achondroplasia by blocking signaling downstream of FGFR3."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-007",
+      "question": "A 7-year-old boy has short stature, a fracture after a minor fall, and developmental delay. X-rays show diffusely dense bones, and CT of the head shows cerebral calcifications. Laboratory studies are shown. Deficiency of which enzyme most likely explains his condition?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Arterial pH",
+          "7.30",
+          "7.35–7.45"
+        ],
+        [
+          "HCO₃⁻",
+          "15 mEq/L",
+          "22–28"
+        ],
+        [
+          "Anion gap",
+          "10",
+          "8–12"
+        ],
+        [
+          "Urine pH",
+          "6.8",
+          "4.5–8.0"
+        ]
+      ],
+      "answers": {
+        "A": "Alkaline phosphatase",
+        "B": "Carbonic anhydrase II",
+        "C": "Lysyl hydroxylase",
+        "D": "Renal 1α-hydroxylase",
+        "E": "Tartrate-resistant acid phosphatase"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Low alkaline phosphatase (hypophosphatasia) causes poorly mineralized, soft bone, not dense bone.",
+        "B": "Carbonic anhydrase II makes the H⁺ that osteoclasts pump into the resorption pit and that kidney tubules secrete, so its loss causes osteopetrosis with renal tubular acidosis and cerebral calcification.",
+        "C": "Lysyl hydroxylase defects affect collagen cross-linking (Ehlers-Danlos), not bone density.",
+        "D": "1α-hydroxylase deficiency causes vitamin D-dependent rickets with soft, undermineralized bone.",
+        "E": "TRAP is elevated, not deficient, in osteopetrosis."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-008",
+      "question": "A 58-year-old woman has 6 months of diffuse bone pain, fatigue and two episodes of kidney stones. Hand X-rays show subperiosteal bone resorption along the radial side of the middle phalanges, and a skull film shows a salt-and-pepper pattern. A lytic lesion is seen in the tibia. Laboratory studies are shown. Which is the most likely diagnosis?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Calcium",
+          "12.1 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "Phosphate",
+          "2.1 mg/dL",
+          "2.5–4.5"
+        ],
+        [
+          "Alkaline phosphatase",
+          "310 U/L",
+          "40–120"
+        ],
+        [
+          "PTH",
+          "240 pg/mL",
+          "10–65"
+        ]
+      ],
+      "answers": {
+        "A": "Metastatic breast carcinoma",
+        "B": "Osteitis fibrosa cystica",
+        "C": "Osteomalacia",
+        "D": "Osteoporosis",
+        "E": "Paget disease of bone"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Bone metastases cause lytic lesions and hypercalcemia, but PTH would be suppressed.",
+        "B": "Severe primary hyperparathyroidism: high calcium, low phosphate and high PTH drive osteoclastic resorption, with subperiosteal resorption, salt-and-pepper skull and lytic brown tumors.",
+        "C": "Osteomalacia has low or normal calcium and Looser zones, not hypercalcemia.",
+        "D": "Osteoporosis has normal calcium, phosphate, ALP and PTH.",
+        "E": "Paget disease raises ALP alone; calcium, phosphate and PTH are normal."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-009",
+      "question": "A 69-year-old man of Northern European descent notes his hats no longer fit and he has trouble hearing. His tibia is bowed. Skull X-ray shows a cotton wool appearance, and a vertebra has a picture-frame appearance. Laboratory studies are shown. This patient is at increased risk of which complication?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Calcium",
+          "9.6 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "Phosphate",
+          "3.4 mg/dL",
+          "2.5–4.5"
+        ],
+        [
+          "Alkaline phosphatase",
+          "720 U/L",
+          "40–120"
+        ],
+        [
+          "PTH",
+          "38 pg/mL",
+          "10–65"
+        ]
+      ],
+      "answers": {
+        "A": "Avascular necrosis of the femoral head",
+        "B": "Hypercalcemic nephrolithiasis",
+        "C": "Osteosarcoma",
+        "D": "Pancytopenia",
+        "E": "Renal tubular acidosis"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "AVN follows femoral neck fracture or other causes of interrupted head blood supply; it is not the classic Paget complication.",
+        "B": "Calcium is normal in Paget disease, so hypercalcemic stones would suggest another disorder.",
+        "C": "Paget disease (isolated high ALP, cotton wool skull, picture-frame vertebra) raises the risk of osteosarcoma and of high-output heart failure.",
+        "D": "Pancytopenia from marrow filling occurs in osteopetrosis.",
+        "E": "Renal tubular acidosis accompanies carbonic anhydrase II osteopetrosis."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-010",
+      "question": "A 71-year-old woman has osteoporosis (femoral neck T-score −3.1) and a prior vertebral fracture. History includes achalasia, a deep vein thrombosis 2 years ago and a myocardial infarction 6 months ago. Laboratory studies are shown. Which is the most appropriate treatment?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Creatinine clearance",
+          "28 mL/min",
+          "> 90"
+        ],
+        [
+          "Calcium",
+          "9.2 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "25-OH vitamin D",
+          "34 ng/mL",
+          "30–100"
+        ]
+      ],
+      "answers": {
+        "A": "Alendronate",
+        "B": "Denosumab",
+        "C": "Raloxifene",
+        "D": "Romosozumab",
+        "E": "Zoledronic acid"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Oral bisphosphonates are contraindicated with esophageal motility disorders such as achalasia, and with CrCl below 35 mL/min.",
+        "B": "Denosumab, an anti-RANKL antibody, is safe in renal failure and has no esophageal, clotting or cardiac contraindication; her calcium is normal.",
+        "C": "Raloxifene raises VTE risk and is contraindicated with prior DVT.",
+        "D": "Romosozumab carries a black box warning for MI and stroke and is contraindicated within a year of either.",
+        "E": "IV bisphosphonates avoid the esophagus but are still contraindicated with CrCl below 35 mL/min."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-011",
+      "question": "A county health department finds that the prevalence of osteoporosis among adults aged 50 and older has risen steadily over 10 years, while the yearly number of new cases per 1,000 people has stayed about the same. DXA methods have not changed. Which best explains the rising prevalence?",
+      "answers": {
+        "A": "Higher specificity of DXA testing",
+        "B": "Increased case fatality after hip fracture",
+        "C": "Longer survival with the disease",
+        "D": "Lower screening rates in older women",
+        "E": "Shorter average duration of the disease"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "DXA methods did not change, and higher specificity would lower, not raise, the measured prevalence.",
+        "B": "More deaths would shorten disease duration and lower prevalence.",
+        "C": "Prevalence ≈ incidence × duration: with steady incidence, a lifelong disease grows more prevalent as people with it live longer.",
+        "D": "Less screening would detect fewer cases and lower measured prevalence.",
+        "E": "A shorter duration would lower prevalence at constant incidence."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-012",
+      "question": "A 57-year-old woman falls from standing height onto her outstretched hand and sustains a distal radius (Colles) fracture. She reached menopause at 49, smokes, and has never had a bone density test. Her mother fractured a hip at 72. After the fracture is reduced and splinted, which is the most appropriate next step in evaluation?",
+      "answers": {
+        "A": "Bone scintigraphy",
+        "B": "Lumbar spine MRI",
+        "C": "Measure bone density by DXA",
+        "D": "Reassurance and fall counseling only",
+        "E": "Serum protein electrophoresis"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Bone scans look for metastases or occult fracture, not bone density.",
+        "B": "MRI is not used to measure bone density and she has no spinal symptoms.",
+        "C": "A distal forearm fracture in a woman in her 50s is often the first sign of osteoporosis; with a maternal hip fracture and smoking, she needs DXA of the hip and spine.",
+        "D": "A low-trauma fracture with several risk factors needs evaluation, not reassurance alone.",
+        "E": "SPEP looks for myeloma, which is suggested by anemia, hypercalcemia or renal failure; she has none."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-013",
+      "question": "A 63-year-old woman has a DXA T-score of −2.6 at the lumbar spine, down from −1.4 two years ago. She had breast cancer treated with lumpectomy and radiation and now takes several medications. Which of her medications most likely contributed to her bone loss?",
+      "answers": {
+        "A": "Anastrozole",
+        "B": "Atorvastatin",
+        "C": "Lisinopril",
+        "D": "Losartan",
+        "E": "Metformin"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Aromatase inhibitors lower estrogen, which raises RANKL signaling and osteoclast activity.",
+        "B": "Statins are not associated with bone loss.",
+        "C": "ACE inhibitors are not associated with bone loss.",
+        "D": "Angiotensin receptor blockers are not associated with bone loss.",
+        "E": "Metformin is not associated with bone loss; the diabetes drugs that are, thiazolidinediones, steer stem cells toward fat."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-014",
+      "question": "A 34-year-old man with epilepsy has taken phenytoin for 12 years. He has diffuse bone aches. DXA shows a Z-score of −2.2 at the hip. Laboratory studies are shown. Which mechanism best explains his bone disease?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "25-OH vitamin D",
+          "9 ng/mL",
+          "30–100"
+        ],
+        [
+          "Calcium",
+          "8.6 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "Alkaline phosphatase",
+          "165 U/L",
+          "40–120"
+        ],
+        [
+          "PTH",
+          "98 pg/mL",
+          "10–65"
+        ]
+      ],
+      "answers": {
+        "A": "Activation of PPAR-γ in marrow stem cells",
+        "B": "Direct suppression of osteoblast function",
+        "C": "Increased renal calcium excretion",
+        "D": "Suppression of gonadal sex steroids",
+        "E": "Vitamin D breakdown being accelerated"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "PPAR-γ activation is how thiazolidinediones cause bone loss.",
+        "B": "Direct osteoblast suppression is the main mechanism of glucocorticoids.",
+        "C": "Increased renal calcium loss is not phenytoin's mechanism; loop diuretics lower serum calcium.",
+        "D": "Sex steroid suppression is the mechanism of aromatase inhibitors, androgen deprivation and depot medroxyprogesterone.",
+        "E": "Antiseizure drugs such as phenytoin likely accelerate vitamin D breakdown; low 25-OH D lowers calcium absorption and raises PTH and ALP."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-015",
+      "question": "An 82-year-old woman falls at home and cannot get up. In the emergency department her right leg is shortened and externally rotated, and gentle passive rotation of the hip causes severe groin pain. Distal pulses are intact. X-ray shows a displaced fracture just below the femoral head, inside the joint capsule. This fracture puts her at highest risk of which complication?",
+      "answers": {
+        "A": "Avascular necrosis of the femoral head",
+        "B": "Compartment syndrome of the thigh",
+        "C": "Fat embolism syndrome",
+        "D": "Heterotopic ossification of the gluteal muscles",
+        "E": "Sciatic nerve palsy"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A displaced intracapsular (subcapital) fracture tears the medial circumflex femoral branches that supply the head, so avascular necrosis and nonunion are the major risks.",
+        "B": "Thigh compartment syndrome follows high-energy femoral shaft injury, not a low-energy hip fracture.",
+        "C": "Fat embolism is classically linked to long bone shaft fractures.",
+        "D": "Heterotopic ossification is a postoperative or post-traumatic finding, not the main risk of this fracture.",
+        "E": "Sciatic nerve injury is linked to posterior hip dislocation, and her distal neurovascular exam is intact."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-016",
+      "question": "A 76-year-old man is brought in after a motorcycle crash with right hip pain and a deformed left thigh. He is confused. Vital signs are shown. Two large-bore IVs are placed and resuscitation is started. Which is the most appropriate first imaging study for his pelvis?",
+      "table": [
+        [
+          "Vital sign",
+          "Value"
+        ],
+        [
+          "Blood pressure",
+          "84/50 mm Hg"
+        ],
+        [
+          "Heart rate",
+          "128/min"
+        ],
+        [
+          "Respiratory rate",
+          "26/min"
+        ],
+        [
+          "SpO₂",
+          "95% on room air"
+        ]
+      ],
+      "answers": {
+        "A": "Bedside AP pelvic radiograph",
+        "B": "CT of the abdomen and pelvis",
+        "C": "Formal hip radiographs in radiology",
+        "D": "MRI of the pelvis and hips",
+        "E": "Ultrasound of the hip joints"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "In an unstable or polytrauma patient, a bedside pelvic X-ray comes first, and further imaging waits until he is hemodynamically stable.",
+        "B": "CT is deferred until the patient is hemodynamically stable.",
+        "C": "Moving an unstable patient to radiology for formal views is unsafe; those come once he is stable.",
+        "D": "MRI is for occult fractures in stable patients, not initial trauma imaging.",
+        "E": "Hip joint ultrasound looks for effusion and does not define a pelvic or hip fracture."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-017",
+      "question": "An 84-year-old woman is admitted with an intertrochanteric hip fracture after a fall. She has type 2 diabetes and hypertension. She is alert, and vital signs are stable. Laboratory studies are shown. The medical team proposes postponing surgery for a week to improve her glycemic control. Which is the most appropriate plan?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Glucose",
+          "196 mg/dL",
+          "70–140"
+        ],
+        [
+          "HbA1c",
+          "8.4%",
+          "< 5.7"
+        ],
+        [
+          "Potassium",
+          "4.2 mEq/L",
+          "3.5–5.0"
+        ],
+        [
+          "Creatinine",
+          "1.0 mg/dL",
+          "0.6–1.2"
+        ]
+      ],
+      "answers": {
+        "A": "Delay surgery until her HbA1c is below 7%",
+        "B": "Delay surgery until an outpatient cardiology review",
+        "C": "Proceed with surgery within 24 to 48 hours",
+        "D": "Treat non-operatively with bed rest and traction",
+        "E": "Wait one week for soft tissue swelling to settle"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "HbA1c reflects months of glucose and cannot be corrected in days; waiting for full optimization of a chronic condition is not a reason to delay.",
+        "B": "Without active cardiac symptoms, an outpatient review is not a reason to postpone.",
+        "C": "Surgery within 24 to 48 hours of admission lowers mortality and complications; brief delays are only for reversible problems such as instability or severe electrolyte disturbance.",
+        "D": "Prolonged bed rest raises the risks of pneumonia, PE, DVT and delirium.",
+        "E": "Delay for swelling increases immobilization complications and is not recommended for hip fracture."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-018",
+      "question": "A 67-year-old postmenopausal woman has DXA screening. She has never had a fracture. Results are shown. Which is the correct classification of her bone density?",
+      "table": [
+        [
+          "Site",
+          "T-score"
+        ],
+        [
+          "Lumbar spine (L1–L4)",
+          "−2.7"
+        ],
+        [
+          "Femoral neck",
+          "−1.8"
+        ],
+        [
+          "Total hip",
+          "−1.4"
+        ]
+      ],
+      "answers": {
+        "A": "Below the expected range for age",
+        "B": "Normal bone density",
+        "C": "Osteopenia",
+        "D": "Osteoporosis",
+        "E": "Severe osteoporosis"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "\"Below the expected range for age\" is a Z-score category, used in premenopausal women and men under 50.",
+        "B": "Normal requires T-scores of −1.0 or higher at every site.",
+        "C": "Her hip T-scores are in the osteopenic range, but the classification uses the lowest valid site, not the average.",
+        "D": "Her lowest T-score, −2.7 at the lumbar spine, is at or below −2.5, so she has osteoporosis.",
+        "E": "Severe osteoporosis needs a T-score of −2.5 or lower plus a fragility fracture; she has never fractured."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-019",
+      "question": "A 19-year-old female collegiate cross-country runner has her second tibial stress fracture this year. She has not had a period in 7 months. She eats about 1,600 kcal/day while running 60 miles a week and denies wanting to lose weight or worrying about her body shape. BMI is 19 kg/m². Pregnancy test is negative. Which is the most appropriate initial management?",
+      "answers": {
+        "A": "Combined oral contraceptive pill",
+        "B": "Increase energy intake",
+        "C": "Start alendronate",
+        "D": "Start sertraline",
+        "E": "Stop all running permanently"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Oral contraceptives create bleeds that hide recovery and do not fix the energy deficit, so they are not a treatment for RED-S.",
+        "B": "RED-S comes from low energy availability; restoring energy balance, preferably by eating more rather than cutting training, with a dietitian, is the core treatment.",
+        "C": "Bisphosphonates are not the first step in a young athlete whose bone loss comes from an energy deficit.",
+        "D": "Antidepressants are avoided unless a psychiatric condition coexists.",
+        "E": "Training is modified based on risk category, not stopped permanently; the priority is energy intake."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-020",
+      "question": "A 20-year-old woman has dental erosions and painless swelling at both angles of the jaw. Her BMI is 23 kg/m². She has calluses on the backs of her knuckles. Laboratory studies are shown. Which is the most appropriate pharmacotherapy?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Potassium",
+          "2.9 mEq/L",
+          "3.5–5.0"
+        ],
+        [
+          "Bicarbonate",
+          "34 mEq/L",
+          "22–28"
+        ],
+        [
+          "Chloride",
+          "92 mEq/L",
+          "98–106"
+        ],
+        [
+          "Amylase",
+          "180 U/L",
+          "30–110"
+        ]
+      ],
+      "answers": {
+        "A": "Bupropion",
+        "B": "Fluoxetine",
+        "C": "Lisdexamfetamine",
+        "D": "Olanzapine",
+        "E": "Topiramate"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Bupropion is avoided in bulimia because of the risk of seizures.",
+        "B": "Bulimia nervosa (normal weight, enamel erosion, parotid swelling, Russell sign, hypokalemic metabolic alkalosis): fluoxetine is the FDA-approved drug, alongside CBT.",
+        "C": "Lisdexamfetamine is the FDA-approved drug for binge-eating disorder, which lacks compensatory behavior.",
+        "D": "Olanzapine is used to aid weight gain in anorexia nervosa.",
+        "E": "Topiramate is not the approved treatment for bulimia nervosa."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-021",
+      "question": "A 52-year-old woman has had two kidney stones this year. She takes no medications. Laboratory studies are shown. Neck ultrasound shows a 1.4-cm mass behind the left thyroid lobe. Which mechanism best explains her serum phosphate?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Calcium",
+          "11.4 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "Phosphate",
+          "2.0 mg/dL",
+          "2.5–4.5"
+        ],
+        [
+          "PTH",
+          "142 pg/mL",
+          "10–65"
+        ]
+      ],
+      "answers": {
+        "A": "Decreased gut phosphate absorption",
+        "B": "Increased phosphate deposition in bone",
+        "C": "Increased shift of phosphate into cells",
+        "D": "Reduced renal phosphate reabsorption",
+        "E": "Suppressed renal calcitriol synthesis"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "PTH raises calcitriol, which increases gut phosphate absorption rather than decreasing it.",
+        "B": "PTH drives bone resorption, which releases phosphate rather than storing it.",
+        "C": "Intracellular shifts (refeeding, alkalosis) are not the effect of PTH.",
+        "D": "PTH removes phosphate transporters from the proximal tubule, causing phosphaturia and low serum phosphate.",
+        "E": "PTH stimulates renal 1α-hydroxylase and raises calcitriol."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-022",
+      "question": "A 45-year-old woman with medullary thyroid carcinoma has a markedly elevated serum calcitonin. She has no bone pain or fractures. Serum calcium is 9.3 mg/dL, and DXA shows normal bone density at the hip and spine. Which best explains her normal calcium and bone density despite the high calcitonin?",
+      "answers": {
+        "A": "Calcitonin's minor role in adult bone",
+        "B": "Compensatory rise in PTH secretion",
+        "C": "Downregulation of vitamin D receptors",
+        "D": "Increased FGF23 release from osteocytes",
+        "E": "Tumor co-secretion of PTHrP"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Bone density does not change in medullary thyroid carcinoma or after thyroidectomy, so calcitonin has little physiologic role in adult bone, even though it inhibits osteoclasts as a drug.",
+        "B": "A compensatory PTH rise would need a fall in calcium, which has not happened.",
+        "C": "Vitamin D receptor changes are not how calcitonin excess is neutralized.",
+        "D": "FGF23 regulates phosphate and calcitriol, not the response to calcitonin.",
+        "E": "PTHrP co-secretion would cause hypercalcemia."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-023",
+      "question": "A 44-year-old man has 2 years of bone pain and proximal muscle weakness. X-rays show Looser zones in both femoral necks. MRI finds a small mesenchymal tumor in his foot. Laboratory studies are shown. Excess of which hormone best explains these findings?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Calcium",
+          "9.0 mg/dL",
+          "8.5–10.2"
+        ],
+        [
+          "Phosphate",
+          "1.5 mg/dL",
+          "2.5–4.5"
+        ],
+        [
+          "1,25-(OH)₂ vitamin D",
+          "11 pg/mL",
+          "18–72"
+        ],
+        [
+          "Alkaline phosphatase",
+          "190 U/L",
+          "40–120"
+        ]
+      ],
+      "answers": {
+        "A": "Calcitonin",
+        "B": "Calcitriol",
+        "C": "FGF23",
+        "D": "PTH",
+        "E": "PTHrP"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Calcitonin excess has little effect on adult bone and does not cause phosphate wasting.",
+        "B": "Calcitriol is low here, and excess calcitriol would raise phosphate.",
+        "C": "FGF23 causes phosphaturia and lowers 1α-hydroxylase activity, so phosphate and calcitriol both fall: tumor-induced osteomalacia.",
+        "D": "PTH also causes phosphaturia but raises calcitriol, the opposite of this pattern.",
+        "E": "PTHrP causes hypercalcemia; his calcium is normal."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-024",
+      "question": "A 47-year-old woman underwent bilateral oophorectomy 3 years ago and declined hormone therapy. She now has low bone density on DXA. Her bone loss is mainly high-turnover loss of trabecular bone. Which fracture is she at greatest risk of?",
+      "answers": {
+        "A": "Clavicle shaft fracture",
+        "B": "Femoral shaft fracture",
+        "C": "Skull fracture",
+        "D": "Tibial shaft fracture",
+        "E": "Vertebral body fracture"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "The clavicle shaft is mostly cortical bone and is not a typical estrogen-deficiency fracture.",
+        "B": "Femoral shaft fractures follow high-energy trauma, or atypical fractures on long-term bisphosphonates.",
+        "C": "Skull fractures are not a feature of postmenopausal bone loss.",
+        "D": "The tibial shaft is cortical bone; stress fractures there occur in athletes.",
+        "E": "Estrogen loss raises RANKL and mainly thins trabecular bone, so the vertebrae, distal radius and hip are at risk."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-025",
+      "question": "A 28-year-old male dancer injures his hip in a fall. On exam, passive internal rotation of the hip is excessive compared with the other side, while extension and abduction are normal. MRI shows a tear of a posterior hip capsule ligament. Which ligament is most likely torn?",
+      "answers": {
+        "A": "Iliofemoral ligament",
+        "B": "Ischiofemoral ligament",
+        "C": "Ligament of the head of the femur",
+        "D": "Pubofemoral ligament",
+        "E": "Transverse acetabular ligament"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The iliofemoral (Y) ligament is anterior and prevents hyperextension.",
+        "B": "The posterior ischiofemoral ligament resists excessive internal rotation.",
+        "C": "The ligament of the femoral head attaches at the fovea and does not limit rotation.",
+        "D": "The pubofemoral ligament resists excessive abduction and extension.",
+        "E": "The transverse acetabular ligament closes the open ends of the C-shaped acetabular labrum."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-026",
+      "question": "A 41-year-old man has 3 months of deep buttock pain that shoots down the back of his thigh after long drives. Straight-leg raise is negative, and lumbar spine MRI is normal. Pain is reproduced by stretching a muscle that runs from the sacrum to the greater trochanter. Which muscle is most likely compressing his sciatic nerve?",
+      "answers": {
+        "A": "Gluteus medius",
+        "B": "Iliopsoas",
+        "C": "Obturator externus",
+        "D": "Piriformis",
+        "E": "Quadratus femoris"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "The gluteus medius lies superior and lateral and is not related to the sciatic nerve's exit.",
+        "B": "The iliopsoas is anterior to the hip joint, far from the sciatic nerve.",
+        "C": "The obturator externus is deep on the medial side and does not overlie the sciatic nerve.",
+        "D": "The sciatic nerve exits beneath the piriformis and runs posterior to the hip, and anatomical variations can compress it (piriformis syndrome).",
+        "E": "The quadratus femoris lies deep to the sciatic nerve and is not a usual cause of compression."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-027",
+      "question": "A 72-year-old woman undergoes a vertebral body biopsy. The slide shows thin, branching plates of bone surrounded by marrow, with osteocytes sitting in lacunae. Compared with the cortical bone of the femoral shaft, which structure is absent from this tissue?",
+      "answers": {
+        "A": "Canaliculi",
+        "B": "Haversian canals",
+        "C": "Lacunae",
+        "D": "Lamellae",
+        "E": "Osteocytes"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Canaliculi carry osteocyte processes in both cortical and trabecular bone.",
+        "B": "Trabecular bone has no Haversian canals; its vessels and nerves come from the marrow.",
+        "C": "Lacunae hold osteocytes in both kinds of bone, and they are seen here.",
+        "D": "Trabecular bone is organized in lamellae, like cortical bone.",
+        "E": "Osteocytes are present in both cortical and trabecular bone."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-028",
+      "question": "A 22-year-old woman had four fractures in childhood. She has blue sclerae and normal height, and developed hearing loss at age 20. Her mother is similarly affected. Genetic testing shows a premature stop codon in COL1A1 that silences one allele. Which best describes her type I collagen?",
+      "answers": {
+        "A": "Abnormal chains that spoil normal ones",
+        "B": "Excess collagen with abnormal cross-links",
+        "C": "Normal collagen made in reduced amounts",
+        "D": "Overactive FGFR3 signaling in chondrocytes",
+        "E": "Reduced osteoclast resorption of old bone"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Abnormal chains spoiling normal ones (dominant negative glycine substitutions) cause moderate to lethal OI.",
+        "B": "Collagen is not overproduced in OI.",
+        "C": "A COL1A1 null allele makes normal collagen but too little of it (haploinsufficiency), causing mild type I OI with extraskeletal features.",
+        "D": "FGFR3 gain of function causes achondroplasia, which does not cause blue sclerae.",
+        "E": "Reduced osteoclast resorption causes osteopetrosis, with dense bone."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-029",
+      "question": "A 3-year-old boy has achondroplasia confirmed by an FGFR3 mutation. His parents ask which parts of his skeleton will grow normally. Growth of which skeletal structure is least affected by this mutation?",
+      "answers": {
+        "A": "Cranial base",
+        "B": "Femoral length",
+        "C": "Humeral length",
+        "D": "Lumbar interpedicular distance",
+        "E": "Skull vault"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "The cranial base forms by endochondral ossification, so it stays small and narrows the foramen magnum.",
+        "B": "The femur grows from endochondral growth plates and is short (rhizomelic shortening).",
+        "C": "The humerus is also a short proximal limb bone in achondroplasia.",
+        "D": "The interpedicular distance narrows from L1 to L5, causing spinal stenosis.",
+        "E": "The skull vault forms by intramembranous ossification, which FGFR3 activation spares, so it grows normally (relative macrocephaly)."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-030",
+      "question": "A 2-year-old girl has osteopetrosis with pancytopenia and vision loss. Bone biopsy shows very few osteoclasts. Genetic testing shows loss-of-function mutations in TNFSF11, the gene for RANKL. Her parents ask about a stem cell transplant, which cured a cousin with a TCIRG1 mutation. Why is a transplant unlikely to help her?",
+      "answers": {
+        "A": "Donor marrow does not engraft in dense bone",
+        "B": "Donor osteoclasts lack carbonic anhydrase II",
+        "C": "Graft-versus-host disease targets osteoclasts",
+        "D": "Host osteoblasts and stromal cells make RANKL",
+        "E": "Transplanted monocytes cannot become osteoclasts"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Engraftment did occur in her cousin's dense bone, so this is not the barrier.",
+        "B": "Donor osteoclasts have normal carbonic anhydrase II.",
+        "C": "Graft-versus-host disease is not the reason RANKL deficiency fails to respond.",
+        "D": "RANKL comes from the patient's own stromal cells and osteoblasts, not donor marrow, so donor precursors still lack the signal to become osteoclasts.",
+        "E": "Donor monocytes can become osteoclasts when RANKL is present, which is why transplant cures osteoclast-intrinsic forms."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-031",
+      "question": "An 18-month-old boy who was exclusively breastfed with no supplements is brought for bowed legs and delayed walking. Exam shows widened wrists and beading along the costochondral junctions. Laboratory studies are shown. Which finding is most likely on a wrist X-ray?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Calcium",
+          "8.4 mg/dL",
+          "8.8–10.8"
+        ],
+        [
+          "Phosphate",
+          "2.6 mg/dL",
+          "4.0–6.5"
+        ],
+        [
+          "Alkaline phosphatase",
+          "980 U/L",
+          "150–420"
+        ],
+        [
+          "25-OH vitamin D",
+          "6 ng/mL",
+          "30–100"
+        ]
+      ],
+      "answers": {
+        "A": "Bone-within-bone appearance",
+        "B": "Cotton wool appearance",
+        "C": "Metaphyseal cupping and fraying",
+        "D": "Subperiosteal bone resorption",
+        "E": "Wormian bones in the sutures"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Bone-within-bone is a sign of osteopetrosis.",
+        "B": "A cotton wool skull is a sign of Paget disease.",
+        "C": "Nutritional rickets: growth plate cartilage fails to calcify, giving metaphyseal cupping, fraying and splaying with widened physes, best seen at the wrist and knee.",
+        "D": "Subperiosteal resorption of the middle phalanges is a sign of hyperparathyroid bone disease.",
+        "E": "Wormian bones point to osteogenesis imperfecta."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-032",
+      "question": "A 68-year-old man has taken prednisone 15 mg daily for 2 years for polymyalgia rheumatica. He now has back pain, and X-ray shows a new vertebral compression fracture. Testosterone and vitamin D levels are normal. Which mechanism is the main cause of his bone loss?",
+      "answers": {
+        "A": "Accelerated vitamin D catabolism",
+        "B": "Decreased PTH secretion",
+        "C": "Increased calcitonin release",
+        "D": "Osteoblast suppression",
+        "E": "Reduced osteoclast apoptosis"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Faster vitamin D breakdown is the likely mechanism of antiseizure drugs; his vitamin D is normal.",
+        "B": "Lower PTH would reduce, not increase, bone resorption.",
+        "C": "Calcitonin inhibits osteoclasts and would protect bone.",
+        "D": "Glucocorticoids cause bone loss mainly by suppressing osteoblasts (and IGF-1), with only temporary osteoclast stimulation.",
+        "E": "Reduced osteoclast apoptosis is how estrogen loss acts, not the main glucocorticoid effect."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-033",
+      "question": "A 17-year-old girl has received depot medroxyprogesterone injections every 3 months for 3 years for contraception. She has had no periods during that time. DXA shows a lumbar spine Z-score of −2.1. Which mechanism best explains her low bone density?",
+      "answers": {
+        "A": "Direct inhibition of osteoblast collagen synthesis",
+        "B": "Estrogen suppression raising osteoclast activity",
+        "C": "Impaired gut calcium absorption",
+        "D": "PPAR-γ activation in marrow stem cells",
+        "E": "Vitamin D breakdown being accelerated"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Direct osteoblast suppression is the glucocorticoid mechanism.",
+        "B": "By preventing ovulation, depot medroxyprogesterone suppresses estrogen, which raises RANK/RANKL signaling and osteoclast activity.",
+        "C": "Impaired calcium absorption is the proposed mechanism for PPIs.",
+        "D": "PPAR-γ activation is the thiazolidinedione mechanism.",
+        "E": "Faster vitamin D breakdown is the likely mechanism of antiseizure drugs."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-034",
+      "question": "A 74-year-old woman has a chest X-ray for cough, which incidentally shows a wedge compression fracture of T11. She recalls no injury or back pain. Which statement about her fracture risk is most accurate?",
+      "answers": {
+        "A": "Her future hip fracture risk is now increased",
+        "B": "Her risk returns to baseline after 1 year",
+        "C": "Incidental fractures do not count as fragility fractures",
+        "D": "Only symptomatic fractures change management",
+        "E": "Vertebral fractures predict only spine fractures"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A prior vertebral fracture raises future hip fracture risk about 2-fold; most vertebral fractures are silent, and only about a third come to attention.",
+        "B": "The risk of another fracture stays raised for years, not just 1 year.",
+        "C": "An asymptomatic vertebral compression fracture is still a fragility fracture.",
+        "D": "Silent vertebral fractures still establish osteoporosis and change treatment.",
+        "E": "Vertebral fractures predict fractures at other sites, including the hip."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-035",
+      "question": "A 79-year-old man falls from standing and cannot bear weight. X-ray shows a fracture line running between the greater and lesser trochanters. Which best describes this fracture compared with a subcapital fracture?",
+      "answers": {
+        "A": "Extracapsular, with lower AVN risk",
+        "B": "Extracapsular, with higher AVN risk",
+        "C": "Intracapsular, with lower AVN risk",
+        "D": "Intracapsular, with higher AVN risk",
+        "E": "Subtrochanteric, involving the shaft"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Intertrochanteric fractures lie outside the capsule, below the vessels to the femoral head, so avascular necrosis and nonunion are less likely than in intracapsular fractures.",
+        "B": "Extracapsular fractures spare the head's blood supply, so AVN risk is lower, not higher.",
+        "C": "Intracapsular fractures (subcapital, transcervical, basicervical) involve the femoral neck, not the trochanteric region.",
+        "D": "This is the description of a subcapital fracture, not one between the trochanters.",
+        "E": "Subtrochanteric fractures lie within 5 cm below the lesser trochanter."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-036",
+      "question": "A 15-year-old boy feels a pop at the front of his hip while kicking a soccer ball and cannot continue playing. Hip flexion against resistance is painful and weak. X-ray shows a small bone fragment pulled off the anterior inferior iliac spine. Which muscle's tendon caused this injury?",
+      "answers": {
+        "A": "Hamstrings",
+        "B": "Iliopsoas",
+        "C": "Rectus femoris",
+        "D": "Sartorius",
+        "E": "Tensor fasciae latae"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The hamstrings originate from the ischial tuberosity.",
+        "B": "The iliopsoas inserts on the lesser trochanter.",
+        "C": "The rectus femoris originates from the AIIS, and a forceful kick can avulse it.",
+        "D": "The sartorius originates from the ASIS.",
+        "E": "The tensor fasciae latae arises near the ASIS and iliac crest, not the AIIS."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-037",
+      "question": "A 45-year-old man is brought in after a head-on car crash with his knee against the dashboard. AP pelvis X-ray shows disruption of the ilioischial line on the right, with an intact iliopectineal line. Which injury is most likely?",
+      "answers": {
+        "A": "Anterior column acetabular fracture",
+        "B": "Femoral neck fracture",
+        "C": "Posterior column acetabular fracture",
+        "D": "Pubic symphysis diastasis",
+        "E": "Sacroiliac joint widening"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "An anterior column fracture would disrupt the iliopectineal line, which is intact.",
+        "B": "A femoral neck fracture is seen at the neck, not as a break in a pelvic line.",
+        "C": "The ilioischial line runs from the SI joint to the ischial tuberosity and marks the posterior column, so its disruption means a posterior column fracture.",
+        "D": "Symphysis diastasis widens the pubic symphysis without breaking the ilioischial line.",
+        "E": "SI joint widening shows as asymmetry at the sacroiliac joints."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-038",
+      "question": "A 36-year-old premenopausal woman with regular periods has a DXA scan after a wrist fracture from a minor fall. Lumbar spine Z-score is −2.4, and femoral neck Z-score is −2.1. Which is the most appropriate next step?",
+      "answers": {
+        "A": "Begin alendronate therapy",
+        "B": "Calculate her FRAX score",
+        "C": "Evaluate for secondary causes",
+        "D": "Repeat DXA in 10 years",
+        "E": "Start romosozumab injections"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Drug therapy is not started before a cause is sought.",
+        "B": "FRAX is used with T-scores in older patients and does not replace a workup in a premenopausal woman.",
+        "C": "In a premenopausal woman, a Z-score of −2.0 or lower is below the expected range for age and should prompt evaluation for secondary osteoporosis.",
+        "D": "A low Z-score with a fragility fracture needs evaluation now, not in 10 years.",
+        "E": "Romosozumab is for postmenopausal women at high fracture risk."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-039",
+      "question": "A 17-year-old girl with anorexia nervosa is admitted with a BMI of 14.6 kg/m², a heart rate of 42/min and a temperature of 35.6°C. On day 3 of nutritional rehabilitation she develops weakness, confusion and an arrhythmia. Which laboratory abnormality is the hallmark of this complication?",
+      "answers": {
+        "A": "Hypercalcemia",
+        "B": "Hyperkalemia",
+        "C": "Hypernatremia",
+        "D": "Hypoglycemia",
+        "E": "Hypophosphatemia"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Hypercalcemia is not a feature of refeeding.",
+        "B": "Refeeding pushes potassium into cells, lowering it rather than raising it.",
+        "C": "Hypernatremia is not the defining refeeding abnormality.",
+        "D": "Feeding raises glucose; refeeding problems come from insulin-driven shifts of electrolytes into cells.",
+        "E": "Refeeding syndrome: renewed carbohydrate intake drives phosphate into cells, and low phosphate is the hallmark to watch for."
+      }
+    },
+    {
+      "id": "msk-week-1-cbl-040",
+      "question": "A 70-year-old woman with osteoporosis takes omeprazole daily for Barrett esophagus. Her dietary calcium is about 600 mg/day, and she needs a supplement to reach 1,200 mg/day. Which is the most appropriate calcium regimen?",
+      "answers": {
+        "A": "Calcium carbonate at bedtime",
+        "B": "Calcium carbonate with meals",
+        "C": "Calcium citrate in divided doses",
+        "D": "Calcium phosphate in one dose",
+        "E": "No calcium; vitamin D only"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Calcium carbonate needs gastric acid, which omeprazole suppresses, and taking it without food makes absorption worse.",
+        "B": "Even with meals, carbonate is poorly absorbed in a patient on a PPI.",
+        "C": "Calcium citrate is absorbed without gastric acid, and splitting it into doses under 500 mg improves absorption.",
+        "D": "A single large dose is poorly absorbed; supplements are taken in doses under 500 mg.",
+        "E": "She needs calcium to reach the 1,200 mg/day target; vitamin D alone does not supply it."
+      }
+    }
+  ]
+}
