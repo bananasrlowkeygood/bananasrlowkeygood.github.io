@@ -109,7 +109,17 @@
     {
       "file": "embryology-of-the-msk-system.json",
       "name": "Embryology of the MSK System",
-      "count": 20
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.08-ANAT-Embryology-of-the-MSK-System---Notes-fbc2fbded9.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.08-ANAT-Embryology-of-the-MSK-System---Slides-cea760dba6.pdf"
+        }
+      ]
     },
     {
       "file": "forearm-wrist-and-hand.json",
