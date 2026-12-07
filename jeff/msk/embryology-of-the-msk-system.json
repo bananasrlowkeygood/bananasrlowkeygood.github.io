@@ -1,6 +1,500 @@
 {
   "lecture": "Embryology of the MSK System",
   "block": "msk",
-  "generated": "2026-12-04",
-  "questions": []
+  "generated": "2026-12-07",
+  "questions": [
+    {
+      "id": "msk-embryology-of-the-msk-system-001",
+      "question": "A researcher studies a mouse strain with a mutation that prevents chondrocytes from becoming hypertrophic, so cartilage models are never mineralized or replaced by bone. At birth, the pups have very short limbs, a small cranial base, and abnormal vertebrae and ribs. Which of the following bones is most likely to have developed normally?",
+      "answers": {
+        "A": "Femur",
+        "B": "Parietal bone",
+        "C": "Rib",
+        "D": "Sternum",
+        "E": "Vertebral body"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The femur forms by endochondral ossification of a hyaline cartilage model, so it depends on chondrocyte hypertrophy and would be short.",
+        "B": "Flat bones of the skull form by intramembranous ossification directly in condensed mesenchyme, with no cartilage model, so they are spared.",
+        "C": "Ribs grow from the costal processes as hyaline cartilage and then ossify endochondrally, so they would be affected.",
+        "D": "The sternal bars form cartilage that ossifies endochondrally, so the sternum would be abnormal.",
+        "E": "Vertebrae form from a hyaline cartilage template laid down by sclerotome mesenchyme and ossify endochondrally."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-002",
+      "question": "A 7-year-old boy is evaluated for short stature. His height is below the 1st percentile, and his long bones are short with normal width. A growth plate biopsy shows a normal layer of small quiescent chondrocytes near the epiphysis, but very few flattened, dividing chondrocytes stacked in columns. Hypertrophic chondrocytes and the zone of calcified cartilage appear normal. Dysfunction of which growth plate zone best explains his short long bones?",
+      "answers": {
+        "A": "Calcified cartilage zone",
+        "B": "Hypertrophic zone",
+        "C": "Ossification zone",
+        "D": "Proliferative zone",
+        "E": "Resting zone"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "In this zone osteoblasts replace mineralized cartilage with bone; it is described as normal and does not drive lengthening.",
+        "B": "Hypertrophic chondrocytes enlarge, die and let the matrix mineralize; this zone is described as normal.",
+        "C": "This is where bone replaces cartilage; it completes ossification but does not itself add length.",
+        "D": "Dividing chondrocytes arranged in columns push older cells toward the shaft, and elongation of this zone increases the length of the diaphysis.",
+        "E": "Quiescent chondrocytes near the epiphysis form the resting zone, which is described as normal in this biopsy."
+      },
+      "explanationImage": {
+        "src": "images/embryology-of-the-msk-system/002-exp.png",
+        "caption": "Zones of the growth plate, schematic and histology",
+        "credit": "Slides p. 9"
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-003",
+      "question": "An embryology laboratory exposes mouse embryos to a high dose of retinoic acid during somite formation. At birth, several pups have vertebrae in the cervical region that resemble thoracic vertebrae and carry ribs. Which of the following best explains this change in vertebral identity?",
+      "answers": {
+        "A": "Altered Hox gene expression",
+        "B": "Failure of neural crest cells to migrate",
+        "C": "Failure of the vertebral arches to fuse",
+        "D": "Loss of sonic hedgehog from the notochord",
+        "E": "Premature fusion of adjacent sclerotomes"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Retinoic acid levels control Hox gene expression, and the set of Hox genes a level expresses gives it the molecular address that determines its structure, so a shifted RA level shifts vertebral identity (a homeotic transformation).",
+        "B": "Neural crest migration builds dorsal root ganglia and viscerocranial mesenchyme, not the identity of vertebrae.",
+        "C": "Unfused arches cause spina bifida occulta, not a change in which type of vertebra forms.",
+        "D": "Notochord SHH polarizes the spinal cord dorsal to ventral; it does not assign cervical versus thoracic identity.",
+        "E": "Errors in sclerotome fusion change vertebral number or create fused or half vertebrae rather than converting one regional type into another."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-004",
+      "question": "In a zebrafish model, the notochord is surgically removed shortly after neural tube closure. The neural tube continues to grow, but later analysis shows a marked deficiency of one population of spinal cord neurons. Which of the following neuronal populations is most likely deficient?",
+      "answers": {
+        "A": "Dorsal horn sensory neurons",
+        "B": "Dorsal root ganglion neurons",
+        "C": "Roof plate cells",
+        "D": "Sympathetic ganglion neurons",
+        "E": "Ventral horn motor neurons"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Sensory neurons arise in the dorsal alar plate, farthest from the notochord, and do not depend on its signal for their identity.",
+        "B": "Dorsal root ganglia form from neural crest cells that settle beside the alar plate, outside the cord.",
+        "C": "The roof plate is the most dorsal part of the cord, opposite the notochord.",
+        "D": "Sympathetic ganglia are neural crest derivatives outside the spinal cord.",
+        "E": "Sonic hedgehog secreted by the notochord polarizes the cord, and the ventral basal plate nearest the notochord forms the motor neurons, so losing the notochord removes this ventral signal."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-005",
+      "question": "A healthy 2-day-old girl is examined before discharge. A tuft of dark hair is noted over closed, intact skin in the lumbosacral area (shown). Her lower-limb strength, reflexes and anal wink are normal, and she voids normally. Failure of which developmental process best explains this finding?",
+      "image": {
+        "src": "images/embryology-of-the-msk-system/005.jpg",
+        "caption": "Lower back of the newborn",
+        "credit": "Slides p. 34"
+      },
+      "answers": {
+        "A": "Closure of the caudal neuropore",
+        "B": "Formation of somites from paraxial mesoderm",
+        "C": "Fusion of the vertebral arches",
+        "D": "Migration of neural crest cells",
+        "E": "Resegmentation of the sclerotomes"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Failure of neural tube closure exposes neural tissue (an open neural tube defect), whereas here the skin is closed and the cord works normally.",
+        "B": "Failure of somite formation would disrupt many vertebrae and muscles, not cause a localized skin marker over normal function.",
+        "C": "Spina bifida occulta results from vertebral arches that do not fuse, usually in the lumbosacral area and more often in girls, with closed skin often marked by a tuft of hair.",
+        "D": "Neural crest migration builds ganglia and viscerocranial mesenchyme; its failure does not produce a hair tuft over an unfused arch.",
+        "E": "Resegmentation errors produce hemivertebrae or fused vertebrae, not an open dorsal arch under intact skin."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-006",
+      "question": "A 4-year-old boy is brought in because his parents noticed that his trunk leans to one side. Examination shows a lateral curvature of the thoracic spine. A radiograph shows a wedge-shaped half vertebra at T9 at the apex of the curve; his back muscles are of normal bulk and strength. An error in which developmental process most likely caused his deformity?",
+      "answers": {
+        "A": "Dorsalization of limb mesenchyme by Wnt7a",
+        "B": "Fusion of the two sternal bars",
+        "C": "Migration of hypaxial myoblasts into the limb",
+        "D": "Neural tube closure in the cervical region",
+        "E": "Resegmentation of the sclerotomes"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Wnt7a sets the dorsal-ventral polarity of the limbs and has no role in vertebral body formation.",
+        "B": "Failure of the sternal bars to fuse affects the sternum, not the vertebral column.",
+        "C": "This builds limb muscles; the radiograph points to a bony anomaly, and his back muscles are normal.",
+        "D": "Neural tube closure defects involve the nervous system and do not produce a half vertebra.",
+        "E": "Each vertebra forms when the caudal half of one sclerotome fuses with the cranial half of the next; mistakes in this process can leave only half a vertebra (hemivertebra), which causes scoliosis."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-007",
+      "question": "A 26-year-old woman has numbness and aching in her right arm that worsen when she works with her arms overhead. The radial pulse on the right weakens when the arm is abducted and externally rotated. A chest radiograph shows an extra rib arising from the C7 vertebra. Which of the following best describes the developmental origin of this anomaly?",
+      "table": [
+        [
+          "Measurement",
+          "Right arm",
+          "Left arm"
+        ],
+        [
+          "Radial pulse, arm at side",
+          "2+",
+          "2+"
+        ],
+        [
+          "Radial pulse, arm abducted 90° and externally rotated",
+          "Diminished",
+          "2+"
+        ],
+        [
+          "Blood pressure, arm at side",
+          "122/78 mm Hg",
+          "124/80 mm Hg"
+        ]
+      ],
+      "answers": {
+        "A": "Duplication of the manubrial ossification centers",
+        "B": "Failure of resegmentation of thoracic sclerotomes",
+        "C": "Homeotic transformation of a vertebra",
+        "D": "Persistent unsegmented paraxial mesoderm",
+        "E": "Premature fusion of the costal processes"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The manubrium forms from several fusing centers; extra centers would affect the manubrium, not produce a rib from C7.",
+        "B": "Resegmentation errors give hemivertebrae or fused vertebrae, not an extra rib on a cervical vertebra.",
+        "C": "Extra vertebrae or ribs arise from homeobox (Hox) errors that give a cervical vertebra a thoracic identity; a cervical rib can impede arterial flow to the arm (thoracic outlet syndrome).",
+        "D": "Paraxial mesoderm is normally unsegmented only in the head region; this would not generate an extra rib.",
+        "E": "Ribs grow out of the costal processes of thoracic vertebrae; fusion of these processes would not create a rib at C7."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-008",
+      "question": "A 3-month-old boy is brought for evaluation of his head shape. His head has been long and narrow since birth, with a wedge-like, boat-shaped appearance when viewed from above, and a palpable bony ridge runs along the midline of the skull from front to back. Development is otherwise normal. Premature fusion of which suture best explains his head shape?",
+      "answers": {
+        "A": "Coronal suture",
+        "B": "Frontal suture",
+        "C": "Lambdoid suture",
+        "D": "Sagittal suture",
+        "E": "Squamosal suture"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Premature coronal fusion produces oxycephaly, a tall tower-like head, as seen in Apert syndrome.",
+        "B": "Premature frontal suture fusion produces trigonocephaly, a forehead that narrows to a point.",
+        "C": "Unilateral lambdoid fusion gives a flattened, asymmetric back of the head rather than a long, narrow skull.",
+        "D": "Premature sagittal fusion produces scaphocephaly, a long wedge-shaped head with a midline ridge.",
+        "E": "Isolated squamosal fusion is not a cause of a long, narrow head."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-009",
+      "question": "In a chick embryo, the cells of the medial (primaxial, epaxial) part of the myotome in several thoracic somites are labelled with a fluorescent dye. The embryo is allowed to develop and the location of labelled muscle cells is examined. Which of the following muscles is most likely to contain labelled cells?",
+      "answers": {
+        "A": "Biceps brachii",
+        "B": "Erector spinae",
+        "C": "External oblique",
+        "D": "Intercostal muscles",
+        "E": "Rectus abdominis"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Limb muscles come from the lateral (abaxial, hypaxial) myotome, whose cells migrate into the limb bud.",
+        "B": "The erector spinae is a deep extensor of the back, and the medial (primaxial, epaxial) myotome forms the extensor muscles of the back and neck, which are supplied by dorsal rami.",
+        "C": "Body wall muscles such as the external oblique come from the lateral (hypaxial) myotome.",
+        "D": "Intercostals are body wall muscles derived from the hypaxial myotome and supplied by ventral rami.",
+        "E": "The rectus abdominis is a ventral body wall muscle derived from the hypaxial myotome."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-010",
+      "question": "In a classic experiment, the thickened ridge of epithelial cells at the distal tip of a chick wing bud is removed early in limb development. The embryo survives, and the wing is examined after several days. Which of the following findings is most likely?",
+      "answers": {
+        "A": "Duplicated posterior digits",
+        "B": "Fused digits",
+        "C": "Truncated distal wing",
+        "D": "Ventral pads on the dorsal surface",
+        "E": "Webbing restricted to the wrist"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Extra posterior digits result from excess Shh signaling from the zone of polarizing activity, not loss of the distal ridge.",
+        "B": "Syndactyly reflects failed interdigital apoptosis, which requires the digits to form in the first place.",
+        "C": "The apical ectodermal ridge keeps the underlying progress zone proliferating to elongate the bud; if it is removed, growth of the limb stops and distal parts never form.",
+        "D": "Ventralization of the dorsal limb follows loss of Wnt7a from the dorsal ectoderm.",
+        "E": "The wrist is shaped by the anterior and posterior necrotic zones; removing the ridge prevents the distal limb from forming at all."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-011",
+      "question": "Investigators create mice in which the Shh gene is deleted only in the posterior mesenchyme at the junction of the forelimb bud and the body wall. The limbs grow to normal length, but the hands are abnormal. Which of the following hand patterns is most likely in these mice?",
+      "answers": {
+        "A": "Absent central digits with a cleft hand",
+        "B": "Digits fused by persistent webbing",
+        "C": "Extra posterior digits",
+        "D": "Only thumb-like digits",
+        "E": "Ventralized digits with dorsal pads"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "A cleft hand with missing central digits is ectrodactyly, which does not follow from loss of the Shh gradient.",
+        "B": "Webbed digits result from failed BMP-driven interdigital apoptosis, not from loss of Shh.",
+        "C": "Extra digits would suggest increased, not absent, Shh signaling.",
+        "D": "The ZPA secretes Shh, and digit identity depends on Shh expression and exposure; the thumb (digit 1) is the only digit that develops without Shh, so the hand forms only thumb-like digits.",
+        "E": "Ventralization of the digits follows loss of Wnt7a in the dorsal ectoderm."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-012",
+      "question": "A mouse line carries a mutation that abolishes expression of a signaling molecule in the limb. The mice have footpads and other ventral features on the dorsal surface of their paws, but limb length and digit number are normal. Loss of which signal best explains this phenotype?",
+      "answers": {
+        "A": "BMP from the interdigital mesenchyme",
+        "B": "Noggin from surviving limb mesenchyme",
+        "C": "Retinoic acid from paraxial mesoderm",
+        "D": "Sonic hedgehog from the posterior limb bud",
+        "E": "Wnt7a from the dorsal ectoderm"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "BMP drives apoptosis in the necrotic zones; its loss would cause webbing, not ventralized paws.",
+        "B": "Noggin protects tissue from BMP-driven apoptosis; its loss would cause excess cell death, not ventral pads on the dorsum.",
+        "C": "Retinoic acid controls Hox expression and the somite clock, not dorsal-ventral polarity of the limb.",
+        "D": "Shh from the zone of polarizing activity sets anterior-posterior digit identity, which is normal here.",
+        "E": "Wnt7a expressed by dorsal limb ectoderm dorsalizes the underlying mesenchyme; knocking it out ventralizes the digits, with ventral pads on the dorsum of the paws."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-013",
+      "question": "A transgenic mouse overexpresses noggin throughout the developing autopod mesenchyme. The limb segments form in normal proportion and the digit number is normal. Which of the following abnormalities of the paws is most likely?",
+      "answers": {
+        "A": "Ectrodactyly",
+        "B": "Hemimelia",
+        "C": "Phocomelia",
+        "D": "Polydactyly",
+        "E": "Syndactyly"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Ectrodactyly is absence of the central digits with a cleft hand; here digit number is normal.",
+        "B": "Hemimelia is loss of a whole limb segment, which does not occur when segments form normally.",
+        "C": "Phocomelia, with the hand attached directly to the trunk, reflects loss of long bones, not excess noggin.",
+        "D": "Polydactyly is extra digits; digit number is normal in this mouse.",
+        "E": "Noggin is a decoy that protects tissue from BMP-driven apoptosis; flooding the autopod with it blocks the interdigital necrotic zones, so the tissue between the digits persists and the digits stay fused."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-014",
+      "question": "A 65-year-old man born in 1961 has had lifelong upper-limb malformations. His mother took a sedative for morning sickness during the first trimester. On examination, his hands arise directly from his shoulders, and radiographs show absence of the humerus, radius and ulna bilaterally; his lower limbs are normal. Which of the following terms best describes his upper-limb anomaly?",
+      "answers": {
+        "A": "Amelia",
+        "B": "Ectrodactyly",
+        "C": "Hemimelia",
+        "D": "Phocomelia",
+        "E": "Syndactyly"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Amelia is complete loss of a limb, including the hand.",
+        "B": "Ectrodactyly is a cleft hand with absent central digits, with the long bones present.",
+        "C": "Hemimelia is loss of a single limb segment, not of all the long bones.",
+        "D": "Phocomelia is a hand or foot attached directly to the body because the long bones are missing, a classic thalidomide (meromelia) defect.",
+        "E": "Syndactyly is fusion of digits with normal long bones."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-015",
+      "question": "A 6-year-old boy is evaluated for short thumbs and short great toes. Radiographs show fusion of several carpal and tarsal bones and short first metacarpals and metatarsals. He had hypospadias repaired at age 1. His mother has short thumbs and a uterine malformation found during an infertility evaluation. A mutation in which gene is most likely responsible?",
+      "answers": {
+        "A": "ERBB3",
+        "B": "HOXA13",
+        "C": "SHH",
+        "D": "TBX5",
+        "E": "WNT7A"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "ERBB3 mutations are linked to lethal congenital contracture syndrome type 2, a fatal arthrogryposis.",
+        "B": "Hand-foot-genital syndrome (Hox13A on the slides) combines carpal/tarsal fusions and short metacarpals/metatarsals with uterine abnormalities and hypospadias.",
+        "C": "Loss of Shh signaling changes digit identity (thumb-only hands) rather than producing carpal fusions with genital anomalies.",
+        "D": "TBX5 mutations cause Holt-Oram syndrome: radius/ulna loss, upper-limb syndactyly and heart defects.",
+        "E": "Wnt7a loss ventralizes the dorsal limb and does not cause genital anomalies."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-016",
+      "question": "A newborn boy has an absent left thumb and a shortened left forearm; a radiograph shows no radius on that side. A holosystolic murmur is heard. Echocardiography shows a septal defect. His father had a similar forearm anomaly and heart surgery as a child. A mutation in which gene is most likely responsible?",
+      "table": [
+        [
+          "Finding",
+          "Result"
+        ],
+        [
+          "Heart rate",
+          "148/min"
+        ],
+        [
+          "Oxygen saturation (room air)",
+          "97%"
+        ],
+        [
+          "Echocardiogram",
+          "Septal defect with left-to-right shunt"
+        ],
+        [
+          "Left forearm radiograph",
+          "Radius absent; ulna short and bowed"
+        ]
+      ],
+      "answers": {
+        "A": "ERBB3",
+        "B": "HOXA13",
+        "C": "SHH",
+        "D": "TBX5",
+        "E": "WNT7A"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "ERBB3 is linked to lethal congenital contracture syndrome type 2, which causes contractures rather than a missing radius with a heart defect.",
+        "B": "HOXA13 (Hox13A) mutations cause hand-foot-genital syndrome, with carpal/tarsal fusions and genital anomalies but no heart defect.",
+        "C": "Loss of Shh affects digit identity but is not the cause of a familial radial defect with a septal defect.",
+        "D": "Holt-Oram syndrome is caused by TBX5 mutations and combines loss of the radius/ulna, upper-limb syndactyly and heart defects.",
+        "E": "Wnt7a loss ventralizes the digits and does not affect the heart."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-017",
+      "question": "A full-term newborn girl has an absent right thumb and a sixth digit on the left hand. She is feeding well, vital signs are normal, and the rest of the brief nursery examination is unremarkable. Her parents ask whether anything else needs to be done. Which of the following is the most appropriate next step?",
+      "answers": {
+        "A": "Defer evaluation until she begins to walk",
+        "B": "Perform a full evaluation for other malformations",
+        "C": "Reassure the parents that the defects are isolated",
+        "D": "Refer only to hand surgery for reconstruction",
+        "E": "Tell the parents the recurrence risk is negligible"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Delaying evaluation risks missing associated defects that may need early treatment and counseling.",
+        "B": "Limb defects, especially of the radius and digits, are common components of syndromes (clusters of defects with a common cause), so they should prompt a thorough examination of all systems; the diagnosis also guides recurrence-risk counseling.",
+        "C": "Radial and digital defects are often part of syndromes, so assuming they are isolated is premature.",
+        "D": "Surgery may be needed later, but limiting care to the hand ignores possible cardiac, renal and other associated anomalies.",
+        "E": "Recurrence risk cannot be judged until a syndrome has been looked for and diagnosed."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-018",
+      "question": "A newborn girl is examined in the nursery. The right nipple is displaced toward the axilla and the right anterior axillary fold is nearly absent; the chest is shown. The fingers of the right hand are short and the middle fingers are fused. The left side is normal. Which of the following is the most likely underlying cause of her findings?",
+      "image": {
+        "src": "images/embryology-of-the-msk-system/018.jpg",
+        "caption": "Chest of the newborn",
+        "credit": "Slides p. 52"
+      },
+      "answers": {
+        "A": "Failure of the sternal bars to fuse",
+        "B": "Mutation in TBX5",
+        "C": "Prenatal thalidomide exposure",
+        "D": "Reduced flow in one subclavian artery",
+        "E": "Weakness of the abdominal wall muscles"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Unfused sternal bars cause a midline sternal cleft, not a one-sided absence of chest muscle with hand anomalies.",
+        "B": "TBX5 mutations cause Holt-Oram syndrome, with radial defects and heart defects rather than absent pectoral muscle.",
+        "C": "Thalidomide causes meromelia (amelia, phocomelia, hemimelia), not unilateral pectoral absence.",
+        "D": "Poland sequence, the unilateral absence of the pectoralis major (sometimes minor) often with syndactyly and short digits, is linked to loss of flow in the subclavian artery on one side.",
+        "E": "Abdominal wall muscle deficiency is prune belly syndrome, which spares the chest."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-019",
+      "question": "A newborn boy has a lax, thin and deeply wrinkled abdominal wall through which loops of bowel and the kidneys can be easily palpated (shown). Prenatal ultrasound showed bilateral hydronephrosis and a distended bladder. Both testes are undescended. Laboratory studies on day 2 are shown. Which of the following is the most likely diagnosis?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "BUN",
+          "28 mg/dL",
+          "3–12 mg/dL"
+        ],
+        [
+          "Creatinine",
+          "1.4 mg/dL",
+          "0.3–1.0 mg/dL"
+        ],
+        [
+          "Urinalysis",
+          "Leukocyte esterase positive",
+          "Negative"
+        ]
+      ],
+      "image": {
+        "src": "images/embryology-of-the-msk-system/019.jpg",
+        "caption": "The newborn in the intensive care unit",
+        "credit": "Slides p. 53"
+      },
+      "answers": {
+        "A": "Arthrogryposis",
+        "B": "Gastroschisis",
+        "C": "Omphalocele",
+        "D": "Poland sequence",
+        "E": "Prune belly syndrome"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Arthrogryposis is non-progressive contractures across multiple joints, which this infant does not have.",
+        "B": "Gastroschisis is bowel herniating through a defect beside the umbilicus, not a wrinkled, intact abdominal wall.",
+        "C": "An omphalocele is herniation of abdominal contents into a membrane-covered sac at the umbilicus.",
+        "D": "Poland sequence is unilateral absence of the pectoral muscles, not deficiency of the abdominal wall.",
+        "E": "Prune belly syndrome affects the abdominal wall muscles so organs can be palpated through the wall, is seen almost only in males, and includes urinary tract defects."
+      }
+    },
+    {
+      "id": "msk-embryology-of-the-msk-system-020",
+      "question": "A 3-week-old girl born to first-cousin parents has had fixed flexion contractures of the elbows, wrists, hips and knees since birth that have not changed. She is now jaundiced with pale stools. Laboratory studies are shown. Her older sibling had the same features and died at 4 months of age. Which of the following is the most likely mode of inheritance of her condition?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Total bilirubin",
+          "9.8 mg/dL",
+          "0.3–1.2 mg/dL"
+        ],
+        [
+          "Direct bilirubin",
+          "7.1 mg/dL",
+          "0–0.3 mg/dL"
+        ],
+        [
+          "Creatinine",
+          "0.9 mg/dL",
+          "0.2–0.4 mg/dL"
+        ],
+        [
+          "Serum bicarbonate",
+          "14 mEq/L",
+          "20–26 mEq/L"
+        ]
+      ],
+      "answers": {
+        "A": "Autosomal dominant",
+        "B": "Autosomal recessive",
+        "C": "Mitochondrial",
+        "D": "X-linked dominant",
+        "E": "X-linked recessive"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "A fatal infantile disorder in a child of unaffected consanguineous parents with an affected sibling is not typical of dominant inheritance.",
+        "B": "Arthrogryposis with renal dysfunction and cholestasis is ARC syndrome, a rare, fatal autosomal recessive disorder linked to defects in vesicle fusion proteins.",
+        "C": "Mitochondrial disorders pass through the mother to all children and do not explain this triad.",
+        "D": "X-linked dominant disease would be expected to appear in a parent; both parents are unaffected.",
+        "E": "X-linked recessive disease affects mainly boys; this patient and the sibling pattern fit recessive autosomal inheritance."
+      }
+    }
+  ]
 }

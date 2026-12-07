@@ -1,6 +1,499 @@
 {
   "lecture": "Genetic Aberrations of Skeletal Growth",
   "block": "msk",
-  "generated": "2026-12-04",
-  "questions": []
+  "generated": "2026-12-07",
+  "questions": [
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-001",
+      "question": "A 4-year-old boy is evaluated for short stature. His arms and thighs are disproportionately short compared with his forearms and lower legs, his forehead is prominent, and his midface is flat. His father has the same body habitus. Sequencing shows a heterozygous Gly380Arg substitution in the fibroblast growth factor receptor 3 gene. Which molecular effect of this substitution best explains his phenotype?",
+      "answers": {
+        "A": "Haploinsufficiency from reduced receptor production",
+        "B": "Impaired binding of fibroblast growth factors",
+        "C": "Increased lysosomal degradation of the receptor",
+        "D": "Ligand-independent stabilization of receptor dimers",
+        "E": "Loss of intracellular tyrosine kinase activity"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Achondroplasia is a gain-of-signaling disorder; a half dose of receptor would weaken, not strengthen, the growth-inhibiting signal.",
+        "B": "Reduced ligand binding would decrease FGFR3 signaling; Gly380Arg instead lets dimers form even without ligand.",
+        "C": "The mutant receptor is degraded less, not more, because reduced ubiquitination spares it from lysosomes.",
+        "D": "Correct. The two arginine side chains form hydrogen bonds that hold FGFR3 dimers together without ligand, so the receptor signals more than normal.",
+        "E": "Achondroplasia mutations enhance, not abolish, FGFR3 tyrosine kinase activity; loss of signaling would not suppress chondrocyte growth."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-002",
+      "question": "A 3-year-old girl with disproportionate short stature has a heterozygous activating FGFR3 mutation. A researcher studies growth plate tissue from a mouse carrying the same mutation at the equivalent postnatal age. Compared with wild-type growth plates, which finding is most expected?",
+      "answers": {
+        "A": "Absent FGFR3 expression in prehypertrophic cells",
+        "B": "Decreased cartilage matrix degradation",
+        "C": "Expanded proliferating zone with excess chondrocytes",
+        "D": "Increased cartilage matrix production by chondrocytes",
+        "E": "Reduced chondrocyte proliferation in the growth plate"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "FGFR3 is normally expressed in proliferating and prehypertrophic chondrocytes; the mutation alters its activity, not where it is expressed.",
+        "B": "Sustained ERK activation increases matrix degradation.",
+        "C": "This would follow loss of FGFR3 signaling, the opposite of an activating mutation.",
+        "D": "Sustained ERK activation from mutant FGFR3 decreases, not increases, extracellular matrix production.",
+        "E": "Correct. After birth, FGFR3 signaling inhibits chondrocyte proliferation and differentiation, and the overactive mutant receptor suppresses chondrogenesis further."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-003",
+      "question": "A 38-year-old man with short stature brings his two young sons to clinic. All three have short limbs with bowing of the legs and near-normal head size. The man's wife and his parents have average stature. DNA sequencing of the fibroblast growth factor receptor 3 gene shows the same heterozygous point mutation in the father and both sons and a wild-type sequence in the mother. Which inheritance pattern best fits this family?",
+      "image": {
+        "src": "images/genetic-aberrations-of-skeletal-growth/003.jpg",
+        "caption": "The father and his two sons",
+        "credit": "Slides p. 8"
+      },
+      "answers": {
+        "A": "Autosomal dominant",
+        "B": "Autosomal recessive",
+        "C": "Mitochondrial",
+        "D": "X-linked dominant",
+        "E": "X-linked recessive"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. One mutant FGFR3 allele is enough to cause achondroplasia, and male-to-male transmission from father to sons rules out X-linked inheritance.",
+        "B": "Affected individuals are heterozygous and the mother is wild-type, so two mutant alleles are not needed.",
+        "C": "Mitochondrial disorders pass only from the mother; here the affected parent is the father.",
+        "D": "A father passes his X chromosome to daughters, never sons, so father-to-son transmission excludes X-linked inheritance.",
+        "E": "Father-to-son transmission excludes X-linked inheritance, and the sons' X chromosome came from their wild-type mother."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-004",
+      "question": "Investigators culture growth plate chondrocytes from a patient with an activating FGFR3 mutation. Western blot shows persistently phosphorylated FRS2 and active RAS. They add a selective inhibitor of RAF. Activation of which kinase is most directly reduced as a result?",
+      "answers": {
+        "A": "ERK",
+        "B": "FGFR3",
+        "C": "FRS2",
+        "D": "GRB2",
+        "E": "RAS"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. RAF phosphorylates MEK, which activates ERK; blocking RAF lowers the sustained ERK activation that suppresses chondrocyte proliferation.",
+        "B": "FGFR3 is upstream of RAF; its constitutive activity is not changed by a RAF inhibitor.",
+        "C": "FRS2 is phosphorylated directly by activated FGFR3, upstream of RAF.",
+        "D": "GRB2 docks on phosphorylated FRS2 upstream of RAS and RAF, so a RAF inhibitor does not affect it.",
+        "E": "RAS recruits RAF to the membrane; it lies upstream and stays active when RAF is blocked."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-005",
+      "question": "An 18-month-old boy with achondroplasia has loud snoring, pauses in breathing during sleep, and new leg weakness. Examination shows hypotonia and brisk reflexes in the lower limbs. MRI of the craniocervical junction is ordered. Which finding most likely explains his neurological signs?",
+      "answers": {
+        "A": "Atlantoaxial subluxation from ligament laxity",
+        "B": "Cerebellar tonsils herniated by a Chiari II defect",
+        "C": "Cervical disc herniation from trauma",
+        "D": "Demyelinating plaques in the spinal cord",
+        "E": "Narrowed foramen magnum compressing the cord"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Ligamentous instability at C1-C2 is a feature of other conditions, not the bony canal narrowing typical of achondroplasia.",
+        "B": "Chiari II malformation goes with myelomeningocele, not with FGFR3 skeletal dysplasia.",
+        "C": "There is no injury, and the narrowing in achondroplasia is developmental, from the bones themselves.",
+        "D": "Demyelinating disease would not explain the bony canal narrowing that is characteristic of achondroplasia.",
+        "E": "Correct. Achondroplasia narrows the foramen magnum and spinal canal (aberrant ERK activation from mutant FGFR3), compressing the cervicomedullary junction and causing apnea and myelopathy."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-006",
+      "question": "A 17-year-old girl with achondroplasia asks whether recombinant human growth hormone could increase her adult height; her parents read that it helped younger children with the same disorder. A left-hand radiograph is obtained. Based on the results, what is the main reason this therapy is unlikely to help her now?",
+      "table": [
+        [
+          "Finding",
+          "Result"
+        ],
+        [
+          "Age",
+          "17 years"
+        ],
+        [
+          "Menarche",
+          "Age 12"
+        ],
+        [
+          "Hand radiograph",
+          "Epiphyses fused to the metaphyses"
+        ],
+        [
+          "Height",
+          "125 cm (well below 3rd percentile)"
+        ]
+      ],
+      "answers": {
+        "A": "Growth hormone acts only on the FGFR3 receptor",
+        "B": "Growth hormone worsens foramen magnum stenosis",
+        "C": "Her FGFR3 mutation is now inactive",
+        "D": "Her growth plates have already fused",
+        "E": "Hypochondroplasia, not achondroplasia, responds to it"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Growth hormone does not act directly on FGFR3; it may promote growth through anabolic processes in cartilage.",
+        "B": "This is not the reason given; therapy is limited by the closing of the growth plates at the end of skeletal development.",
+        "C": "The mutation remains in every cell; the problem is that the growth plates are closed.",
+        "D": "Correct. Therapies for achondroplasia must be given within the window from birth to puberty, while growth plates are open; after fusion, longitudinal growth cannot be stimulated.",
+        "E": "The proposed time window applies to the FGFR3 dysplasias generally; what matters is whether growth plates are still open."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-007",
+      "question": "A 5-year-old boy with achondroplasia begins treatment with recombinant human growth hormone. Over 12 months his growth velocity rises from 3.5 to 5.5 cm/year. His FGFR3 mutation is a gain-of-function substitution in the transmembrane domain. Which mechanism most likely explains the improvement?",
+      "table": [
+        [
+          "Measure",
+          "Before therapy",
+          "After 12 months"
+        ],
+        [
+          "Growth velocity",
+          "3.5 cm/year",
+          "5.5 cm/year"
+        ],
+        [
+          "Bone age",
+          "4 years",
+          "5 years"
+        ]
+      ],
+      "answers": {
+        "A": "Anabolic stimulation of growth plate cartilage",
+        "B": "Competitive blockade of FGF binding to FGFR3",
+        "C": "Direct inhibition of FGFR3 tyrosine kinase activity",
+        "D": "Increased ubiquitination and degradation of FGFR3",
+        "E": "Reduced phosphorylation of ERK in chondrocytes"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. Growth hormone does not act directly on FGFR3, but it may stimulate skeletal growth by activating anabolic processes in cartilage.",
+        "B": "Growth hormone does not bind FGFR3 or block its ligands.",
+        "C": "Growth hormone does not act on FGFR3 itself; kinase-targeted drugs are experimental approaches.",
+        "D": "Nothing about growth hormone restores receptor degradation; reduced degradation is part of the mutation's effect.",
+        "E": "Growth hormone works around the FGFR3-ERK pathway rather than by blocking it; pathway-targeted therapies are still experimental."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-008",
+      "question": "A 7-year-old girl is referred for short stature that her parents first noticed at age 5. Birth length and head size were normal and she met her milestones on time. She has mildly short limbs and stocky build; her head and face look normal. Intelligence is normal. Genetic testing shows a heterozygous mutation in the fibroblast growth factor receptor 3 gene. Which is the most likely diagnosis?",
+      "table": [
+        [
+          "Age",
+          "Height percentile"
+        ],
+        [
+          "Birth",
+          "40th"
+        ],
+        [
+          "2 years",
+          "20th"
+        ],
+        [
+          "5 years",
+          "4th"
+        ],
+        [
+          "7 years",
+          "1st"
+        ]
+      ],
+      "answers": {
+        "A": "Achondroplasia",
+        "B": "Chondrodysplasia punctata 1",
+        "C": "Hypochondroplasia",
+        "D": "Marfan syndrome",
+        "E": "Osteogenesis imperfecta"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Achondroplasia is recognizable from birth, with rhizomelia, a large head with frontal bossing and a hypoplastic midface.",
+        "B": "This X-linked disorder from arylsulfatase E mutations almost always affects males and shows stippled calcifications on radiographs.",
+        "C": "Correct. FGFR3 mutations also cause hypochondroplasia, a milder form that may not be noticeable until early or middle childhood, with normal head size.",
+        "D": "Marfan syndrome causes tall stature from FBN1 mutations, not short stature from FGFR3 mutations.",
+        "E": "Collagen defects cause brittle bones and fractures, not mild limb shortening from an FGFR3 mutation."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-009",
+      "question": "A 66-year-old man with painless hematuria has a low-grade urothelial carcinoma of the bladder. Tumor sequencing shows a somatic activating mutation in the fibroblast growth factor receptor 3 gene. His medical student daughter notes that activating germline mutations in the same receptor cause achondroplasia. How does this type of mutation affect cell proliferation in the two tissues?",
+      "answers": {
+        "A": "Decreased in both urothelium and chondrocytes",
+        "B": "Decreased in urothelium, increased in chondrocytes",
+        "C": "Increased in both urothelium and chondrocytes",
+        "D": "Increased in urothelium, decreased in chondrocytes",
+        "E": "Unchanged in urothelium, decreased in chondrocytes"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Somatic FGFR3 mutations drive excess proliferation in bladder cancer, so urothelial proliferation is not decreased.",
+        "B": "This reverses the paradox; chondrocytes with FGFR3 mutations proliferate less.",
+        "C": "Overactive FGFR3 suppresses, rather than stimulates, chondrocyte proliferation during postnatal growth.",
+        "D": "Correct. This is the FGFR3 paradox: activating mutations cause excess proliferation in bladder and cervical cancer but decrease chondrocyte proliferation.",
+        "E": "The somatic FGFR3 mutation is what drives the tumor's excessive proliferation."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-010",
+      "question": "A newborn boy has short limbs and a flat nasal bridge. A radiograph of the lower limb is shown. His mother is unaffected, but her brother had the same findings in infancy. The disorder is caused by a mutation in an enzyme involved in pathways associated with vitamin K. Which protein is most likely defective?",
+      "image": {
+        "src": "images/genetic-aberrations-of-skeletal-growth/010.jpg",
+        "caption": "Lower limb radiograph of the newborn",
+        "credit": "Slides p. 6"
+      },
+      "answers": {
+        "A": "Arylsulfatase E",
+        "B": "Cartilage oligomeric matrix protein",
+        "C": "Fibroblast growth factor receptor 3",
+        "D": "Lysyl hydroxylase 1",
+        "E": "Prolyl-3-hydroxylase"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. X-linked chondrodysplasia punctata 1, which affects XY individuals almost exclusively and shows stippled epiphyses, is caused by arylsulfatase E mutations.",
+        "B": "COMP is a structural cartilage protein, not a vitamin K-related enzyme, and its gene is not X-linked.",
+        "C": "FGFR3 is a receptor with autosomal dominant inheritance; it does not explain male-only, maternally carried disease.",
+        "D": "Lysyl hydroxylase 1 modifies collagen; it is not part of vitamin K-related pathways.",
+        "E": "Prolyl-3-hydroxylase also modifies collagen and is not the X-linked cause of chondrodysplasia punctata."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-011",
+      "question": "A 16-year-old boy is referred for a heart murmur. He is 193 cm tall with long arms and long, slender fingers, scoliosis and a sunken sternum, and he wears glasses for nearsightedness. His oral cavity is shown. Echocardiography shows a dilated aortic root. The protein that is most likely abnormal has which normal function besides providing mechanical support?",
+      "image": {
+        "src": "images/genetic-aberrations-of-skeletal-growth/011.jpg",
+        "caption": "Oral cavity of the patient",
+        "credit": "Slides p. 25"
+      },
+      "answers": {
+        "A": "Cross-linking collagen and elastin fibers",
+        "B": "Hydroxylating proline residues in collagen",
+        "C": "Regulating TGF-beta bioavailability in matrix",
+        "D": "Signaling FGF growth inhibition in chondrocytes",
+        "E": "Transporting cysteine for protein synthesis"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Cross-linking is done by other enzymes; the protein mutated here is fibrillin-1, a microfibril component.",
+        "B": "Prolyl hydroxylases modify collagen; their mutations cause other skeletal dysplasias, not this Marfan picture.",
+        "C": "Correct. Fibrillin-1 (FBN1) builds microfibrils and, with latent TGF-beta-binding proteins, holds TGF-beta in the matrix; loss of this control raises TGF-beta activity.",
+        "D": "This is FGFR3's role; its activating mutations cause short stature, not tall stature.",
+        "E": "Cysteine bioavailability is affected in homocystinuria, a Marfan-like condition, but not by the protein mutated in Marfan syndrome."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-012",
+      "question": "Aortic tissue obtained during root replacement in a 28-year-old woman with Marfan syndrome is analyzed. Compared with control aorta, it shows fragmented elastic lamellae, increased collagen in the wall, and markedly increased expression of MMP2, MMP9 and elastase. Excess activity of which signaling molecule best explains all of these changes?",
+      "answers": {
+        "A": "Angiotensin II",
+        "B": "Fibroblast growth factor",
+        "C": "Insulin-like growth factor 1",
+        "D": "Transforming growth factor beta",
+        "E": "Vascular endothelial growth factor"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Angiotensin II raises blood pressure; ARBs help partly by reducing TGF-beta activity, but the direct cause of these changes is TGF-beta.",
+        "B": "FGF signaling through FGFR3 governs growth plate chondrocytes, not aortic matrix degradation in Marfan syndrome.",
+        "C": "IGF-1 is one of the growth plate signals; it does not explain MMP up-regulation in a Marfan aorta.",
+        "D": "Correct. Fragmented fibrillin-1 releases latent TGF-beta; the overactivity up-regulates MMP2, MMP9 and elastase and increases collagen, stiffening and weakening the aorta.",
+        "E": "VEGF is a growth plate signal; it is not the factor freed by defective fibrillin in Marfan syndrome."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-013",
+      "question": "A 19-year-old man with Marfan syndrome is followed for aortic root dilation. His physician adds a medication that lowers blood pressure and, in addition, reduces TGF-beta activity in the aortic wall. Which drug was most likely started?",
+      "table": [
+        [
+          "Measure",
+          "Result"
+        ],
+        [
+          "Blood pressure",
+          "138/84 mm Hg"
+        ],
+        [
+          "Heart rate",
+          "64/min (on atenolol)"
+        ],
+        [
+          "Aortic root diameter",
+          "42 mm, up from 39 mm last year"
+        ]
+      ],
+      "answers": {
+        "A": "Atenolol",
+        "B": "Doxycycline",
+        "C": "Hydralazine",
+        "D": "Losartan",
+        "E": "Nifedipine"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Beta-blockers lower blood pressure and stress on the aorta but are not described as reducing TGF-beta activity.",
+        "B": "Doxycycline inhibits matrix metalloproteinases; it does not lower blood pressure.",
+        "C": "Hydralazine is a vasodilator with no stated effect on TGF-beta signaling.",
+        "D": "Correct. Losartan, an angiotensin II receptor blocker, reduces blood pressure and also reduces TGF-beta activity.",
+        "E": "Nifedipine is a calcium channel blocker with no stated effect on TGF-beta signaling."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-014",
+      "question": "In a mouse model of Marfan syndrome, the aortic media shows progressive fragmentation of elastic lamellae, attributed to proteolytic enzymes up-regulated by excess TGF-beta. Investigators add doxycycline to the drinking water to slow this damage. Which enzyme class does this drug target in this setting?",
+      "answers": {
+        "A": "Collagen lysyl oxidases",
+        "B": "Collagen prolyl hydroxylases",
+        "C": "E3 ubiquitin ligases",
+        "D": "Matrix metalloproteinases",
+        "E": "Receptor tyrosine kinases"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Lysyl oxidases cross-link collagen and elastin; inhibiting them would weaken the wall further.",
+        "B": "Prolyl hydroxylases modify collagen and are not the target of doxycycline in Marfan syndrome.",
+        "C": "Ubiquitination relates to receptor degradation (as in FGFR3), not to doxycycline's effect.",
+        "D": "Correct. Doxycycline inhibits MMPs, the enzymes (MMP2, MMP9) up-regulated by TGF-beta that degrade aortic structural elements.",
+        "E": "Tyrosine kinase inhibition is an experimental idea for FGFR3 disorders, not doxycycline's action."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-015",
+      "question": "A 22-year-old woman with Marfan syndrome and an aortic root diameter of 40 mm is started on metoprolol. She asks how this medication protects her aorta. Which mechanism best explains its benefit?",
+      "answers": {
+        "A": "Blocks TGF-beta binding to its receptor",
+        "B": "Increases fibrillin-1 synthesis by fibroblasts",
+        "C": "Inhibits matrix metalloproteinase activity",
+        "D": "Lowers blood pressure and aortic wall stress",
+        "E": "Reduces TGF-beta via angiotensin receptor blockade"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "That is the goal of TGF-beta-blocking antibodies, not beta-blockers.",
+        "B": "No therapy discussed restores fibrillin-1; current therapies do not address the underlying defect.",
+        "C": "That is the action of doxycycline.",
+        "D": "Correct. Beta-blockers decrease blood pressure, reducing hemodynamic stress on the dilated aortic root.",
+        "E": "That describes losartan, an angiotensin II receptor blocker."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-016",
+      "question": "A 34-year-old man with long limbs, scoliosis and mitral valve prolapse undergoes surgery for an aortic root aneurysm. His father had the same features. Histologic examination of the tunica media of the resected aortic root is most likely to show which finding?",
+      "answers": {
+        "A": "Atheromatous plaque with lipid-laden foam cells",
+        "B": "Fragmented elastic lamellae and medial necrosis",
+        "C": "Granulomas with multinucleated giant cells",
+        "D": "Intact elastic fibers with a thickened intima",
+        "E": "Obliterative endarteritis of the vasa vasorum"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Atherosclerosis is an intimal process, not the medial degeneration of Marfan syndrome.",
+        "B": "Correct. In Marfan syndrome the aortic media shows fragmentation of elastic lamellae, necrosis, fibrosis and loss of smooth muscle cells.",
+        "C": "Granulomatous inflammation suggests an arteritis, not the fibrillin-1-related degeneration of Marfan syndrome.",
+        "D": "Elastic fibers are fragmented, not intact, in the Marfan aorta.",
+        "E": "This is the pattern of syphilitic aortitis, not Marfan syndrome."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-017",
+      "question": "A 9-year-old girl has tall stature, arachnodactyly, joint laxity and a dilated aortic root, and an FBN1 mutation is confirmed. Both parents are of average height, and their examinations and echocardiograms are normal. Paternity is confirmed. Which is the most likely explanation for her disease?",
+      "answers": {
+        "A": "Autosomal recessive inheritance of two FBN1 alleles",
+        "B": "De novo FBN1 mutation in the patient",
+        "C": "Maternal mitochondrial inheritance of the variant",
+        "D": "Paternal X-linked transmission of the variant",
+        "E": "Uniparental disomy for the FBN1 region"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Recessive Marfan syndrome is described only in rare case reports; the usual pattern is autosomal dominant.",
+        "B": "Correct. Although most patients have an affected parent, 25% or more of probands with Marfan syndrome have a de novo mutation, consistent with unaffected parents.",
+        "C": "FBN1 is a nuclear gene on chromosome 15, so mitochondrial inheritance does not apply.",
+        "D": "FBN1 is on chromosome 15, an autosome, and the father is unaffected.",
+        "E": "Uniparental disomy causes disease mainly with recessive or imprinted genes; a dominant de novo variant is the simplest explanation."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-018",
+      "question": "A 14-year-old boy has tall stature, long fingers and an aortic root aneurysm. FBN1 sequencing is normal. Further testing finds a heterozygous mutation in TGFBR2, which encodes a TGF-beta receptor. Which is the most likely diagnosis?",
+      "answers": {
+        "A": "Cutis laxa",
+        "B": "Homocystinuria",
+        "C": "Loeys-Dietz syndrome",
+        "D": "Marfan syndrome",
+        "E": "Osteogenesis imperfecta"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Cutis laxa is a related elastic-tissue disorder, but it is not defined by TGF-beta receptor mutations.",
+        "B": "Homocystinuria results from mutations in genes that control cysteine bioavailability, not from TGFBR2 mutations.",
+        "C": "Correct. Loeys-Dietz syndrome overlaps with Marfan syndrome and is caused by heterozygous mutations in TGF-beta signaling genes such as TGFBR1, TGFBR2, SMAD3 and TGFB2.",
+        "D": "Classic Marfan syndrome is caused by FBN1 mutations, which were excluded here.",
+        "E": "Collagen mutations cause brittle bones, not an aortic aneurysm from a TGF-beta receptor mutation."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-019",
+      "question": "A 13-year-old girl who is tall for her age, with disproportionately long limbs and digits and mild joint laxity, is referred to ophthalmology. Her father had aortic root surgery at age 35. Which ocular finding is most expected on her examination?",
+      "answers": {
+        "A": "Corneal steepening",
+        "B": "Increased globe length",
+        "C": "Optic disc pallor",
+        "D": "Shortened axial globe length",
+        "E": "Uveitis with iris nodules"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Marfan syndrome causes corneal flatness, the opposite.",
+        "B": "Correct. Marfan eye findings include increased globe length, which goes with myopia, and corneal flatness.",
+        "C": "Optic atrophy is not an eye finding of Marfan syndrome described in the lecture.",
+        "D": "A short globe causes hyperopia; Marfan syndrome lengthens the globe.",
+        "E": "Inflammatory eye disease is not a feature of Marfan syndrome."
+      }
+    },
+    {
+      "id": "msk-genetic-aberrations-of-skeletal-growth-020",
+      "question": "A 7-month-old boy with achondroplasia is seen for a routine visit. He has become more irritable, and his anterior fontanelle is full and tense. His head circumference has crossed percentiles on the achondroplasia-specific growth chart. Cranial ultrasound shows enlarged lateral ventricles. Which complication of achondroplasia is most likely present?",
+      "table": [
+        [
+          "Age",
+          "Head circumference percentile (achondroplasia chart)"
+        ],
+        [
+          "2 months",
+          "50th"
+        ],
+        [
+          "4 months",
+          "75th"
+        ],
+        [
+          "7 months",
+          ">97th"
+        ]
+      ],
+      "answers": {
+        "A": "Craniosynostosis",
+        "B": "Hydrocephalus",
+        "C": "Isolated frontal bossing",
+        "D": "Obstructive sleep apnea",
+        "E": "Subdural hematoma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Premature suture fusion limits head growth; this infant's head is enlarging with big ventricles.",
+        "B": "Correct. Hydrocephalus, a buildup of cerebrospinal fluid in the brain, is a recognized health problem in achondroplasia and fits the enlarging head and ventricles.",
+        "C": "Frontal bossing is a normal feature of achondroplasia and does not cause a tense fontanelle or large ventricles.",
+        "D": "Apnea is another achondroplasia problem, but it does not enlarge the ventricles.",
+        "E": "Nothing suggests trauma, and the ultrasound shows ventricular enlargement, not an extra-axial collection."
+      }
+    }
+  ]
 }
