@@ -109,7 +109,7 @@
     {
       "file": "embryology-of-the-msk-system.json",
       "name": "Embryology of the MSK System",
-      "count": 0
+      "count": 20
     },
     {
       "file": "forearm-wrist-and-hand.json",
@@ -144,7 +144,17 @@
     {
       "file": "genetic-aberrations-of-skeletal-growth.json",
       "name": "Genetic Aberrations of Skeletal Growth",
-      "count": 0
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.08-BCM-Genetic-Aberrations-of-Skeletal-Growth---Notes-53f2ef98e7.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.08-BCM-Genetic-Aberrations-of-Skeletal-Growth---Slides-0883a1b1d7.pdf"
+        }
+      ]
     },
     {
       "file": "gluteal-region-and-hip.json",
