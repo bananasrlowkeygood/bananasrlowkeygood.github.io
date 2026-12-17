@@ -1,0 +1,901 @@
+{
+  "lecture": "CBL Week 2: Low Back Pain",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "pdfs": [
+    {
+      "label": "notes",
+      "file": "CBL-Week-2-Low-Back-Pain---Notes-fd115a3c18.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "msk-week-2-cbl-001",
+      "question": "A 34-year-old man has low back pain the day after heavy deadlifts. He has tenderness and spasm over the most lateral column of the erector spinae, the column that attaches to the ribs. Neurologic exam is normal. Which muscle is most likely strained?",
+      "answers": {
+        "A": "Iliocostalis",
+        "B": "Longissimus",
+        "C": "Multifidus",
+        "D": "Semispinalis capitis",
+        "E": "Spinalis"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "The iliocostalis is the most lateral erector spinae column and attaches to the ribs.",
+        "B": "The longissimus is the central column of the erector spinae, not the lateral one.",
+        "C": "Multifidus is a deep transversospinalis muscle spanning 2-4 segments, deep to the erector spinae.",
+        "D": "Semispinalis is a deep transversospinalis muscle spanning 4-6 segments, not an erector spinae column.",
+        "E": "Spinalis is the smallest, most medial column, attaching to the spinous processes."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-002",
+      "question": "A 40-year-old man has a sciatic nerve laceration repaired. The surgeon notes that each group of axons is wrapped in a stiff sheath of flattened cells joined by tight junctions. Which structure forms this sheath and the blood-nerve barrier?",
+      "answers": {
+        "A": "Endoneurium",
+        "B": "Epineurium",
+        "C": "Perineurium",
+        "D": "Schwann cell myelin",
+        "E": "Vasa nervorum"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Endoneurium is loose tissue around each individual axon with capillaries and fibroblasts; it is not the barrier.",
+        "B": "Epineurium is the outer fatty sheath binding fascicles together and cushioning the nerve.",
+        "C": "Perineurium wraps axons into fascicles; its tight-junctioned cells form the blood-nerve barrier and resist fascicle swelling.",
+        "D": "Myelin speeds conduction by saltatory conduction but does not form the blood-nerve barrier.",
+        "E": "The vasa nervorum are the blood vessels supplying the nerve, not a barrier layer."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-003",
+      "question": "A 32-year-old woman who recently started wearing a heavy tool belt has burning and numbness over the anterolateral thigh. Hip flexion, knee extension and adduction strength are normal, and the patellar reflex is 2+ bilaterally. Which nerve is most likely compressed?",
+      "answers": {
+        "A": "Femoral nerve",
+        "B": "Ilioinguinal and iliohypogastric nerves",
+        "C": "L3 nerve root",
+        "D": "Lateral femoral cutaneous nerve",
+        "E": "Obturator nerve"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Femoral neuropathy weakens knee extension and reduces the patellar reflex; both are normal here.",
+        "B": "These T12-L1 nerves supply the lower abdominal wall and groin, not the lateral thigh.",
+        "C": "L3 radiculopathy causes weak hip flexion or knee extension and a reduced patellar reflex.",
+        "D": "Meralgia paresthetica: the purely sensory lateral femoral cutaneous nerve gives burning and numbness of the anterolateral thigh with no motor or reflex change.",
+        "E": "Obturator injury weakens thigh adduction and numbs the medial thigh."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-004",
+      "question": "A 58-year-old man who lost 20 kg and habitually sits with his legs crossed develops right foot drop. He has numbness over the dorsum of the foot, weak ankle dorsiflexion and eversion, and normal foot inversion. He has no back pain, and the reflexes are normal. Where is the lesion most likely located?",
+      "answers": {
+        "A": "Common fibular nerve at the fibular neck",
+        "B": "Deep fibular nerve in the anterior leg",
+        "C": "L5 nerve root",
+        "D": "Sciatic nerve at the greater sciatic foramen",
+        "E": "Tibial nerve in the popliteal fossa"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "The common fibular nerve wraps the fibular neck, where it is easily compressed; preserved inversion separates it from L5 radiculopathy.",
+        "B": "Deep fibular injury weakens dorsiflexion but spares eversion and dorsal-foot sensation (it supplies only the first web space).",
+        "C": "L5 radiculopathy also weakens inversion and often reduces the medial hamstring reflex, usually with back pain.",
+        "D": "A sciatic lesion would also weaken the hamstrings and plantar flexion.",
+        "E": "Tibial injury weakens plantar flexion and numbs the sole, not dorsiflexion."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-005",
+      "question": "A newborn has a midline sternal cleft caused by failed fusion of the paired sternal bars during week 6. The embryonic tissue that forms these bars also gives rise to which of the following?",
+      "answers": {
+        "A": "Bones of the limbs",
+        "B": "Flat bones of the skull",
+        "C": "Intrinsic back muscles",
+        "D": "Ribs",
+        "E": "Vertebral bodies"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "The sternum is the one axial bone from lateral plate mesoderm, the same tissue that forms the appendicular skeleton.",
+        "B": "The skull's flat bones come from paraxial mesoderm and neural crest, by intramembranous ossification.",
+        "C": "Intrinsic back muscles come from the epaxial myotome of paraxial mesoderm.",
+        "D": "Ribs grow from the costal elements of the T1-T12 vertebrae, which derive from paraxial mesoderm (sclerotome).",
+        "E": "Vertebrae form from sclerotome of paraxial mesoderm after resegmentation."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-006",
+      "question": "In an experimental embryo, the signaling region at the posterior margin of the developing limb bud is removed. The digits form without normal anterior-to-posterior (thumb-to-little-finger) identity. Loss of which molecule best explains this?",
+      "answers": {
+        "A": "BMP",
+        "B": "FGF from the apical ectodermal ridge",
+        "C": "Noggin",
+        "D": "Retinoic acid",
+        "E": "Sonic hedgehog"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "BMP drives apoptotic sculpting of the limb, for example between digits.",
+        "B": "AER signaling controls proximal-to-distal elongation of the limb.",
+        "C": "Noggin is a BMP decoy that protects tissue from apoptosis during sculpting.",
+        "D": "A retinoic acid gradient drives Hox expression for cranial-to-caudal patterning of somites, not limb anterior/posterior identity.",
+        "E": "SHH from the zone of polarizing activity sets anterior/posterior polarity, with digit 5 getting the most exposure."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-007",
+      "question": "A 30-year-old man touches a hot pan. He feels an immediate sharp, well-localized pain, followed a moment later by a dull, diffuse, lingering ache. Which fibers carry the second, dull component?",
+      "answers": {
+        "A": "A-alpha fibers",
+        "B": "A-beta fibers",
+        "C": "A-delta fibers",
+        "D": "B fibers",
+        "E": "C fibers"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "A-alpha fibers carry proprioception and motor signals, not pain.",
+        "B": "A-beta fibers carry touch and vibration.",
+        "C": "A-delta fibers carry the first, acute, sharp, localized pain.",
+        "D": "B fibers are preganglionic autonomic efferents, not nociceptive afferents.",
+        "E": "Unmyelinated C fibers conduct slowly and carry dull, chronic, diffuse pain to the dorsal horn."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-008",
+      "question": "A 41-year-old woman has a lumbar muscle strain from 5 days ago. She reports that the light touch of her shirt over the injured paraspinal area is painful. Which term best describes this symptom?",
+      "answers": {
+        "A": "Allodynia",
+        "B": "Hyperalgesia",
+        "C": "Hypoesthesia",
+        "D": "Referred pain",
+        "E": "Spontaneous pain"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Allodynia is pain from a stimulus that is normally not painful, such as clothing touching the skin.",
+        "B": "Hyperalgesia is an exaggerated response to a stimulus that is normally painful.",
+        "C": "Hypoesthesia is reduced sensation, the opposite of this finding.",
+        "D": "Referred pain is felt at a site distant from its source, not triggered by local touch.",
+        "E": "Spontaneous pain occurs with no stimulus at all."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-009",
+      "question": "A 36-year-old man has an acute lumbar sprain. Injured tissue releases prostaglandins, bradykinin, cytokines and nerve growth factor around local nociceptors, which then fire at a lower threshold. Which change in the nociceptor most directly explains this?",
+      "answers": {
+        "A": "Altered Na+ channel and TRPV1 activity",
+        "B": "Demyelination of A-delta fibers",
+        "C": "Increased enkephalin release from interneurons",
+        "D": "Loss of descending inhibition from the medulla",
+        "E": "Upregulation of mu-opioid receptors"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Inflammatory mediators modify voltage-gated Na+ channels and TRPV1 receptors, lowering the depolarization threshold (peripheral sensitization).",
+        "B": "Demyelination is a neuropathic injury, not the mechanism of inflammatory sensitization.",
+        "C": "Enkephalin release inhibits pain transmission in the dorsal horn.",
+        "D": "This is a central process, not a change in the peripheral nociceptor.",
+        "E": "Opioid receptor activation hyperpolarizes neurons and reduces firing."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-010",
+      "question": "A 52-year-old man with chronic low back pain enrolls in a study of endogenous pain control. Stimulating a midbrain structure that receives cortical input reduces his pain by sending signals through the medulla and pons that inhibit the dorsal horn. Which structure was stimulated?",
+      "answers": {
+        "A": "Locus coeruleus",
+        "B": "Periaqueductal gray",
+        "C": "Red nucleus",
+        "D": "Substantia nigra",
+        "E": "Ventral posterolateral nucleus"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "The locus coeruleus is in the pons and sends descending noradrenergic fibers; it is not the midbrain relay that receives cortical input.",
+        "B": "The cortex projects to the PAG, which acts through the medulla and pons to inhibit dorsal horn pain transmission.",
+        "C": "The red nucleus is a midbrain motor relay.",
+        "D": "The substantia nigra is part of the basal ganglia motor circuit.",
+        "E": "The VPL is the thalamic relay where the spinothalamic tract synapses; it is not in the midbrain and does not drive descending inhibition."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-011",
+      "question": "A 44-year-old man has shooting, electric pain from the buttock down the back of the left leg after moving furniture. Strength, sensation in every dermatome and reflexes are all normal. Which description best fits his condition?",
+      "answers": {
+        "A": "Cauda equina syndrome",
+        "B": "L5 radiculopathy",
+        "C": "Lumbar facet arthropathy",
+        "D": "Mechanical sacroiliac joint dysfunction",
+        "E": "Radicular pain without radiculopathy"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Cauda equina syndrome causes saddle anesthesia, sphincter dysfunction and often bilateral weakness.",
+        "B": "Radiculopathy requires objective deficits (weakness, sensory loss or reflex change), which he lacks.",
+        "C": "Facet pain is axial and referred, worse with extension and rotation, not electric and shooting.",
+        "D": "SI joint pain is buttock pain below L5 near the PSIS, without a shooting radicular quality.",
+        "E": "Nerve-root irritation causes radiating electric pain; without objective deficits it is radicular pain, not radiculopathy."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-012",
+      "question": "A 37-year-old man has pain radiating from the low back to the dorsum of the right foot and big toe after lifting. He has difficulty heel walking, weak great-toe extension and a reduced medial hamstring reflex. MRI shows a paracentral disc herniation. At which disc level is the herniation most likely?",
+      "answers": {
+        "A": "L2-L3",
+        "B": "L3-L4",
+        "C": "L4-L5",
+        "D": "L5-S1",
+        "E": "S1-S2"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "A paracentral L2-L3 herniation affects the L3 root: anterior thigh, hip flexion, knee extension.",
+        "B": "A paracentral L3-L4 herniation affects L4: medial leg, reduced patellar reflex.",
+        "C": "A paracentral herniation hits the traversing root below the disc; L5 gives dorsal-foot sensation, heel-walk weakness, EHL weakness and the medial hamstring reflex.",
+        "D": "L5-S1 affects S1: lateral foot, plantar flexion, toe walking, Achilles reflex.",
+        "E": "Sacral roots at this level do not explain dorsiflexion and great-toe weakness."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-013",
+      "question": "A 29-year-old woman, 3 months postpartum, has right buttock pain below L5 near the posterior superior iliac spine. It is worse climbing stairs, standing on the right leg and rising from a chair. Morning stiffness is brief, and rest helps. Neurologic exam is normal. Four of six sacroiliac provocation tests reproduce her pain. Which is the most likely diagnosis?",
+      "answers": {
+        "A": "Ankylosing spondylitis with sacroiliitis",
+        "B": "L5 radiculopathy",
+        "C": "Lumbar spinal stenosis",
+        "D": "Mechanical sacroiliac joint dysfunction",
+        "E": "Piriformis syndrome"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Inflammatory sacroiliitis is insidious, has prolonged morning stiffness and improves with exercise, not rest.",
+        "B": "Radiculopathy follows a dermatome with objective deficits; her neurologic exam is normal.",
+        "C": "Stenosis causes neurogenic claudication in older adults, relieved by flexion.",
+        "D": "Relaxin-driven ligament laxity plus weight and posture changes in pregnancy stress the SI joint; 3 or more positive provocation tests raise suspicion.",
+        "E": "Deep gluteal syndrome gives buttock pain radiating down the posterior thigh with pain on the FAIR maneuver."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-014",
+      "question": "A 63-year-old woman has right buttock and groin pain with stiffness that is worse with walking. During the FABER test, she reports pain in the groin, not the posterior pelvis. Passive hip internal rotation is reduced and painful. Neurologic exam is normal. Which is the most likely diagnosis?",
+      "answers": {
+        "A": "Greater trochanteric pain syndrome",
+        "B": "Hamstring tendinopathy",
+        "C": "Hip osteoarthritis",
+        "D": "Lumbar facet arthropathy",
+        "E": "Sacroiliac joint dysfunction"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "This causes focal lateral hip tenderness over the greater trochanter, not groin pain with limited rotation.",
+        "B": "This causes pain at the ischial tuberosity with resisted knee flexion.",
+        "C": "Groin pain on FABER and reduced, painful internal rotation point to the hip joint rather than the SI joint or a nerve root.",
+        "D": "Facet pain is axial and worse with lumbar extension and rotation.",
+        "E": "A positive FABER for SI disease reproduces posterior SI-region pain, not groin pain."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-015",
+      "question": "A 62-year-old woman has right lateral hip pain that is worse when she lies on her right side and when she climbs stairs. There is point tenderness over the lateral prominence of the proximal femur, and resisted hip abduction is painful. Sensation and reflexes are normal. Which is the most likely diagnosis?",
+      "answers": {
+        "A": "Greater trochanteric pain syndrome",
+        "B": "Hip osteoarthritis with joint narrowing",
+        "C": "L5 radiculopathy",
+        "D": "Meralgia paresthetica",
+        "E": "Piriformis (deep gluteal) syndrome"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Focal tenderness over the greater trochanter with pain on resisted abduction and no dermatomal loss is typical.",
+        "B": "Hip OA causes groin pain and reduced internal rotation.",
+        "C": "Radiculopathy gives dermatomal sensory loss, weakness or reflex change.",
+        "D": "Meralgia gives burning numbness of the anterolateral thigh, not focal bony tenderness.",
+        "E": "Piriformis syndrome causes deep buttock pain radiating down the posterior thigh."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-016",
+      "question": "A 66-year-old man has axial low back pain that sometimes spreads into both buttocks. It is worse when he extends and rotates his lumbar spine. There is no leg weakness, numbness or reflex change. Which is the most likely diagnosis?",
+      "answers": {
+        "A": "Discogenic pain from an annular tear",
+        "B": "Lumbar facet arthropathy",
+        "C": "Lumbar spinal stenosis",
+        "D": "Myofascial pain",
+        "E": "Spondylolysis"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Disc pain worsens with sitting and lumbar flexion and improves with extension.",
+        "B": "Facet pain is axial, may be referred into the buttocks, and worsens with extension and rotation, without nerve-root signs.",
+        "C": "Stenosis presents as neurogenic claudication with leg pain on standing and walking.",
+        "D": "Myofascial pain features localized muscle tenderness and trigger points.",
+        "E": "Spondylolysis is a pars stress fracture in adolescent athletes."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-017",
+      "question": "A 68-year-old man who smokes has cramping right calf pain after walking two blocks. It goes away within minutes when he stops, even if he keeps standing. His feet are cool, capillary refill is delayed, and the dorsalis pedis pulse is diminished. Which is the most likely diagnosis?",
+      "answers": {
+        "A": "Common fibular neuropathy",
+        "B": "Deep gluteal syndrome",
+        "C": "Diabetic polyneuropathy",
+        "D": "Lumbar spinal canal stenosis",
+        "E": "Peripheral arterial disease"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "This causes foot drop and dorsal-foot numbness, not exertional calf cramping.",
+        "B": "Piriformis/deep gluteal syndrome gives buttock pain radiating down the posterior thigh, worse with sitting.",
+        "C": "This causes symmetric stocking-distribution numbness and burning, not exertional pain.",
+        "D": "Neurogenic claudication needs sitting or lumbar flexion for relief, and pulses are usually normal.",
+        "E": "Vascular claudication improves with stopping activity even while standing and comes with diminished pulses and cool extremities."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-018",
+      "question": "A 72-year-old man who smokes has sudden severe low back and abdominal pain. He is pale and diaphoretic. A pulsatile periumbilical mass is felt, and there is an abdominal bruit. Vital signs are shown. Which is the most appropriate next step?",
+      "table": [
+        [
+          "Vital sign",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Blood pressure",
+          "84/52 mm Hg",
+          "90-120/60-80"
+        ],
+        [
+          "Heart rate",
+          "122/min",
+          "60-100"
+        ],
+        [
+          "Respiratory rate",
+          "22/min",
+          "12-20"
+        ],
+        [
+          "Temperature",
+          "36.8 °C",
+          "36.1-37.2"
+        ]
+      ],
+      "answers": {
+        "A": "Blood cultures and IV antibiotics",
+        "B": "Emergency lumbar MRI and urgent spine surgery",
+        "C": "Lumbar X-rays and NSAIDs",
+        "D": "Ultrasound and urgent vascular surgery",
+        "E": "Urinalysis and renal ultrasound"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "This treats spinal infection, which presents with fever, not a pulsatile mass and hypotension.",
+        "B": "This is the pathway for cauda equina syndrome.",
+        "C": "Plain films and NSAIDs suit uncomplicated mechanical pain, not a possible ruptured aneurysm.",
+        "D": "A pulsatile mass with hypotension suggests a ruptured abdominal aortic aneurysm.",
+        "E": "Nephrolithiasis gives colicky flank pain to the groin with hematuria, not a pulsatile mass."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-019",
+      "question": "A 41-year-old man who injects heroin has 2 weeks of worsening thoracic back pain and, since yesterday, weakness in both legs. He is afebrile. There is focal spinous tenderness at T8. Laboratory studies are shown. Which is the most appropriate next step?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "WBC",
+          "13,800/µL",
+          "4,500-11,000"
+        ],
+        [
+          "ESR",
+          "92 mm/h",
+          "0-15"
+        ],
+        [
+          "CRP",
+          "11.4 mg/dL",
+          "< 1.0"
+        ],
+        [
+          "Temperature",
+          "37.2 °C",
+          "36.1-37.2"
+        ]
+      ],
+      "answers": {
+        "A": "Bone densitometry (DEXA)",
+        "B": "CT without contrast",
+        "C": "MRI with and without contrast",
+        "D": "Plain X-rays of the thoracic spine",
+        "E": "Repeat ESR in 6 weeks"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "DEXA screens for osteoporosis and plays no role in suspected infection.",
+        "B": "CT shows bone detail but misses epidural abscess and marrow edema.",
+        "C": "Suspected spinal infection with neurologic deficits needs urgent contrast MRI; the classic triad is often incomplete, so no fever does not exclude it.",
+        "D": "X-rays stay normal for 2-3 weeks in discitis-osteomyelitis.",
+        "E": "Waiting risks permanent cord compression from an epidural abscess."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-020",
+      "question": "A 55-year-old woman on hemodialysis has 3 weeks of constant low back pain that is worse at night, with fevers. ESR and CRP are elevated. A sagittal T2 MRI of the lumbar spine is shown. Which organism is the most likely cause?",
+      "image": {
+        "src": "images/week-2-cbl/020.jpg",
+        "caption": "Sagittal T2 MRI of the lumbar spine",
+        "credit": "CBL Week 2 notes p. 37"
+      },
+      "answers": {
+        "A": "Escherichia coli",
+        "B": "Klebsiella pneumoniae",
+        "C": "Mycobacterium tuberculosis",
+        "D": "Pseudomonas aeruginosa",
+        "E": "Staphylococcus aureus"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Gram-negative rods are less common causes than S. aureus.",
+        "B": "Gram-negative rods are less common causes than S. aureus.",
+        "C": "TB spine infection is possible but is not the most common cause.",
+        "D": "Pseudomonas is less common than S. aureus.",
+        "E": "Bloodstream bacteria, most often S. aureus, seed the endplate and spread into the disc, giving a bright disc with edema in both neighbouring vertebrae."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-021",
+      "question": "A 76-year-old woman who takes prednisone for COPD has sudden midline thoracolumbar pain after lifting a grocery bag. A lateral X-ray shows anterior wedging of L1 with a preserved posterior vertebral wall; an older wedge deformity is also seen at T11. Which study best shows which fracture is new?",
+      "answers": {
+        "A": "CT in bone window",
+        "B": "Repeat lateral X-ray",
+        "C": "STIR MRI",
+        "D": "T1-weighted MRI",
+        "E": "Ultrasound"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "CT shows fine bone detail but cannot tell an acute from an old fracture by marrow signal.",
+        "B": "X-ray shows the wedge shape of both fractures but not their age.",
+        "C": "STIR erases fat signal so marrow edema is bright: bright marrow means a new fracture, dark means old.",
+        "D": "T1 shows fat bright and is used for marrow anatomy; edema does not stand out the way it does on STIR.",
+        "E": "Ultrasound does not image vertebral bone."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-022",
+      "question": "A 15-year-old gymnast has 2 months of low back pain that is worse with back walkovers (lumbar extension). An oblique lumbar X-ray is shown. Which is the most likely diagnosis?",
+      "image": {
+        "src": "images/week-2-cbl/022.jpg",
+        "caption": "Oblique lumbar X-ray",
+        "credit": "CBL Week 2 notes p. 35"
+      },
+      "answers": {
+        "A": "Ankylosing spondylitis",
+        "B": "Discitis-osteomyelitis",
+        "C": "Lumbar disc herniation",
+        "D": "Osteoporotic compression fracture",
+        "E": "Spondylolysis"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "AS shows sacroiliitis and syndesmophytes, usually in young men with inflammatory back pain.",
+        "B": "Infection presents with fever and constant pain, and the X-ray stays normal for 2-3 weeks.",
+        "C": "Herniation worsens with flexion and sitting and is seen on MRI.",
+        "D": "Compression fractures occur in older adults with weak bone.",
+        "E": "A pars interarticularis stress fracture from repeated extension appears as a 'collar' on the Scottie dog's neck."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-023",
+      "question": "A 16-year-old football lineman has low back pain worse with extension, tight hamstrings and a palpable step-off in the low lumbar spine. A lateral X-ray shows L5 displaced forward on S1. Which mechanism most likely caused the displacement?",
+      "answers": {
+        "A": "Bilateral pars interarticularis fractures",
+        "B": "Disc and facet degeneration with an intact pars",
+        "C": "Herniation of the nucleus pulposus",
+        "D": "Osteoporotic anterior wedge collapse",
+        "E": "Syndesmophyte formation"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Isthmic spondylolisthesis, typically L5-S1 in adolescent athletes, follows bilateral pars fractures from repeated extension.",
+        "B": "Degenerative spondylolisthesis occurs in adults over 50-60, usually women, at L4-L5.",
+        "C": "Herniation compresses nerve roots but does not make the vertebra slip.",
+        "D": "Compression fractures collapse the vertebral body; they do not displace it forward.",
+        "E": "Syndesmophytes fuse vertebrae in ankylosing spondylitis."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-024",
+      "question": "A 24-year-old man has 8 months of low back pain with more than an hour of morning stiffness, night waking and alternating buttock pain. It improves with exercise. An AP spine X-ray is shown. Which laboratory finding is most likely?",
+      "image": {
+        "src": "images/week-2-cbl/024.jpg",
+        "caption": "AP X-ray of the thoracolumbar spine",
+        "credit": "CBL Week 2 notes p. 36"
+      },
+      "answers": {
+        "A": "ANA positive",
+        "B": "Anti-CCP positive",
+        "C": "HLA-B27 positive",
+        "D": "Low ESR and CRP",
+        "E": "Rheumatoid factor positive"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "ANA is negative in the spondyloarthropathies.",
+        "B": "Anti-CCP is a rheumatoid arthritis antibody; spondyloarthropathies are seronegative.",
+        "C": "About 90% of patients with ankylosing spondylitis are HLA-B27 positive; syndesmophytes are bony bridges between vertebrae.",
+        "D": "Inflammatory markers are usually elevated in active spondyloarthropathy.",
+        "E": "RF is negative in seronegative spondyloarthropathies."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-025",
+      "question": "A 13-year-old girl is referred after a school screening found uneven shoulders. A standing AP X-ray of the spine shows a lateral curve with rotated vertebrae. Which finding confirms scoliosis?",
+      "answers": {
+        "A": "Apical vertebral rotation alone",
+        "B": "Cobb angle of 10° or more",
+        "C": "Disc space narrowing at the apex",
+        "D": "Leg-length difference of 1 cm",
+        "E": "Loss of lumbar lordosis"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Scoliosis includes vertebral rotation, but the definition rests on a Cobb angle of 10° or more.",
+        "B": "The Cobb angle is measured between the most tilted vertebrae at each end of the curve; 10° or more defines scoliosis.",
+        "C": "Disc narrowing is a degenerative finding, not the definition of scoliosis.",
+        "D": "A leg-length discrepancy may tilt the pelvis but does not define scoliosis.",
+        "E": "Loss of lordosis is a sagittal-plane change, seen for example in ankylosing spondylitis."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-026",
+      "question": "A 45-year-old man has chronic axial low back pain that is worse with sitting. A sagittal T2 MRI shows that the L4-L5 disc is darker and flatter than the other lumbar discs, with a small bright spot in its outer ring. Which change best explains the dark disc signal?",
+      "answers": {
+        "A": "Edema of the vertebral marrow",
+        "B": "Fat replacing the nucleus",
+        "C": "Infection of the disc",
+        "D": "Loss of water from the disc",
+        "E": "Tumor crossing the disc"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Marrow edema is bright on STIR and T2, not dark.",
+        "B": "Fat is brightest on T1; this is not how degenerative discs change.",
+        "C": "An infected disc is bright on fluid-sensitive and contrast MRI.",
+        "D": "T2 shows water bright; a disc that dries out with age turns dark and flat, and the bright outer spot is an annular tear.",
+        "E": "Tumor usually spares the disc space; crossing the disc favors infection."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-027",
+      "question": "An emergency physician screens a 35-year-old man with 10 days of low back pain for all the low back pain red flags at once. All are negative. Compared with checking any single flag, screening all of them together has which effect on the combined rule?",
+      "answers": {
+        "A": "Both sensitivity and specificity fall",
+        "B": "Both sensitivity and specificity rise",
+        "C": "Neither changes",
+        "D": "Sensitivity falls, specificity rises",
+        "E": "Sensitivity rises, specificity falls"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Simultaneous testing trades specificity for sensitivity; both do not fall.",
+        "B": "Combining tests cannot raise both at once by this method.",
+        "C": "Adding parallel tests changes the net accuracy.",
+        "D": "This is the effect of series (sequential) testing.",
+        "E": "Simultaneous testing raises sensitivity, so an all-negative result rules out serious causes (a one-way rule like PERC)."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-028",
+      "question": "A 24-year-old man is found unresponsive with a syringe beside him. His respiratory rate is 6/min, his pupils are pinpoint, and there are needle marks on his arms. Arterial blood gas results are shown. Which is the most appropriate next step?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "pH",
+          "7.18",
+          "7.35-7.45"
+        ],
+        [
+          "pCO₂",
+          "72 mm Hg",
+          "35-45"
+        ],
+        [
+          "pO₂",
+          "54 mm Hg",
+          "80-100"
+        ],
+        [
+          "HCO₃⁻",
+          "26 mEq/L",
+          "22-26"
+        ]
+      ],
+      "answers": {
+        "A": "Flumazenil and observation",
+        "B": "N-acetylcysteine infusion",
+        "C": "Naloxone and ventilatory support",
+        "D": "Sodium bicarbonate infusion",
+        "E": "Urine drug screen before treatment"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Flumazenil reverses benzodiazepines, not opioids.",
+        "B": "NAC treats acetaminophen toxicity, not respiratory depression.",
+        "C": "The opioid toxidrome is a clinical diagnosis; treat hypoventilation immediately without waiting for testing.",
+        "D": "Bicarbonate does not correct respiratory acidosis from hypoventilation.",
+        "E": "Toxicology results never change acute management and must not delay naloxone."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-029",
+      "question": "A 47-year-old man who took extra doses of his methadone is given naloxone and wakes up. Sixty minutes later he becomes drowsy again and his respiratory rate falls to 8/min. Which is the best explanation?",
+      "answers": {
+        "A": "Methadone is a partial mu-receptor agonist",
+        "B": "Naloxone is a partial agonist",
+        "C": "Naloxone is shorter-acting than methadone",
+        "D": "Rapid tolerance develops to naloxone's effect",
+        "E": "Serotonin syndrome"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Methadone is a full mu agonist.",
+        "B": "Naloxone is a pure antagonist with no agonist action.",
+        "C": "Naloxone lasts 30-90 minutes, shorter than most opioids, so long-acting agents like methadone need re-dosing or an infusion.",
+        "D": "Tolerance to naloxone does not explain recurrence within an hour.",
+        "E": "Serotonin syndrome causes agitation, hyperthermia and clonus, not respiratory depression."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-030",
+      "question": "A 30-year-old woman is brought in with somnolence, a respiratory rate of 7/min and miosis. She wakes promptly after naloxone. The standard urine opiate immunoassay is negative. Which agent did she most likely take?",
+      "answers": {
+        "A": "Codeine",
+        "B": "Fentanyl",
+        "C": "Heroin",
+        "D": "Hydrocodone",
+        "E": "Morphine"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Codeine is a phenanthrene detected by the standard opiate assay.",
+        "B": "The opiate assay targets morphine-like structures and misses synthetic opioids such as fentanyl; a fentanyl-specific assay must be ordered.",
+        "C": "Heroin is detected through its metabolite morphine.",
+        "D": "Hydrocodone usually cross-reacts with the opiate assay.",
+        "E": "Morphine is the target of the opiate assay."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-031",
+      "question": "A 19-year-old woman took 15 tablets of her mother's Percocet (oxycodone-acetaminophen) 3 hours ago. After naloxone she is alert with normal breathing and says she feels fine. Which is the most appropriate next step?",
+      "answers": {
+        "A": "Discharge after naloxone response",
+        "B": "Flumazenil infusion",
+        "C": "Hair drug testing",
+        "D": "Repeat urine opiate screen",
+        "E": "Serum acetaminophen level"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Naloxone reverses only the opioid; acetaminophen toxicity is silent early.",
+        "B": "Flumazenil reverses benzodiazepines and plays no role here.",
+        "C": "Hair documents chronic use over months and is useless acutely.",
+        "D": "Toxicology does not change acute management, and the opiate screen may miss oxycodone.",
+        "E": "Combination products need an acetaminophen level so N-acetylcysteine can be started; liver injury may not appear for 1-3 days."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-032",
+      "question": "A 3-day-old boy born to a mother with suspected opioid use has irritability, a high-pitched cry, poor feeding and loose stools. The team wants to document in-utero opioid exposure across the third trimester. Which specimen is best?",
+      "answers": {
+        "A": "Maternal oral fluid",
+        "B": "Meconium",
+        "C": "Neonatal serum",
+        "D": "Neonatal urine",
+        "E": "Sweat patch"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Oral fluid detects use over hours to about a day.",
+        "B": "Meconium (or umbilical cord) reflects exposure over the whole third trimester and is far better than neonatal urine.",
+        "C": "Blood shows only recent exposure over hours.",
+        "D": "Urine detects only 1-3 days of exposure and is inferior to meconium for this purpose.",
+        "E": "Sweat patches monitor exposure over days to weeks in adults."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-033",
+      "question": "A 33-year-old bus driver has a positive point-of-care urine immunoassay for opiates on a workplace test. He denies drug use and says he ate a poppy-seed bagel. His job depends on the result. Which is the most appropriate next test?",
+      "answers": {
+        "A": "Chromatography-mass spectrometry",
+        "B": "Fentanyl test strip",
+        "C": "Hair testing",
+        "D": "Repeat urine immunoassay at a lower cutoff",
+        "E": "Serum opiate immunoassay"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Immunoassays are presumptive; any unexpected or consequential result needs definitive confirmation by chromatography-mass spectrometry.",
+        "B": "Test strips are a harm-reduction tool, not a diagnostic one, and do not detect morphine.",
+        "C": "Hair shows chronic use over months, not this specific result.",
+        "D": "Repeating a presumptive test shares the same cross-reactivity limits.",
+        "E": "Another immunoassay is still presumptive."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-034",
+      "question": "A 26-year-old man has a painful swollen right knee and left ankle 3 weeks after a bout of bloody diarrhea. He also has red eyes and dysuria. Synovial fluid analysis is shown. Which mechanism best explains his arthritis?",
+      "table": [
+        [
+          "Synovial fluid",
+          "Value",
+          "Reference"
+        ],
+        [
+          "WBC",
+          "18,000/µL",
+          "< 200"
+        ],
+        [
+          "Neutrophils",
+          "75%",
+          "< 25%"
+        ],
+        [
+          "Crystals",
+          "None",
+          "None"
+        ],
+        [
+          "Gram stain",
+          "No organisms",
+          "No organisms"
+        ],
+        [
+          "Culture",
+          "No growth",
+          "No growth"
+        ]
+      ],
+      "answers": {
+        "A": "Autoantibodies to citrullinated proteins",
+        "B": "Bacterial invasion of the joint",
+        "C": "Crystal deposition in the synovium",
+        "D": "Immune reaction without joint infection",
+        "E": "Osteoarthritic cartilage loss"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Anti-CCP is the rheumatoid arthritis mechanism; this disease is seronegative.",
+        "B": "The fluid is sterile; septic arthritis would grow organisms.",
+        "C": "Gout and pseudogout show crystals on microscopy.",
+        "D": "Reactive arthritis is post-infectious, immune-mediated inflammation without microbes in the joint, so the fluid is inflammatory but sterile.",
+        "E": "Osteoarthritis gives noninflammatory fluid."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-035",
+      "question": "A 31-year-old woman has swelling of the left knee and right ankle that flares whenever she has bouts of bloody diarrhea and weight loss. Rheumatoid factor and anti-CCP are negative. Which additional finding would best support the underlying cause of her arthritis?",
+      "answers": {
+        "A": "Elevated fecal calprotectin",
+        "B": "Elevated serum uric acid",
+        "C": "Positive ANA",
+        "D": "Positive urethral Chlamydia NAAT",
+        "E": "Raised alkaline phosphatase"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Enteropathic (IBD) arthritis is supported by fecal calprotectin and biopsy-proven Crohn disease or ulcerative colitis; type 1 large-joint arthritis parallels bowel flares.",
+        "B": "Hyperuricemia can occur in psoriatic arthritis with severe skin disease.",
+        "C": "ANA is negative in the spondyloarthropathies.",
+        "D": "This supports reactive arthritis after a genitourinary infection.",
+        "E": "Raised ALP reflects bone turnover in ankylosing spondylitis."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-036",
+      "question": "A 70-year-old man has burning, shooting pain in the band of skin where he had shingles 4 months ago. He is started on pregabalin. Which mechanism explains its effect?",
+      "answers": {
+        "A": "Activates GABA-A receptors",
+        "B": "Blocks presynaptic Ca2+ channels",
+        "C": "Inhibits COX in the CNS",
+        "D": "Inhibits COX-1 and COX-2 peripherally",
+        "E": "Stimulates mu-opioid receptors"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Despite being GABA analogs, gabapentinoids do not bind GABA receptors.",
+        "B": "Gabapentinoids inhibit presynaptic Ca2+ channels, lowering glutamate release and neural firing; they are first-line for neuropathic pain.",
+        "C": "This is acetaminophen's mechanism.",
+        "D": "This is the NSAID mechanism, which does not help neuropathic pain.",
+        "E": "This is the opioid mechanism."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-037",
+      "question": "A 58-year-old man with long-standing diabetes has burning, tingling pain in both feet in a stocking distribution. Ibuprofen 600 mg three times daily for 3 weeks gave no relief. Which best explains why the NSAID failed?",
+      "answers": {
+        "A": "Analgesic tolerance to ibuprofen",
+        "B": "Ibuprofen does not cross into the CNS",
+        "C": "NSAIDs have no analgesic effect",
+        "D": "The dose was below the analgesic ceiling",
+        "E": "The pain is not prostaglandin-mediated"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Tolerance is not why NSAIDs fail here; the pain type is.",
+        "B": "Ibuprofen's failure is about the pain type, not CNS penetration.",
+        "C": "NSAIDs are first-line for nociceptive, especially inflammatory, pain.",
+        "D": "Raising the dose adds toxicity, not relief, and would not fix a mismatched mechanism.",
+        "E": "Neuropathic pain comes from damaged, ectopically firing neurons with central sensitization, so COX inhibition does little."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-038",
+      "question": "A 45-year-old woman has moderate pain after knee surgery. She takes oxycodone-acetaminophen and asks why she can't simply take a much larger dose of acetaminophen instead of the opioid. Which is the best explanation?",
+      "answers": {
+        "A": "Acetaminophen antagonizes opioid receptors",
+        "B": "Acetaminophen is mainly anti-inflammatory",
+        "C": "Acetaminophen speeds opioid metabolism",
+        "D": "Non-opioids have an analgesic ceiling",
+        "E": "Opioids prevent acetaminophen liver injury"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Acetaminophen has no opioid receptor activity.",
+        "B": "Acetaminophen is analgesic and antipyretic but not anti-inflammatory.",
+        "C": "There is no such interaction underlying the combination.",
+        "D": "Above the ceiling, more non-opioid adds toxicity but no relief, so an opioid is added for moderate to severe pain, lowering the opioid dose needed.",
+        "E": "Combining does not remove acetaminophen's hepatotoxicity."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-039",
+      "question": "A 50-year-old warehouse worker has had low back pain for 5 months. He avoids bending because he fears damaging his spine, and he has stopped exercising. There are no red flags, and the neurologic exam is normal. Which management is most appropriate?",
+      "answers": {
+        "A": "Bed rest until the pain resolves",
+        "B": "Graded exercise plus CBT",
+        "C": "Lumbar MRI before any therapy",
+        "D": "Scheduled long-term opioids",
+        "E": "TENS as the main treatment"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Bed rest is avoided in both acute and chronic low back pain.",
+        "B": "Chronic LBP (over 3 months) is managed with structured exercise and behavioral therapy for maladaptive pain beliefs, ideally in a multidisciplinary program.",
+        "C": "Imaging is reserved for red flags or when it would change management.",
+        "D": "Continuous opioids raise risk without better relief.",
+        "E": "TENS and similar adjuncts have limited evidence in chronic LBP."
+      }
+    },
+    {
+      "id": "msk-week-2-cbl-040",
+      "question": "A 33-year-old woman has 2 weeks of low back pain after moving apartments. She has no red flags and a normal exam. She asks for an MRI 'to be safe.' Following the Choosing Wisely initiative, which response is most appropriate?",
+      "answers": {
+        "A": "Order a lumbar CT instead of MRI",
+        "B": "Order lumbar X-rays as a compromise",
+        "C": "Order the MRI to reduce her anxiety",
+        "D": "Reassure and advise staying active",
+        "E": "Refer to a spine surgeon for evaluation"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "CT adds the highest radiation dose without changing management.",
+        "B": "Plain films without an indication are also unnecessary testing.",
+        "C": "Imaging without an indication raises false positives and further testing.",
+        "D": "Choosing Wisely promotes evidence-based decisions and explaining why imaging is not needed; most acute LBP resolves within 6 weeks.",
+        "E": "Surgery referral is for progressive deficits, cauda equina or refractory radicular pain."
+      }
+    }
+  ]
+}

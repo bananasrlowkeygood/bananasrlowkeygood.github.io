@@ -1,0 +1,936 @@
+{
+  "lecture": "CBL Week 3: Skin Cancer and Zoster in Transplant",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "pdfs": [
+    {
+      "label": "notes",
+      "file": "CBL-Week-3-Skin-Cancer-and-Zoster-in-Transplant---Notes-eb6aca50ed.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "msk-week-3-cbl-001",
+      "question": "A 67-year-old man who received a kidney transplant 3 years ago has burning, itching pain over a band on his left flank, followed 2 days later by grouped vesicles in the same band. Which skin receptors carry the pain he feels?",
+      "answers": {
+        "A": "Free nerve endings",
+        "B": "Meissner corpuscles",
+        "C": "Merkel discs",
+        "D": "Pacinian corpuscles",
+        "E": "Ruffini endings"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Free nerve endings (Aδ and C fibers) in the epidermis and papillary dermis sense pain, temperature and itch; these are the fibers VZV inflames in zoster.",
+        "B": "Meissner corpuscles in the dermal papillae of hairless skin sense light touch and two-point discrimination.",
+        "C": "Merkel discs in the stratum basale sense light sustained touch, texture and shape.",
+        "D": "Pacinian corpuscles in the deep dermis and hypodermis sense deep pressure and high-frequency vibration.",
+        "E": "Ruffini endings in the reticular dermis and joint capsules sense skin stretch and sustained pressure."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-002",
+      "question": "A 4-year-old boy with recurrent pneumonia and poor weight gain has salty-tasting skin. His sweat chloride is markedly elevated. Failure of NaCl reabsorption at which skin structure explains this finding?",
+      "answers": {
+        "A": "Apocrine gland coil",
+        "B": "Eccrine sweat coil",
+        "C": "Eccrine sweat duct",
+        "D": "Hair follicle bulb",
+        "E": "Sebaceous gland acinus"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Apocrine glands secrete a viscous, protein-rich product into the hair follicle and do not set sweat tonicity.",
+        "B": "The eccrine coil makes the primary sweat; it is the duct, not the coil, that reabsorbs NaCl.",
+        "C": "The eccrine duct reabsorbs NaCl through CFTR, making sweat hypotonic; in cystic fibrosis CFTR fails and sweat chloride rises.",
+        "D": "The bulb holds matrix stem cells and melanocytes that make the hair shaft and plays no role in sweat.",
+        "E": "Sebaceous glands release sebum by holocrine secretion and do not handle salt."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-003",
+      "question": "A 63-year-old man with stage 4 chronic kidney disease from diabetes has fatigue and muscle weakness. He takes amlodipine, calcium carbonate, furosemide, hydrochlorothiazide and lisinopril. Laboratory studies are shown. Which of his medications most likely contributes to this abnormality?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "K+",
+          "6.3 mEq/L",
+          "3.5–5.0"
+        ],
+        [
+          "HCO3−",
+          "18 mEq/L",
+          "22–28"
+        ],
+        [
+          "Creatinine",
+          "3.6 mg/dL",
+          "0.6–1.2"
+        ],
+        [
+          "eGFR",
+          "18 mL/min/1.73 m²",
+          "> 60"
+        ]
+      ],
+      "answers": {
+        "A": "Amlodipine",
+        "B": "Calcium carbonate",
+        "C": "Furosemide",
+        "D": "Hydrochlorothiazide",
+        "E": "Lisinopril"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "A dihydropyridine calcium channel blocker does not reduce collecting-duct K secretion.",
+        "B": "Calcium carbonate is a phosphate binder and does not raise potassium.",
+        "C": "Loop diuretics increase Na and flow to the collecting duct, which increases K secretion and lowers K.",
+        "D": "Thiazides also raise distal flow and K secretion, tending to lower K.",
+        "E": "With fewer nephrons to secrete K, CKD causes hyperkalemia; ACE inhibitors cut aldosterone, which drives collecting-duct K secretion, and make it worse."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-004",
+      "question": "A healthy 25-year-old man eats a meal very high in phosphate. Over the next day his urinary phosphate excretion rises while serum calcium stays normal. A hormone released from bone acts on the proximal tubule to cause this response. Which hormone is it?",
+      "answers": {
+        "A": "Calcitonin",
+        "B": "Calcitriol",
+        "C": "Fibroblast growth factor 23",
+        "D": "Parathyroid hormone-related peptide",
+        "E": "Sclerostin"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Calcitonin from thyroid C cells lowers calcium and is not the bone-derived phosphaturic hormone.",
+        "B": "Calcitriol increases calcium and phosphate absorption and reabsorption rather than causing phosphate loss.",
+        "C": "FGF23 from bone shuts off the proximal tubule's Na-phosphate cotransporter, so phosphate is lost in the urine.",
+        "D": "PTHrP is a tumor product causing humoral hypercalcemia and is not the normal phosphate regulator from bone.",
+        "E": "Sclerostin from osteocytes inhibits bone formation and does not regulate tubular phosphate."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-005",
+      "question": "A 74-year-old woman with heart failure takes ibuprofen several times a day for knee pain. One week later her urine output falls. Laboratory studies are shown. Which change in renal hemodynamics best explains her decline in GFR?",
+      "table": [
+        [
+          "Test",
+          "Baseline",
+          "Now"
+        ],
+        [
+          "Creatinine",
+          "1.1 mg/dL",
+          "2.4 mg/dL"
+        ],
+        [
+          "BUN",
+          "22 mg/dL",
+          "48 mg/dL"
+        ],
+        [
+          "K+",
+          "4.6 mEq/L",
+          "5.4 mEq/L"
+        ]
+      ],
+      "answers": {
+        "A": "Afferent arteriole constriction from loss of prostaglandins",
+        "B": "Efferent arteriole constriction from excess angiotensin II",
+        "C": "Increased Bowman's space oncotic pressure",
+        "D": "Increased glomerular capillary oncotic pressure",
+        "E": "Reduced tubuloglomerular feedback signaling"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Prostaglandins dilate the afferent arteriole more than the efferent; NSAIDs remove them, the afferent constricts and glomerular capillary pressure and GFR fall.",
+        "B": "Efferent constriction raises glomerular capillary pressure and keeps GFR up rather than lowering it.",
+        "C": "Almost no protein is filtered, so Bowman's space oncotic pressure stays near zero and does not explain the change.",
+        "D": "Oncotic pressure from albumin does not change with an NSAID; arteriole tone, not oncotic pressure, is the main lever on GFR.",
+        "E": "Tubuloglomerular feedback would dilate the afferent arteriole when GFR falls, opposing the decline."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-006",
+      "question": "A 58-year-old woman with diabetic kidney disease has 1.8 g/day of proteinuria. Her physician starts lisinopril and tells her it should slow the loss of kidney function. Which effect of the drug mainly explains this benefit?",
+      "answers": {
+        "A": "Afferent arteriole dilation raising glomerular blood flow",
+        "B": "Decreased proximal tubule sodium reabsorption",
+        "C": "Efferent arteriole relaxation lowering glomerular pressure",
+        "D": "Increased plasma oncotic pressure from reduced albumin loss",
+        "E": "Increased renin release from juxtaglomerular cells"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Afferent dilation would raise glomerular pressure; hyperfiltration through dilated afferents is part of the injury.",
+        "B": "Natriuresis is not the main reason ACE inhibitors protect the remaining glomeruli.",
+        "C": "Blocking angiotensin II relaxes the efferent arteriole, lowering glomerular capillary pressure and the hyperfiltration injury that drives proteinuria and fibrosis.",
+        "D": "Less proteinuria is a result of lower glomerular pressure, not the mechanism of protection.",
+        "E": "Renin rises as feedback but is not protective; angiotensin II formation is what the drug blocks."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-007",
+      "question": "A 70-year-old man becomes hypotensive from bleeding. Within minutes his afferent arterioles dilate and renin release increases, restoring GFR toward normal. Which structure senses the fall in tubular NaCl that starts this response?",
+      "answers": {
+        "A": "Juxtaglomerular cells",
+        "B": "Macula densa",
+        "C": "Mesangial cells",
+        "D": "Podocytes",
+        "E": "Principal cells"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Juxtaglomerular cells release renin but respond to the macula densa's signal; they are not the NaCl sensor.",
+        "B": "The macula densa at the end of the thick ascending limb senses NaCl; a fall triggers afferent dilation and renin release (tubuloglomerular feedback).",
+        "C": "Mesangial cells support the glomerular tuft and do not sense distal NaCl.",
+        "D": "Podocytes form the filtration slit diaphragm and do not sense tubular NaCl.",
+        "E": "Collecting-duct principal cells reabsorb Na and secrete K but do not drive tubuloglomerular feedback."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-008",
+      "question": "A 9-year-old girl recovers from chickenpox. Sixty years later she develops shingles. Between the two episodes, the virus was present in sensory ganglion neurons without replicating. In which form did the viral genome persist during that time?",
+      "answers": {
+        "A": "Circular RNA in the neuron cytoplasm",
+        "B": "Episome in the neuron nucleus",
+        "C": "Integrated provirus in a host chromosome",
+        "D": "Mature virions inside satellite glial cells",
+        "E": "Replicating virus in basal keratinocytes"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "VZV is a double-stranded DNA virus; its latent genome is DNA in the nucleus.",
+        "B": "During latency the VZV genome persists as an episome in the neuron nucleus, expressing only latency-associated transcripts.",
+        "C": "Integration is how retroviruses persist; VZV does not integrate.",
+        "D": "No active replication or virion assembly occurs during latency.",
+        "E": "Replication in keratinocytes happens during the rash, not during latency."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-009",
+      "question": "A 52-year-old man has a kidney transplant and takes tacrolimus, mycophenolate and prednisone. Four months later he develops a painful vesicular rash on his right chest in a dermatomal band. Loss of which immune function most directly allowed the virus to reactivate?",
+      "answers": {
+        "A": "Complement-mediated lysis of virions",
+        "B": "IgA secretion at mucosal surfaces",
+        "C": "Neutrophil phagocytosis in the dermis",
+        "D": "T-cell activation driven by IL-2",
+        "E": "Type I interferon production"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Complement is not the main control of latent VZV in ganglia.",
+        "B": "Mucosal IgA has no role in keeping VZV latent in sensory ganglia.",
+        "C": "Neutrophils do not survey sensory ganglia; zoster is not a neutropenia infection.",
+        "D": "Cell-mediated immunity keeps VZV latent; tacrolimus inhibits calcineurin and IL-2 transcription, blocking the T cells that survey the ganglia.",
+        "E": "Type I interferons and NK cells slow early spread, but long-term control of latency is cell-mediated."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-010",
+      "question": "A 34-year-old woman receives a kidney from her brother, who is HLA-identical to her. She is told she must still take lifelong immunosuppression. Which antigen best explains why rejection can occur despite the HLA match?",
+      "answers": {
+        "A": "ABO blood group antigen",
+        "B": "H-Y minor histocompatibility antigen",
+        "C": "HLA class I molecule",
+        "D": "HLA class II molecule",
+        "E": "Rh(D) red cell antigen"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "ABO compatibility is checked before transplant and causes hyperacute rather than late rejection.",
+        "B": "Minor histocompatibility antigens are polymorphic self peptides not matched clinically; H-Y from a male donor is the classic example in a female recipient.",
+        "C": "The donor is HLA-identical, so class I molecules match.",
+        "D": "The donor is HLA-identical, so class II molecules match.",
+        "E": "Rh(D) matters for transfusion and pregnancy, not for kidney graft rejection."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-011",
+      "question": "A 41-year-old woman with four prior pregnancies and several blood transfusions receives a deceased-donor kidney. Minutes after the vascular clamps are released, the kidney turns mottled and cyanotic and makes no urine. Which mechanism caused this?",
+      "answers": {
+        "A": "Donor T cells attacking recipient tissue",
+        "B": "Newly formed donor-specific antibodies",
+        "C": "Preformed anti-HLA antibodies fixing complement",
+        "D": "Recipient CD4+ T cells driving intimal fibrosis",
+        "E": "Recipient CD8+ T cells killing tubular cells"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "That is graft-versus-host disease, which takes weeks and targets the host, not the graft.",
+        "B": "New antibodies take weeks to form and cause acute antibody-mediated rejection.",
+        "C": "Pregnancy and transfusion sensitize to HLA; preformed antibodies bind graft endothelium within minutes, fixing complement and causing thrombosis (hyperacute rejection).",
+        "D": "Intimal proliferation and fibrosis are chronic rejection, over months to years.",
+        "E": "CD8+ T-cell killing is acute cellular rejection, which appears over weeks to months."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-012",
+      "question": "A 47-year-old man has a rising creatinine 2 months after kidney transplant. Donor-specific antibodies are detected. Laboratory and biopsy findings are shown. Which treatment is most appropriate?",
+      "table": [
+        [
+          "Finding",
+          "Result"
+        ],
+        [
+          "Creatinine",
+          "2.7 mg/dL (baseline 1.3)"
+        ],
+        [
+          "Biopsy, light microscopy",
+          "Peritubular capillaritis, no tubulitis"
+        ],
+        [
+          "Biopsy, C4d stain",
+          "Diffuse positive in peritubular capillaries"
+        ]
+      ],
+      "answers": {
+        "A": "Antithymocyte globulin alone",
+        "B": "Immediate graft removal",
+        "C": "Increase the tacrolimus dose",
+        "D": "Plasmapheresis and IVIG",
+        "E": "Re-transplantation"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "ATG targets T cells and treats acute cellular rejection, not antibody-mediated rejection.",
+        "B": "Graft removal is for hyperacute rejection, which cannot be salvaged.",
+        "C": "Raising a calcineurin inhibitor does not remove antibodies and risks nephrotoxicity.",
+        "D": "Capillaritis with C4d and donor-specific antibodies is acute antibody-mediated rejection, treated with plasmapheresis and IVIG, with or without rituximab.",
+        "E": "Re-transplantation is the option once chronic rejection has destroyed the graft."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-013",
+      "question": "A 29-year-old woman has a rising creatinine 6 weeks after kidney transplant. Biopsy shows interstitial lymphocytes, lymphocytes invading tubular epithelium, and endotheliitis. C4d stain is negative. Which mechanism underlies this rejection?",
+      "answers": {
+        "A": "Complement activation by preformed antibodies",
+        "B": "Donor-specific antibodies binding endothelium",
+        "C": "Immune complex deposition in glomeruli",
+        "D": "Type IV hypersensitivity by CD8+ T cells",
+        "E": "Viral cytopathic injury to tubular cells"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Preformed antibodies cause hyperacute rejection within minutes, with thrombi rather than tubulitis.",
+        "B": "Antibody-mediated rejection shows capillaritis with C4d; this biopsy is C4d negative.",
+        "C": "Immune complex (type III) disease is not how grafts are rejected in this pattern.",
+        "D": "Tubulitis and endotheliitis with negative C4d are acute cellular rejection: CD8+ T cells kill graft cells and Th1 cells activate macrophages.",
+        "E": "BK virus is in the differential, but lymphocytic tubulitis with endotheliitis points to rejection."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-014",
+      "question": "A 55-year-old man had a kidney transplant 5 months ago and takes tacrolimus, mycophenolate and prednisone. His creatinine has risen and he has a new hand tremor. Biopsy shows no tubulitis and a negative C4d stain. Laboratory studies are shown. What is the most likely cause of his rising creatinine?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Creatinine",
+          "2.1 mg/dL (baseline 1.2)",
+          "0.6–1.2"
+        ],
+        [
+          "Tacrolimus trough",
+          "19 ng/mL",
+          "5–10 (target)"
+        ],
+        [
+          "K+",
+          "5.3 mEq/L",
+          "3.5–5.0"
+        ]
+      ],
+      "answers": {
+        "A": "Acute antibody-mediated rejection",
+        "B": "Acute cellular rejection",
+        "C": "Calcineurin inhibitor nephrotoxicity",
+        "D": "Hyperacute rejection",
+        "E": "Urinary tract obstruction"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Antibody-mediated rejection would show capillaritis and C4d staining.",
+        "B": "Acute cellular rejection would show interstitial lymphocytes and tubulitis.",
+        "C": "A high tacrolimus level with tremor and a biopsy free of rejection points to calcineurin inhibitor nephrotoxicity, part of the differential for rising creatinine.",
+        "D": "Hyperacute rejection happens within minutes to hours of transplant.",
+        "E": "Obstruction is in the differential, but the high drug level and tremor fit drug toxicity."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-015",
+      "question": "A 61-year-old man had a heart transplant 7 years ago. He now has worsening exertional dyspnea and fatigue but has never had chest pain. Coronary angiography shows diffuse, concentric narrowing along the full length of the coronary arteries. Which diagnosis best explains these findings?",
+      "answers": {
+        "A": "Acute cellular rejection",
+        "B": "Atherosclerotic plaque rupture",
+        "C": "Cardiac allograft vasculopathy",
+        "D": "Hyperacute rejection",
+        "E": "Vasospastic angina"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Acute rejection occurs weeks to months after transplant and does not cause diffuse coronary narrowing.",
+        "B": "Plaque rupture causes a focal occlusion and usually chest pain.",
+        "C": "Chronic rejection of a heart is diffuse, concentric coronary narrowing; it is often painless because the transplanted heart is denervated.",
+        "D": "Hyperacute rejection occurs within minutes to hours of reperfusion.",
+        "E": "Vasospasm is episodic and painful, not fixed diffuse narrowing."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-016",
+      "question": "A 50-year-old woman had a lung transplant 3 years ago. Over 6 months she has had progressive dyspnea and dry cough. Spirometry shows a steady fall in FEV1 with an obstructive pattern. Which condition is the most likely cause?",
+      "answers": {
+        "A": "Bronchiolitis obliterans",
+        "B": "Hyperacute rejection",
+        "C": "Primary graft dysfunction",
+        "D": "Pulmonary embolism",
+        "E": "Vanishing bile duct syndrome"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Chronic lung transplant rejection presents as bronchiolitis obliterans with a falling FEV1.",
+        "B": "Hyperacute rejection would occur at the time of surgery.",
+        "C": "Primary graft dysfunction appears in the first days after transplant.",
+        "D": "A pulmonary embolism is acute and does not cause a progressive obstructive pattern.",
+        "E": "Vanishing bile duct syndrome is chronic rejection of a liver transplant."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-017",
+      "question": "A 38-year-old man with acute myeloid leukemia received an allogeneic hematopoietic stem cell transplant 25 days ago. He now has a red maculopapular rash that began on his palms, soles and ears, plus profuse watery diarrhea. Laboratory studies are shown. Which mechanism explains his condition?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference"
+        ],
+        [
+          "Total bilirubin",
+          "4.2 mg/dL",
+          "0.1–1.2"
+        ],
+        [
+          "Alkaline phosphatase",
+          "380 U/L",
+          "40–130"
+        ],
+        [
+          "ALT",
+          "52 U/L",
+          "7–56"
+        ],
+        [
+          "Stool output",
+          "2.1 L/day",
+          "< 0.2"
+        ]
+      ],
+      "answers": {
+        "A": "Donor T cells attacking host epithelium",
+        "B": "Host antibodies attacking donor stem cells",
+        "C": "Host T cells attacking donor marrow",
+        "D": "Reactivated cytomegalovirus colitis",
+        "E": "Viral exanthem from VZV reactivation"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Acute GVHD: immunocompetent donor T cells recognize host antigens and kill epithelial cells in the skin, liver and GI tract.",
+        "B": "Host attack on the graft is rejection; after conditioning the host cannot reject donor cells.",
+        "C": "Host T cells are ablated by conditioning, so graft rejection is not the process here.",
+        "D": "CMV can cause diarrhea but not a palm-and-sole rash with cholestasis.",
+        "E": "Zoster causes dermatomal vesicles, not a morbilliform rash with diarrhea and jaundice."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-018",
+      "question": "A 45-year-old woman develops a pruritic morbilliform rash 3 weeks after an allogeneic stem cell transplant. A skin biopsy is taken. Which histologic finding is most expected?",
+      "answers": {
+        "A": "Acantholysis with an intraepidermal split",
+        "B": "Islands of basaloid cells with peripheral palisading",
+        "C": "Parakeratosis with neutrophils in the corneum",
+        "D": "Subepidermal split with dermal eosinophils",
+        "E": "Vacuolar interface change with satellite cell necrosis"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Intraepidermal acantholysis is pemphigus vulgaris.",
+        "B": "Palisading basaloid islands with clefting are basal cell carcinoma.",
+        "C": "Parakeratosis with neutrophils is psoriasis.",
+        "D": "A subepidermal blister with eosinophils is bullous pemphigoid.",
+        "E": "Acute GVHD shows vacuolar interface dermatitis with apoptotic keratinocytes and lymphocytes next to them (satellite cell necrosis)."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-019",
+      "question": "A 33-year-old woman had an allogeneic stem cell transplant 14 months ago. Over several months her skin has become tight and shiny, her elbows and fingers will not fully straighten, and her eyes and mouth are dry. Which process drives this condition?",
+      "answers": {
+        "A": "Donor T and B cells with TGF-β-driven fibrosis",
+        "B": "Donor-specific antibodies fixing complement",
+        "C": "Host CD8+ T cells killing donor marrow",
+        "D": "Preformed anti-ABO antibodies",
+        "E": "Viral reactivation in sensory ganglia"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Chronic GVHD: thymic damage, Th2/Th17 cells and B-cell autoantibodies drive TGF-β fibrosis, giving a scleroderma-like disease with sicca and contractures.",
+        "B": "Donor-specific antibodies drive antibody-mediated rejection of a solid organ graft.",
+        "C": "Host attack on donor cells is graft failure, not a fibrosing skin disease.",
+        "D": "Preformed antibodies cause hyperacute rejection within minutes.",
+        "E": "VZV reactivation gives a dermatomal vesicular rash, not sclerosis."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-020",
+      "question": "A 5-month-old boy with severe combined immunodeficiency needs a red blood cell transfusion before a stem cell transplant. Which measure best prevents graft-versus-host disease from the transfusion?",
+      "answers": {
+        "A": "ABO and Rh matching only",
+        "B": "Giving irradiated blood products",
+        "C": "Premedication with acetaminophen",
+        "D": "Starting acyclovir prophylaxis",
+        "E": "Washing the red cells of plasma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Blood type matching prevents hemolytic reactions but not GVHD from donor lymphocytes.",
+        "B": "Irradiation stops donor lymphocytes from dividing, so they cannot attack the immunodeficient host.",
+        "C": "Premedication blunts febrile reactions and does nothing to donor T cells.",
+        "D": "Acyclovir prevents herpesvirus reactivation, not GVHD.",
+        "E": "Washing removes plasma proteins to prevent allergic reactions, not viable lymphocytes."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-021",
+      "question": "A 44-year-old man with acute myeloid leukemia receives a matched-unrelated-donor stem cell transplant. He develops mild skin-limited graft-versus-host disease. His hematologist notes that this may lower his chance of relapse. Which mechanism explains that benefit?",
+      "answers": {
+        "A": "Conditioning chemotherapy destroying leukemic stem cells",
+        "B": "Donor T cells killing residual leukemia cells",
+        "C": "Host NK cells clearing the leukemic clone",
+        "D": "Immunosuppressive drugs inducing leukemic apoptosis",
+        "E": "Recipient antibodies against leukemic antigens"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Conditioning kills leukemia before transplant, but it does not explain why GVHD lowers relapse.",
+        "B": "The graft-versus-leukemia (graft-versus-tumor) effect: the same donor T cells that cause GVHD also kill residual leukemia.",
+        "C": "Host immunity is suppressed after conditioning and is not the source of the effect.",
+        "D": "GVHD treatment suppresses T cells and would weaken, not cause, the anti-leukemia effect.",
+        "E": "The effect is mediated by donor T cells, not recipient antibodies."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-022",
+      "question": "A 66-year-old man had a kidney transplant 12 years ago and takes tacrolimus, mycophenolate and prednisone. He has a firm, enlarging, crusted lesion on the back of his hand that has grown over 2 months. Which diagnosis is most likely?",
+      "image": {
+        "src": "images/week-3-cbl/022.jpg",
+        "caption": "Lesion on the dorsal hand",
+        "credit": "CBL Week 3 notes p. 27"
+      },
+      "answers": {
+        "A": "Amelanotic melanoma",
+        "B": "Basal cell carcinoma",
+        "C": "Merkel cell carcinoma",
+        "D": "Seborrheic keratosis",
+        "E": "Squamous cell carcinoma"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Amelanotic melanoma is possible, but melanoma risk rises far less than cSCC risk with transplant, and a hyperkeratotic crusted nodule fits cSCC.",
+        "B": "BCC is usually a pearly papule with rolled borders and telangiectasias; in transplant recipients cSCC outnumbers BCC.",
+        "C": "Merkel cell carcinoma is a red-to-purple nodule that rarely crusts or ulcerates.",
+        "D": "Seborrheic keratoses are stuck-on, waxy benign lesions that do not grow rapidly.",
+        "E": "Transplant recipients have about 65-fold the general population's risk of cSCC; a firm hyperkeratotic or crusted nodule on sun-exposed skin is invasive cSCC."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-023",
+      "question": "A 59-year-old woman who had a liver transplant takes tacrolimus. A 1.5-cm primary cSCC with well-defined borders is removed from her upper back. She has no neurologic symptoms, prior radiation or rapid growth. Under NCCN criteria, which feature places this tumor in the high-risk group?",
+      "answers": {
+        "A": "Diameter of 1.5 cm",
+        "B": "Location on the trunk",
+        "C": "Organ transplant immunosuppression",
+        "D": "Primary rather than recurrent tumor",
+        "E": "Well-defined borders"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "On the trunk, a tumor under 2 cm is low risk by size.",
+        "B": "Trunk and extremities are low-risk sites at this size; head, neck, hands, feet, pretibial and anogenital sites are high risk.",
+        "C": "Immunosuppression by itself moves a cSCC into the NCCN high-risk group.",
+        "D": "A primary tumor is low risk; recurrence is the high-risk feature.",
+        "E": "Well-defined borders are low risk; poorly defined borders are high risk."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-024",
+      "question": "A 72-year-old man with a heart transplant has a 2-cm cSCC on his left temple. For several weeks he has felt as if insects were crawling on his left cheek, and sensation over the cheek is reduced. Which is the most appropriate next step before surgery?",
+      "answers": {
+        "A": "Chest x-ray only",
+        "B": "Dermoscopy of the lesion",
+        "C": "MRI with and without contrast",
+        "D": "Repeat exam in 3 months",
+        "E": "Topical 5-fluorouracil"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "A chest film does not assess the nerve and is not the targeted study for perineural spread.",
+        "B": "Dermoscopy helps diagnose the lesion but cannot show nerve invasion.",
+        "C": "Formication, numbness or facial weakness at the site suggests perineural invasion, which puts cSCC in the high-risk group and calls for MRI with and without contrast.",
+        "D": "Watchful waiting is inappropriate for a high-risk tumor with neurologic symptoms.",
+        "E": "Field therapy is for actinic keratoses, not invasive cSCC with nerve symptoms."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-025",
+      "question": "A 57-year-old man had a lung transplant 4 years ago. He takes tacrolimus, mycophenolate, prednisone and long-term antifungal prophylaxis. He has developed many cSCCs on sun-exposed skin, more than his dermatologist expects from his immunosuppression alone. Which other medication most likely adds to his skin cancer risk?",
+      "answers": {
+        "A": "Acyclovir",
+        "B": "Amlodipine",
+        "C": "Pantoprazole",
+        "D": "Trimethoprim-sulfamethoxazole",
+        "E": "Voriconazole"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Acyclovir is a VZV/HSV antiviral and is not a photosensitizer linked to skin cancer.",
+        "B": "Amlodipine is not described as a skin-cancer-promoting photosensitizer.",
+        "C": "Proton pump inhibitors are not linked to skin cancer.",
+        "D": "TMP-SMX can cause rashes but is not the photosensitizer named as a skin cancer risk.",
+        "E": "Voriconazole, an antifungal, is a photosensitizing drug that raises skin cancer risk on top of immunosuppression."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-026",
+      "question": "A 53-year-old man has a dark, dome-shaped nodule on his back that appeared 3 months ago and has grown quickly. It is symmetric, uniformly colored and has a smooth border. It is firm to palpation. Which melanoma subtype is most likely?",
+      "answers": {
+        "A": "Acral lentiginous melanoma",
+        "B": "Lentigo maligna melanoma",
+        "C": "Nodular melanoma",
+        "D": "Superficial spreading melanoma",
+        "E": "Uveal melanoma"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Acral lentiginous melanoma arises on palms, soles or nails.",
+        "B": "Lentigo maligna melanoma is a slow, flat lesion on the chronically sun-damaged face of older adults.",
+        "C": "Nodular melanoma grows vertically and fast; it follows EFG (elevated, firm, growing) and can lack ABCDE features.",
+        "D": "Superficial spreading melanoma is a flat, variegated, irregular lesion that grows slowly in the radial phase.",
+        "E": "Uveal melanoma arises in the eye, not the skin."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-027",
+      "question": "A 39-year-old woman has had two invasive melanomas. She has dozens of atypical nevi, and her father died of pancreatic adenocarcinoma. Genetic testing for a mutation in which gene is most appropriate?",
+      "answers": {
+        "A": "BRAF",
+        "B": "CDKN2A",
+        "C": "KIT",
+        "D": "PTCH1",
+        "E": "TP53"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "BRAF V600E is a common somatic mutation in melanomas, not the inherited cause of this syndrome.",
+        "B": "Familial atypical multiple mole melanoma syndrome usually involves CDKN2A and predisposes to melanoma and pancreatic cancer.",
+        "C": "KIT mutations occur in acral and mucosal melanomas as somatic changes.",
+        "D": "PTCH1 mutations cause basal cell nevus (Gorlin) syndrome with multiple BCCs.",
+        "E": "TP53 is the signature mutation in cSCC."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-028",
+      "question": "A 68-year-old woman who takes prednisone for polymyalgia rheumatica has 4 days of burning pain followed by the rash shown, which stops at the midline. In which structure was the virus that causes this rash latent?",
+      "image": {
+        "src": "images/week-3-cbl/028.jpg",
+        "caption": "Rash on the left chest and back",
+        "credit": "CBL Week 3 notes p. 50"
+      },
+      "answers": {
+        "A": "Anterior horn cells",
+        "B": "Basal keratinocytes",
+        "C": "Dorsal root ganglion",
+        "D": "Langerhans cells",
+        "E": "Sympathetic chain ganglia"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Anterior horn cells are motor neurons; VZV is latent in sensory neurons.",
+        "B": "Keratinocytes show cytopathic change during the rash but do not harbor latent virus.",
+        "C": "VZV lies latent in the dorsal root (and cranial sensory) ganglia; reactivation travels down the sensory nerve, so the rash follows one dermatome.",
+        "D": "Langerhans cells present antigen in the epidermis and are not a site of VZV latency.",
+        "E": "The latency site is the sensory ganglion that supplies the dermatome, not the sympathetic chain."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-029",
+      "question": "A 64-year-old man has a vesicular rash on the right side of his forehead and upper eyelid. The tip and side of his nose are also involved, as shown. Involvement of which nerve does the nasal finding indicate?",
+      "image": {
+        "src": "images/week-3-cbl/029.jpg",
+        "caption": "Close-up of the nose and upper lip",
+        "credit": "CBL Week 3 notes p. 65"
+      },
+      "answers": {
+        "A": "Buccal branch of the facial nerve",
+        "B": "Infraorbital nerve (V2)",
+        "C": "Mental nerve (V3)",
+        "D": "Nasociliary nerve (V1)",
+        "E": "Zygomatic branch of the facial nerve"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Facial nerve branches are motor to facial muscles and do not explain a sensory dermatomal rash.",
+        "B": "The infraorbital nerve supplies the cheek and upper lip, not the nasal tip.",
+        "C": "The mental nerve supplies the chin and lower lip.",
+        "D": "Lesions on the nasal tip (Hutchinson sign) mean nasociliary involvement, which also supplies the eye, so ophthalmology input is needed promptly.",
+        "E": "This is a motor branch and does not carry the sensory distribution of the rash."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-030",
+      "question": "A 49-year-old man who had a kidney transplant 1 year ago has right ear pain, vesicles on the ear as shown, and weakness of the right side of his face. He has no lesions elsewhere. Which treatment is most appropriate?",
+      "image": {
+        "src": "images/week-3-cbl/030.jpg",
+        "caption": "Right external ear",
+        "credit": "CBL Week 3 notes p. 65"
+      },
+      "answers": {
+        "A": "Intravenous acyclovir",
+        "B": "Oral famciclovir",
+        "C": "Oral prednisone alone",
+        "D": "Oral valacyclovir",
+        "E": "Topical acyclovir cream"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "In a transplant recipient, the American Society of Transplantation recommends IV therapy even for localized Ramsay Hunt syndrome or HZO.",
+        "B": "Oral antivirals suit localized zoster in immunocompetent patients; this transplant recipient has Ramsay Hunt syndrome.",
+        "C": "Steroids alone do not stop viral replication in an immunosuppressed host.",
+        "D": "Oral therapy is not enough for Ramsay Hunt syndrome in a transplant recipient.",
+        "E": "Topical therapy does not reach the geniculate ganglion or control viral replication."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-031",
+      "question": "A 76-year-old woman had shingles over her left T6 dermatome 4 months ago. The rash healed completely, but she still has burning pain in the same area, and light clothing touching the skin is painful. Which diagnosis best fits?",
+      "answers": {
+        "A": "Disseminated zoster",
+        "B": "Postherpetic neuralgia",
+        "C": "Recurrent localized zoster",
+        "D": "VZV vasculopathy",
+        "E": "Zoster sine herpete"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Dissemination means vesicles beyond the dermatome or visceral involvement, not persistent pain after healing.",
+        "B": "Neuropathic pain lasting at least 90 days (3 months) after rash onset, often with allodynia, is postherpetic neuralgia.",
+        "C": "A recurrence would bring new vesicles.",
+        "D": "VZV vasculopathy causes stroke, mostly after herpes zoster ophthalmicus, not dermatomal pain.",
+        "E": "Zoster sine herpete is dermatomal pain without any rash; this patient had a rash."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-032",
+      "question": "A 58-year-old man with a kidney transplant was admitted with zoster on his left flank. Two days later, hundreds of vesicles have appeared across his back, chest and both arms, as shown. Which isolation precautions are required?",
+      "image": {
+        "src": "images/week-3-cbl/032.jpg",
+        "caption": "Patient's back on hospital day 3",
+        "credit": "CBL Week 3 notes p. 64"
+      },
+      "answers": {
+        "A": "Airborne and contact",
+        "B": "Contact only",
+        "C": "Droplet and contact",
+        "D": "Droplet only",
+        "E": "Standard precautions only"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Disseminated zoster, like primary varicella, spreads by air as well as vesicle fluid, so it needs N95 airborne plus contact precautions.",
+        "B": "Contact precautions alone suit localized zoster until lesions crust.",
+        "C": "VZV is airborne, so droplet precautions are not enough.",
+        "D": "Droplet precautions miss both airborne and contact spread.",
+        "E": "Standard precautions are inadequate for any active VZV infection."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-033",
+      "question": "A 62-year-old man with long-standing diabetes has an ulcer under his first metatarsal head. It is well-defined and pink, he feels no pain from it, and the surrounding skin is warm, dry and cracked. Pedal pulses are normal. What is the most likely type of ulcer?",
+      "answers": {
+        "A": "Arterial insufficiency ulcer",
+        "B": "Neuropathic ulcer",
+        "C": "Pyoderma gangrenosum",
+        "D": "Squamous cell carcinoma",
+        "E": "Venous insufficiency ulcer"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Arterial ulcers are on distal toes or the lateral malleolus, deep and very painful, with cool hairless skin and weak pulses.",
+        "B": "Loss of protective sensation lets unnoticed trauma break down the plantar skin over the metatarsals or heel; these ulcers are painless.",
+        "C": "Pyoderma gangrenosum begins as a papule or pustule on the legs and has an undermined gunmetal-gray border.",
+        "D": "Marjolin ulcers arise in long-standing scars or chronic ulcers, not as a new painless plantar ulcer with normal pulses.",
+        "E": "Venous ulcers are shallow, on the medial malleolus, with edema and brown surrounding skin."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-034",
+      "question": "A 70-year-old man with a liver transplant is started on high-dose IV acyclovir for disseminated zoster. He has been eating and drinking poorly. Three days later, his urine shows needle-shaped crystals. Laboratory studies are shown. Which measure would most likely have prevented this complication?",
+      "table": [
+        [
+          "Test",
+          "Day 1",
+          "Day 4"
+        ],
+        [
+          "Creatinine",
+          "1.0 mg/dL",
+          "2.6 mg/dL"
+        ],
+        [
+          "BUN",
+          "18 mg/dL",
+          "41 mg/dL"
+        ],
+        [
+          "Urine microscopy",
+          "Normal",
+          "Needle-shaped crystals"
+        ]
+      ],
+      "answers": {
+        "A": "Adding oral potassium citrate",
+        "B": "Adequate intravenous hydration",
+        "C": "Giving the dose as a rapid bolus",
+        "D": "Switching to topical acyclovir",
+        "E": "Taking it with a high-protein meal"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Urine alkalinization is not the described prevention for acyclovir nephropathy.",
+        "B": "Acyclovir precipitates in tubules (crystalline nephropathy) when patients are poorly hydrated; IV hydration and renal dosing prevent it.",
+        "C": "Rapid boluses raise peak levels and make crystal formation more likely.",
+        "D": "Topical therapy is inadequate for disseminated zoster.",
+        "E": "Food has no role in preventing crystal nephropathy from IV acyclovir."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-035",
+      "question": "A 46-year-old woman with a stem cell transplant has zoster that keeps spreading despite adequate IV acyclovir. Testing shows a mutation in the viral thymidine kinase gene. She is switched to a drug that does not need viral thymidine kinase for activation. Which adverse effect must be monitored most closely?",
+      "answers": {
+        "A": "Crystalline nephropathy",
+        "B": "Gingival hyperplasia",
+        "C": "Hyperlipidemia",
+        "D": "Myelosuppression",
+        "E": "Peripheral neuropathy"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Crystalline nephropathy is the classic toxicity of high-dose IV acyclovir.",
+        "B": "Gingival swelling is a cyclosporine side effect.",
+        "C": "Hyperlipidemia is linked to sirolimus and the calcineurin inhibitors, not this antiviral.",
+        "D": "Ganciclovir, the first-line choice for acyclovir-resistant VZV, causes neutropenia, leukopenia and thrombocytopenia.",
+        "E": "Peripheral neuropathy is not the signature toxicity of ganciclovir."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-036",
+      "question": "A 36-year-old woman with a kidney transplant complains that since starting one of her immunosuppressants she has grown thick hair on her face and arms, and her gums are swollen and tender. Which drug is most likely responsible?",
+      "answers": {
+        "A": "Azathioprine",
+        "B": "Cyclosporine",
+        "C": "Mycophenolate mofetil",
+        "D": "Sirolimus",
+        "E": "Tacrolimus"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Azathioprine causes GI upset, cytopenias, hepatotoxicity and pancreatitis, with hair thinning rather than growth.",
+        "B": "Cyclosporine causes increased hair growth and swollen gums, along with hypertension, tremor and nephrotoxicity.",
+        "C": "Mycophenolate mainly causes GI upset and cytopenias and is teratogenic.",
+        "D": "Sirolimus causes hyperlipidemia, edema and mouth ulcers.",
+        "E": "Tacrolimus shares nephrotoxicity and tremor but causes hair loss, not growth, and new-onset diabetes."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-037",
+      "question": "A 44-year-old man receives a liver transplant and is started on tacrolimus. Which mechanism describes how this drug prevents rejection?",
+      "answers": {
+        "A": "Binds cyclophilin to inhibit calcineurin",
+        "B": "Binds FKBP-12 to inhibit calcineurin",
+        "C": "Binds FKBP-12 to inhibit mTOR",
+        "D": "Inhibits dihydrofolate reductase",
+        "E": "Inhibits inosine monophosphate dehydrogenase"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "This is cyclosporine.",
+        "B": "Tacrolimus binds FKBP-12; the complex inhibits calcineurin, blocking IL-2 transcription and T-cell activation.",
+        "C": "This is sirolimus, which blocks G1-to-S progression.",
+        "D": "This is methotrexate.",
+        "E": "This is mycophenolic acid."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-038",
+      "question": "A 31-year-old woman with a kidney transplant takes mycophenolate mofetil. Her physician explains that the drug suppresses lymphocytes more than most other dividing cells. Which feature of lymphocytes explains this selectivity?",
+      "answers": {
+        "A": "Dependence on de novo guanosine synthesis",
+        "B": "Dependence on IL-2 transcription by calcineurin",
+        "C": "Expression of FKBP-12 on their surface",
+        "D": "High dihydrofolate reductase activity",
+        "E": "Lack of thiopurine methyltransferase"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Mycophenolic acid inhibits IMPDH, the key enzyme of de novo guanosine synthesis, which lymphocytes rely on heavily.",
+        "B": "That is the target of cyclosporine and tacrolimus.",
+        "C": "FKBP-12 is an intracellular binding protein for tacrolimus and sirolimus, not a lymphocyte surface target.",
+        "D": "DHFR is the target of methotrexate.",
+        "E": "Thiopurine metabolism concerns azathioprine, not mycophenolate."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-039",
+      "question": "A 56-year-old man with end-stage kidney disease is on the waiting list for a kidney transplant and will need lifelong immunosuppression. He asks how to prevent shingles. Which is the most appropriate option?",
+      "answers": {
+        "A": "Live attenuated varicella vaccine",
+        "B": "Live attenuated zoster vaccine",
+        "C": "Recombinant zoster vaccine",
+        "D": "Valacyclovir suppressive therapy",
+        "E": "Varicella-zoster immune globulin"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The live varicella vaccine prevents primary chickenpox in non-immune people and is contraindicated in severe immunocompromise.",
+        "B": "The live zoster vaccine is no longer used and risked vaccine-induced reactivation.",
+        "C": "The adjuvanted glycoprotein E subunit vaccine has no live virus and is given to adults 50 and older and to immunocompromised adults before or during immunosuppression.",
+        "D": "Suppressive valacyclovir is for recurrent herpes outbreaks, not routine zoster prevention before transplant.",
+        "E": "VariZIG is passive post-exposure prophylaxis and gives no lasting protection."
+      }
+    },
+    {
+      "id": "msk-week-3-cbl-040",
+      "question": "A 27-year-old woman who is 20 weeks pregnant spent the afternoon with her nephew, who developed chickenpox the next day. She never had chickenpox and was never vaccinated, and her VZV IgG is negative. Which is the most appropriate next step?",
+      "answers": {
+        "A": "Intravenous acyclovir",
+        "B": "Live attenuated varicella vaccine",
+        "C": "Reassurance and observation",
+        "D": "Recombinant zoster vaccine",
+        "E": "Varicella-zoster immune globulin"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "IV acyclovir treats complicated or disseminated infection; it is not the post-exposure prophylaxis for this exposure.",
+        "B": "The live vaccine is strictly contraindicated during pregnancy.",
+        "C": "Varicella in a non-immune pregnant woman can cause congenital varicella syndrome and severe maternal disease.",
+        "D": "The zoster vaccine prevents reactivation and does not protect a non-immune person after exposure.",
+        "E": "VariZIG gives preformed anti-VZV IgG as post-exposure prophylaxis for non-immune, high-risk people, including pregnant women."
+      }
+    }
+  ]
+}

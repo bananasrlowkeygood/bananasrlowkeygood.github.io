@@ -1,0 +1,501 @@
+{
+  "lecture": "Introduction to Dermatology and Description of Skin Lesions",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "questions": [
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-001",
+      "question": "A 34-year-old man comes to the clinic because of a scaly spot on his abdomen that has been present for 6 months. Examination shows a sharply circumscribed, erythematous lesion with yellowish scale that measures 3 cm across. On palpation it is raised above the surrounding skin with a flat, table-like top. Which of the following is the most accurate description of this lesion?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/001.jpg",
+        "caption": "Lesion on the abdomen",
+        "credit": "Slides p. 52"
+      },
+      "answers": {
+        "A": "Macule",
+        "B": "Nodule",
+        "C": "Papule",
+        "D": "Plaque",
+        "E": "Vesicle"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "A macule is flat and not palpable and is 1 cm or smaller; this lesion is raised and 3 cm across.",
+        "B": "A nodule is a solid or cystic elevation 1-2 cm across with deep dermal involvement, not a broad flat-topped mesa.",
+        "C": "A papule is a raised lesion 1 cm or smaller; at 3 cm this elevation is too large.",
+        "D": "A mesa-like (table-like) elevation larger than 1 cm is a plaque; this well-circumscribed erythematous scaly plaque is typical of psoriasis.",
+        "E": "A vesicle is a fluid-filled blister 1 cm or smaller; this lesion is solid and scaly."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-002",
+      "question": "A 26-year-old woman comes to the clinic because of a brown spot on her forearm that she noticed 1 year ago. It has not changed. Examination shows a uniformly light brown lesion measuring 0.8 cm in diameter. When the physician runs a finger across it with her eyes closed, the patient cannot feel where the lesion is, and the physician cannot palpate any elevation. Which of the following is the most accurate description of this lesion?",
+      "answers": {
+        "A": "Bulla",
+        "B": "Macule",
+        "C": "Nodule",
+        "D": "Papule",
+        "E": "Patch"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "A bulla is a fluid-filled blister larger than 1 cm, not a flat color change.",
+        "B": "A flat, non-palpable color change 1 cm or smaller is a macule; at 0.8 cm this lesion is below the 1 cm cutoff.",
+        "C": "A nodule is a palpable solid or cystic elevation 1-2 cm across.",
+        "D": "A papule is raised and palpable; this lesion is flat.",
+        "E": "A patch is also a flat color change but is larger than 1 cm; this lesion is 0.8 cm."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-003",
+      "question": "A 6-year-old boy is brought to the clinic because of several bumps on his trunk that appeared over the past 2 months. They are not itchy or painful. His younger sister has similar lesions. Examination shows multiple firm, skin-colored to pink, 3-5 mm papules; one is shown. Each has a small central depression. Which of the following terms best describes the contour of these papules?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/003.jpg",
+        "caption": "Lesion on the trunk",
+        "credit": "Slides p. 48"
+      },
+      "answers": {
+        "A": "Acuminate",
+        "B": "Digitated",
+        "C": "Flat-topped",
+        "D": "Papillated",
+        "E": "Umbilicated"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Acuminate papules are pointed, the contour of acute spongiotic dermatitis; they have no central dell.",
+        "B": "Digitated papules have finger-like projections, as in a wart.",
+        "C": "Flat-topped papules, as in lichen planus, have a flat surface without a central depression.",
+        "D": "Papillated papules have nipple-like projections, as in an intradermal nevus.",
+        "E": "A papule with a central dell is umbilicated, the classic contour of molluscum contagiosum."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-004",
+      "question": "A 3-year-old girl is brought to the emergency department because of fever and widespread tender redness of the skin that began 1 day ago. The skin around her mouth and in her skin folds shows superficial flaccid blisters that rupture with gentle pressure, leaving moist red bases. A nasal swab grows Staphylococcus aureus. Vital signs and blood culture results are shown. A skin biopsy is most likely to show the blister cleft at which of the following levels?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Temperature",
+          "38.6 °C",
+          "36.5-37.5 °C"
+        ],
+        [
+          "Heart rate",
+          "138/min",
+          "80-130/min"
+        ],
+        [
+          "Blood culture",
+          "No growth at 48 h",
+          "No growth"
+        ],
+        [
+          "Nasal swab culture",
+          "Staphylococcus aureus",
+          "-"
+        ]
+      ],
+      "answers": {
+        "A": "Between the cornified and granular layers",
+        "B": "Dermo-epidermal junction",
+        "C": "Papillary dermis",
+        "D": "Spinous layer",
+        "E": "Subcutaneous fat"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "In staphylococcal scalded skin syndrome the blister forms between the cornified layer and the granular layer, one of the two weak structural points of the epidermis.",
+        "B": "A split at the dermo-epidermal junction gives a subepidermal blister, as in porphyria cutanea tarda, not the very superficial blister of this child.",
+        "C": "Significant papillary dermal edema causes subepidermal blisters, which are deeper and usually tense.",
+        "D": "Blisters within the spinous layer are typical of allergic contact dermatitis, not staphylococcal scalded skin syndrome.",
+        "E": "Blisters do not form in the subcutaneous fat; disease there causes nodules or depressions."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-005",
+      "question": "A 52-year-old man comes to the clinic because of blisters on the backs of his hands that appear after sun exposure and heal with scarring. He has chronic hepatitis C and drinks 4 beers daily. Examination shows tense blisters, erosions, and small white scars on the dorsal hands. Laboratory results are shown. A biopsy of a fresh blister is most likely to show the split at which of the following levels?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "AST",
+          "74 U/L",
+          "8-40 U/L"
+        ],
+        [
+          "ALT",
+          "96 U/L",
+          "8-40 U/L"
+        ],
+        [
+          "Ferritin",
+          "820 ng/mL",
+          "20-250 ng/mL"
+        ],
+        [
+          "Urine uroporphyrin",
+          "Markedly elevated",
+          "Normal"
+        ]
+      ],
+      "answers": {
+        "A": "Between the cornified and granular layers",
+        "B": "Dermo-epidermal junction",
+        "C": "Papillary dermis",
+        "D": "Spinous layer",
+        "E": "Subcutaneous fat"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "A split just below the cornified layer is very superficial, as in staphylococcal scalded skin syndrome or a friction blister.",
+        "B": "Porphyria cutanea tarda causes subepidermal blisters from a split at the dermo-epidermal junction, a weak structural point of the skin.",
+        "C": "Blisters do not cleave within the papillary dermis; edema there instead lifts the whole epidermis.",
+        "D": "Intraspinous blisters occur in allergic contact dermatitis, which is itchy and not tied to liver disease.",
+        "E": "Blisters do not form in the subcutis."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-006",
+      "question": "A 19-year-old man comes to the clinic because of an itchy rash on his forearms 2 days after clearing brush at a summer camp. Examination shows linear streaks of erythema topped with clear, tense, 2-4 mm vesicles. A biopsy shows a blister within the spinous layer, with widened spaces between keratinocytes. Which of the following processes is most likely responsible for this blister?",
+      "answers": {
+        "A": "Acantholysis",
+        "B": "Basement membrane defect",
+        "C": "Epidermal necrosis",
+        "D": "Intercellular edema",
+        "E": "Intracellular edema"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Acantholysis, loss of cell-to-cell attachment, causes intraepidermal blisters in pemphigus, not after a plant exposure.",
+        "B": "A structural defect of the basement membrane causes a subepidermal blister, not one within the spinous layer.",
+        "C": "Acute necrosis of the epidermis causes subepidermal blisters with dead keratinocytes.",
+        "D": "Allergic contact dermatitis causes intraepidermal blisters within the spinous layer from intercellular edema (spongiosis), seen as widened spaces between keratinocytes.",
+        "E": "Intracellular edema (ballooning) swells the keratinocytes themselves rather than widening the spaces between them."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-007",
+      "question": "An 81-year-old woman in a nursing home is evaluated because of itching and blisters on her thighs for 3 weeks. Examination shows multiple erythematous, tense and flaccid blisters, many larger than 1 cm, on red patches, as shown. Her oral mucosa is normal. A biopsy shows a subepidermal blister. Autoantibodies in this condition target the structure that anchors basal keratinocytes to the basement membrane. Which of the following structures is this?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/007.jpg",
+        "caption": "Thighs of the patient",
+        "credit": "Slides p. 62"
+      },
+      "answers": {
+        "A": "Adherens junction",
+        "B": "Desmosome",
+        "C": "Gap junction",
+        "D": "Hemidesmosome",
+        "E": "Tight junction"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Adherens junctions link neighboring cells' actin cytoskeletons; they do not anchor basal cells to the basement membrane.",
+        "B": "Desmosomes attach basal cells to each other and to the cells above them; loss of this attachment gives intraepidermal (acantholytic) blisters, as in pemphigus.",
+        "C": "Gap junctions are channels for small molecules between cells and do not provide anchorage.",
+        "D": "Basal keratinocytes attach to the basement membrane by hemidesmosomes; damage there gives the subepidermal tense bullae of bullous pemphigoid.",
+        "E": "Tight junctions seal neighboring cells together and are not the basal cell-basement membrane attachment."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-008",
+      "question": "A 45-year-old man comes to the clinic because of a sore on his shin that began as a blister 2 weeks ago. Examination shows a shallow 2-cm area of lost skin with a moist red base. The physician is unsure whether the epidermis is only partly lost or completely lost. Which of the following findings would best indicate that the lesion is an ulcer rather than an erosion?",
+      "answers": {
+        "A": "Bleeding from the base",
+        "B": "Hyperpigmented border",
+        "C": "Overlying fine scale",
+        "D": "Peripheral erythema",
+        "E": "Surrounding vesicles"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Bleeding implies exposure of capillaries in the papillary dermis, meaning the epidermis is completely lost (an ulcer); fibrin deposition is the other clue.",
+        "B": "A hyperpigmented border reflects pigment change around a lesion and says nothing about the depth of tissue loss.",
+        "C": "Scale is retained cornified material and can sit at the edge of erosions, as in bullous impetigo.",
+        "D": "Erythema around the lesion reflects inflammation, which accompanies both erosions and ulcers.",
+        "E": "Vesicles nearby show the blistering process that preceded the lesion; all blisters can evolve into either erosions or ulcers."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-009",
+      "question": "A 28-year-old woman comes to the clinic because of a lighter, sunken spot on her upper arm. Four months ago she received a corticosteroid injection into the area for a painful inflamed lesion. Examination shows a 2-cm hypopigmented area that sits below the level of the surrounding skin, as shown. The surface is intact without scale or crust. Which of the following best explains the surface contour of this lesion?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/009.jpg",
+        "caption": "Upper arm of the patient",
+        "credit": "Slides p. 72"
+      },
+      "answers": {
+        "A": "Atrophy of the dermis and subcutis",
+        "B": "Complete loss of the epidermis",
+        "C": "Edema of the papillary dermis",
+        "D": "Increased melanin in the basal layer",
+        "E": "Partial loss of the epidermis"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A depression is usually formed by atrophy of the subcutis and/or dermis (or altered collagen), as at the site of a corticosteroid injection.",
+        "B": "Complete epidermal loss is an ulcer, which has an open base rather than an intact surface.",
+        "C": "Papillary dermal edema raises the skin or causes a subepidermal blister rather than a depression.",
+        "D": "Increased basal melanin would darken the skin; this lesion is lighter and sunken.",
+        "E": "Partial epidermal loss is an erosion, which is moist and open rather than intact."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-010",
+      "question": "A 70-year-old man comes to the clinic because of a painful rash on the left side of his back for 6 days. The pain began 2 days before the rash. Examination shows grouped, crusted papules and erosions in a band that wraps from the spine toward the left flank and stops at the midline, as shown. Which of the following best describes the distribution of this eruption?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/010.jpg",
+        "caption": "Back of the patient",
+        "credit": "Slides p. 75"
+      },
+      "answers": {
+        "A": "Acral",
+        "B": "Christmas tree",
+        "C": "Dermatomal",
+        "D": "Photodistributed",
+        "E": "Symmetric"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "An acral eruption involves the distal extremities, not a band on the trunk.",
+        "B": "A Christmas tree distribution follows skin tension lines bilaterally on the back, as in pityriasis rosea.",
+        "C": "Unilateral grouped crusted papules and erosions within a dermatome are characteristic of herpes zoster.",
+        "D": "A photodistribution affects sun-exposed skin such as the face, V of the neck and arms, not a covered band on the back.",
+        "E": "This eruption is unilateral and stops at the midline, so it is not symmetric."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-011",
+      "question": "A 58-year-old man comes to the clinic because of a burning red face for 3 days after a weekend of gardening. He started a new medication 1 week ago for an infection. Examination shows bright erythema of the face with sharp sparing of the upper lip, the crease of the chin, and the skin under the chin, as shown. Which of the following medications did he most likely start?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/011.jpg",
+        "caption": "Face of the patient",
+        "credit": "Slides p. 78"
+      },
+      "answers": {
+        "A": "Acetaminophen",
+        "B": "Doxycycline",
+        "C": "Levothyroxine",
+        "D": "Metformin",
+        "E": "Omeprazole"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Acetaminophen is not among the drugs given as causes of phototoxicity and is not an anti-infective.",
+        "B": "Erythema limited to sun-exposed skin, sparing shaded sites like the upper lip and under the chin, is drug phototoxicity; doxycycline, NSAIDs, methotrexate and thiazides are examples.",
+        "C": "Levothyroxine replaces thyroid hormone and does not cause a phototoxic eruption.",
+        "D": "Metformin is a diabetes drug not associated with phototoxicity.",
+        "E": "Omeprazole is a proton pump inhibitor and is not a typical cause of phototoxicity."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-012",
+      "question": "A 30-year-old woman comes to the clinic because of white areas on her foot that have enlarged over 2 years. She has no symptoms. Examination shows several irregularly bordered, completely white areas measuring 2-6 cm, as shown. They are not raised and cannot be felt on palpation. Which of the following is the most accurate description of these lesions?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/012.jpg",
+        "caption": "Foot of the patient",
+        "credit": "Slides p. 40"
+      },
+      "answers": {
+        "A": "Depigmented macules",
+        "B": "Depigmented patches",
+        "C": "Depigmented plaques",
+        "D": "Erythematous plaques",
+        "E": "Hyperpigmented patches"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Macules are flat color changes 1 cm or smaller; these lesions are 2-6 cm.",
+        "B": "Flat, non-palpable color changes larger than 1 cm are patches, and complete loss of pigment is depigmentation, as in vitiligo.",
+        "C": "Plaques are raised mesa-like lesions; these lesions cannot be felt.",
+        "D": "These lesions are white rather than red and are flat rather than raised.",
+        "E": "Hyperpigmented patches are darker than the surrounding skin, as in a fixed drug eruption."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-013",
+      "question": "A 24-year-old woman comes to the clinic because of tingling and then a painful rash on her buttock for 2 days. She has had similar episodes at the same site. Examination shows erythematous papules with clustered, clear, fluid-filled lesions measuring 2-3 mm, arranged in groups, as shown. Which of the following best describes the fluid-filled lesions?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/013.jpg",
+        "caption": "Buttock of the patient",
+        "credit": "Slides p. 61"
+      },
+      "answers": {
+        "A": "Bullae",
+        "B": "Erosions",
+        "C": "Nodules",
+        "D": "Plaques",
+        "E": "Vesicles"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Bullae are blisters larger than 1 cm; these are 2-3 mm.",
+        "B": "Erosions are partial epidermal loss; these lesions are intact and fluid-filled, although blisters eventually become erosions.",
+        "C": "Nodules are solid or cystic elevations 1-2 cm across.",
+        "D": "Plaques are solid mesa-like elevations larger than 1 cm.",
+        "E": "Fluid-filled blisters 1 cm or smaller are vesicles; grouped (herpetiform) papules and vesicles are typical of herpes simplex."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-014",
+      "question": "A 40-year-old man has a skin biopsy as part of a research study of normal skin. On histology, the pathologist notes a thin, clear additional layer of the epidermis lying immediately above the granular layer and beneath a thick cornified layer. From which of the following sites was the biopsy most likely taken?",
+      "answers": {
+        "A": "Back",
+        "B": "Eyelid",
+        "C": "Palm",
+        "D": "Scalp",
+        "E": "Upper arm"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Back skin lacks a stratum lucidum.",
+        "B": "Eyelid skin is thin and lacks a stratum lucidum.",
+        "C": "The stratum lucidum, immediately above the granular layer, is present only in volar skin such as the palms and soles.",
+        "D": "Scalp skin is hair-bearing, non-volar skin without a stratum lucidum.",
+        "E": "Skin of the upper arm is non-volar and lacks a stratum lucidum."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-015",
+      "question": "A 25-year-old man has a skin biopsy as part of a research study of normal skin. The arrows point to a single layer of oval to columnar, darkly staining keratinocytes, some containing melanin pigment, as shown. These cells are mitotically active. They give rise directly to which of the following layers?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/015.jpg",
+        "caption": "Normal skin, H&E",
+        "credit": "Slides p. 97"
+      },
+      "answers": {
+        "A": "Papillary dermis",
+        "B": "Stratum corneum",
+        "C": "Stratum granulosum",
+        "D": "Stratum lucidum",
+        "E": "Stratum spinosum"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "The papillary dermis lies below the basement membrane and is not made by keratinocytes.",
+        "B": "The stratum corneum is the end stage of keratinocyte maturation and comes from the granular layer, not directly from basal cells.",
+        "C": "The granular layer forms from maturing spinous cells, so it is not the direct product of the basal layer.",
+        "D": "The stratum lucidum lies above the granular layer and exists only in volar skin.",
+        "E": "The basal layer is mitotically active and gives rise to the spinous layer directly above it."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-016",
+      "question": "A 33-year-old woman has a skin biopsy as part of a research study of the skin barrier. The boxed layer shows a normal basket-weave pattern, as shown. This layer acts as the skin's main barrier against water, UV light and other elements. Which of the following features characterizes the cells in the boxed layer?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/016.jpg",
+        "caption": "Normal skin, H&E",
+        "credit": "Slides p. 100"
+      },
+      "answers": {
+        "A": "Abundant keratohyaline granules",
+        "B": "Active mitotic division",
+        "C": "Anchorage by hemidesmosomes",
+        "D": "Loss of nuclei and organelles",
+        "E": "Melanin-filled dendrites"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Keratohyaline granules are the mark of the granular layer just below; their contents are released to form the matrix between corneocytes.",
+        "B": "Mitotic activity belongs to the basal layer.",
+        "C": "Hemidesmosomes anchor basal keratinocytes to the basement membrane.",
+        "D": "Corneocytes of the stratum corneum lose their nuclei and organelles but keep their cytoskeleton, forming the bricks of the bricks-and-mortar barrier.",
+        "E": "Dendritic melanocytes are resident cells of the basal layer, not of the stratum corneum."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-017",
+      "question": "A 19-year-old woman comes to the clinic because of a growth on her earlobe that developed several months after her ear was pierced. It is not painful. Examination shows a firm, smooth, brown, pedunculated solid growth measuring 1.8 cm, as shown. Which of the following is the most accurate morphologic term for this lesion?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/017.jpg",
+        "caption": "Earlobe of the patient",
+        "credit": "Slides p. 56"
+      },
+      "answers": {
+        "A": "Bulla",
+        "B": "Nodule",
+        "C": "Papule",
+        "D": "Plaque",
+        "E": "Tumor"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "A bulla is a fluid-filled blister larger than 1 cm; this growth is solid.",
+        "B": "A solid or cystic elevation 1-2 cm across, with the process deep in the dermis, is a nodule; this is a pedunculated nodule of keloid.",
+        "C": "A papule is 1 cm or smaller; this lesion is 1.8 cm.",
+        "D": "A plaque is a broad mesa-like elevation, not a rounded pedunculated growth.",
+        "E": "In skin description, tumor means a swelling larger than 2 cm (the Latin sense, not neoplasia); this lesion is 1.8 cm."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-018",
+      "question": "A 41-year-old man comes to the clinic because of a raised, scaly area on his elbow that began as a few small bumps that merged over several months. Examination shows a 4-cm, well-circumscribed, flat-topped elevation with silvery scale. A biopsy is performed. Which of the following is the most likely underlying pathologic process?",
+      "answers": {
+        "A": "Atrophy of the subcutis",
+        "B": "Deep dermal infiltrate",
+        "C": "Epidermal overgrowth",
+        "D": "Partial epidermal loss",
+        "E": "Subepidermal edema"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Subcutaneous atrophy lowers the skin surface, producing a depression rather than a plaque.",
+        "B": "A process deep in the dermis typically produces a nodule or tumor.",
+        "C": "A plaque, a mesa-like elevation larger than 1 cm often formed by coalescing papules, usually reflects overgrowth of the epidermis or change in the superficial dermis.",
+        "D": "Partial epidermal loss is an erosion, an open moist lesion rather than a raised scaly one.",
+        "E": "Significant edema of the papillary dermis produces a subepidermal blister rather than a solid plaque."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-019",
+      "question": "A 47-year-old woman comes to the clinic because of an itchy rash on her wrists for 2 months. Examination shows several violaceous papules, one of which is shown. Viewed from the side, the papules rise abruptly from the skin and have a flat surface. Which of the following terms best describes the contour of these papules?",
+      "image": {
+        "src": "images/introduction-to-dermatology-and-description-of-skin-lesions/019.jpg",
+        "caption": "Wrist of the patient",
+        "credit": "Slides p. 46"
+      },
+      "answers": {
+        "A": "Acuminate",
+        "B": "Digitated",
+        "C": "Dome-shaped",
+        "D": "Flat-topped",
+        "E": "Umbilicated"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Acuminate papules are pointed, as in acute spongiotic dermatitis.",
+        "B": "Digitated papules have finger-like projections, as in a wart.",
+        "C": "Dome-shaped papules have a rounded top, as in many melanocytic nevi.",
+        "D": "Violaceous flat-topped papules are the classic contour of lichen planus.",
+        "E": "Umbilicated papules have a central dell, as in molluscum contagiosum."
+      }
+    },
+    {
+      "id": "msk-introduction-to-dermatology-and-description-of-skin-lesions-020",
+      "question": "A 32-year-old woman comes to the clinic because of severe itching that is worse at night for 3 weeks. Her partner has similar symptoms. Examination of the finger web spaces shows thin, wavy, gray lines a few millimeters long, each with a tiny papule at one end. Skin scraping from the end of one line shows a mite tunneling within the epidermis. Which of the following terms best describes these linear lesions?",
+      "answers": {
+        "A": "Burrows",
+        "B": "Cords",
+        "C": "Erosions",
+        "D": "Plaques",
+        "E": "Ulcers"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A burrow is a linear or serpiginous lesion formed by a tunnel within the epidermis, as made by the scabies mite.",
+        "B": "A cord is a linear lesion formed when the process involves an elongated structure, such as a vein in thrombophlebitis.",
+        "C": "Erosions are areas of partial epidermal loss, not thin tunnels.",
+        "D": "Plaques are mesa-like elevations larger than 1 cm.",
+        "E": "Ulcers are areas of complete epidermal loss."
+      }
+    }
+  ]
+}

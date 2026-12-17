@@ -1,0 +1,568 @@
+{
+  "lecture": "Melanoma and Familial Skin Cancer Syndromes",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "questions": [
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-001",
+      "question": "A 36-year-old woman with fair skin and dozens of atypical nevi on her back notes that one lesion on her upper back has slowly enlarged over the past 2 years. It is a 9-mm flat brown-to-black lesion with irregular borders and several shades of color, shown below. Excisional biopsy shows increased density and asymmetric distribution of atypical melanocytes, with single cells scattered through all levels of the epidermis. Which somatic mutation is most likely present in this tumor?",
+      "image": {
+        "src": "images/melanoma-and-familial-skin-cancer-syndromes/001.jpg",
+        "caption": "Lesion on the upper back",
+        "credit": "Slides p. 31"
+      },
+      "answers": {
+        "A": "BRAF V600E",
+        "B": "cKit",
+        "C": "GNAQ",
+        "D": "MSH2",
+        "E": "NF1"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. This is superficial spreading melanoma (most common subtype, ages 30 to 50, trunk, slow radial growth, pagetoid spread, often arising in a dysplastic nevus); BRAF V600E is its most common somatic mutation.",
+        "B": "cKit mutations characterize acral lentiginous melanoma on the palms, soles and nail units, not a slowly enlarging lesion on the back.",
+        "C": "GNAQ is the mutation of uveal (ocular) melanoma and blue nevi, not cutaneous superficial spreading melanoma.",
+        "D": "MSH2 is the most common germline mismatch repair gene in Muir-Torre syndrome, which causes sebaceous neoplasms and visceral cancers.",
+        "E": "NF1 is the typical mutation of lentigo maligna melanoma and desmoplastic melanoma on chronically sun-damaged skin of older adults."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-002",
+      "question": "A 78-year-old retired farmer has a flat, irregularly pigmented brown patch on his left cheek that has grown slowly over several years, shown below. A biopsy shows an atrophic epidermis with effaced rete ridges, abundant solar elastosis, and a marked increase in solitary atypical melanocytes along the epidermis. No melanocytes are found in the dermis. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/melanoma-and-familial-skin-cancer-syndromes/002.jpg",
+        "caption": "Lesion on the left cheek",
+        "credit": "Slides p. 39"
+      },
+      "answers": {
+        "A": "Acral lentiginous melanoma",
+        "B": "Desmoplastic melanoma",
+        "C": "Dysplastic (Clark) nevus",
+        "D": "Lentigo maligna",
+        "E": "Superficial spreading melanoma"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Acral lentiginous melanoma occurs on the palms, soles and nail units and is not associated with sun exposure.",
+        "B": "Desmoplastic melanoma is an indurated, often non-pigmented papule or plaque whose spindle cells simulate a scar, not a flat pigmented patch.",
+        "C": "A Clark (dysplastic) nevus can resemble early melanoma but is a marker of risk; a slowly enlarging lesion with a marked increase in atypical melanocytes on chronically sun-damaged skin is not a nevus.",
+        "D": "Correct. A slow-growing flat pigmented lesion on chronically sun-damaged facial skin in the 7th to 8th decade, with solitary atypical melanocytes confined to the epidermis, is lentigo maligna, which is melanoma in situ; it becomes lentigo maligna melanoma once melanocytes reach the dermis.",
+        "E": "Superficial spreading melanoma typically affects ages 30 to 50 on the trunk or legs and shows pagetoid scatter, not solar elastosis with solitary basal melanocytes."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-003",
+      "question": "A 72-year-old man comes to the clinic because of a new, growing \"mole\" on his right cheek that he first noticed 9 months ago. He has extensive sun damage from decades of outdoor work. Examination shows a 2.5-cm evenly brown, irregularly bordered patch. There is no lymphadenopathy. Which of the following is the most appropriate next step in management?",
+      "answers": {
+        "A": "Excisional biopsy of the entire lesion with 1-2 mm margins",
+        "B": "Reassurance and repeat skin examination in 1 year",
+        "C": "Shave biopsy of the darkest portion of the lesion",
+        "D": "Topical imiquimod applied to the lesion for 12 weeks",
+        "E": "Wide local excision with 2-cm margins and sentinel node biopsy"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. A new mole in a person in their 70s on sun-damaged skin is suspicious, because most moles are acquired in the teens to 30s; excisional biopsy lets the pathologist assess the entire architecture of the lesion.",
+        "B": "A newly acquired, growing pigmented lesion in an older adult needs histologic confirmation now, not observation.",
+        "C": "Shave biopsy is not appropriate when melanoma is suspected, because it can transect the lesion and prevent measurement of depth.",
+        "D": "Imiquimod is used by some physicians only for biopsy-proven melanoma in situ that cannot be excised, not before a diagnosis.",
+        "E": "Definitive wide excision margins and sentinel node biopsy depend on Breslow depth, which is unknown until a diagnostic biopsy is done."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-004",
+      "question": "A 54-year-old woman has an excisional biopsy of an irregular pigmented macule on her calf. Pathology results are shown below. She has no palpable lymph nodes. Which of the following is the most appropriate management?",
+      "table": [
+        [
+          "Finding",
+          "Result"
+        ],
+        [
+          "Diagnosis",
+          "Invasive melanoma, superficial spreading type"
+        ],
+        [
+          "Breslow depth",
+          "0.6 mm"
+        ],
+        [
+          "Ulceration",
+          "Absent"
+        ],
+        [
+          "Peripheral margins",
+          "Lesion present at edge"
+        ]
+      ],
+      "answers": {
+        "A": "Excision with 1-cm margins and adjuvant pembrolizumab",
+        "B": "Excision with 1-cm margins and sentinel node biopsy",
+        "C": "Excision with 2-cm margins and PET scan with LDH",
+        "D": "Topical imiquimod with close clinical follow-up",
+        "E": "Wide local excision with 1-cm margins only"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Adjuvant pembrolizumab is approved after wide excision for stage IIB and IIC melanoma (thicker than 2 mm), not stage IA.",
+        "B": "Sentinel node biopsy is offered for stage IB and higher; a non-ulcerated melanoma 0.8 mm or thinner is stage IA.",
+        "C": "2-cm margins are for melanoma thicker than 2 mm, and PET with LDH is the work-up for suspected metastatic disease.",
+        "D": "Imiquimod is reserved for melanoma in situ that cannot be excised; this is an invasive melanoma.",
+        "E": "Correct. A 0.6-mm non-ulcerated melanoma is T1a, stage IA, treated with wide local excision alone; melanomas thinner than 1.0 mm get 1-cm margins."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-005",
+      "question": "A 47-year-old man has a pigmented lesion removed from his shoulder. Pathology results are shown below. He has no palpable lymph nodes in the axilla or neck. Which of the following best explains why this patient should be offered sentinel lymph node biopsy?",
+      "table": [
+        [
+          "Finding",
+          "Result"
+        ],
+        [
+          "Diagnosis",
+          "Invasive melanoma, superficial spreading type"
+        ],
+        [
+          "Breslow depth",
+          "0.6 mm"
+        ],
+        [
+          "Ulceration",
+          "Present"
+        ],
+        [
+          "Mitotic rate",
+          "2 per mm²"
+        ]
+      ],
+      "answers": {
+        "A": "Clark nevus origin of the melanoma",
+        "B": "Mitotic rate above 1 per mm²",
+        "C": "Presence of tumor ulceration",
+        "D": "Superficial spreading histologic subtype",
+        "E": "Tumor thickness alone"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "A dysplastic nevus is a marker of higher melanoma risk, not a criterion for sentinel node biopsy.",
+        "B": "Mitosis was a staging factor in the AJCC 7th edition but is no longer used in the 8th edition.",
+        "C": "Correct. Ulceration upstages a melanoma 0.8 mm or thinner from IA to IB, and sentinel node biopsy is offered for stage IB and higher with non-palpable nodes.",
+        "D": "Subtype does not guide management; depth and ulceration determine treatment and prognosis whatever the subtype.",
+        "E": "At 0.6 mm without ulceration the melanoma would be stage IA, which is treated with wide excision only; thickness alone does not qualify it."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-006",
+      "question": "A 64-year-old man has a 2.5-mm-thick melanoma on his scalp diagnosed by excisional biopsy. Examination shows two firm, palpable 2-cm lymph nodes in the ipsilateral posterior cervical chain. Fine-needle aspiration of a node shows melanoma cells. Laboratory results are shown below. Which of the following is the most appropriate surgical management?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Lactate dehydrogenase (LDH)",
+          "190 U/L",
+          "100-250 U/L"
+        ],
+        [
+          "AST",
+          "24 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "ALT",
+          "21 U/L",
+          "7-56 U/L"
+        ],
+        [
+          "Alkaline phosphatase",
+          "82 U/L",
+          "44-147 U/L"
+        ]
+      ],
+      "answers": {
+        "A": "Mohs surgery of the primary with observation of the nodes",
+        "B": "Sentinel node biopsy followed by wide excision in 6 months",
+        "C": "Topical imiquimod to the primary site and nodal radiation",
+        "D": "Wide excision with 1-cm margins and no nodal surgery",
+        "E": "Wide excision with 2-cm margins and lymph node dissection"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Palpable nodal disease confirmed as melanoma needs surgical treatment of the node basin, not observation.",
+        "B": "Sentinel node biopsy is a staging procedure for clinically non-palpable nodes; it has no role once nodes are palpable and positive.",
+        "C": "Imiquimod is reserved for melanoma in situ that cannot be excised.",
+        "D": "A 2.5-mm melanoma needs 2-cm margins, and positive palpable nodes are treated with dissection.",
+        "E": "Correct. For a melanoma thicker than 1 mm with palpable nodes, the surgeon performs definitive wide excision (2-cm margins for >2 mm) and node biopsy, and positive nodes lead to therapeutic lymph node dissection."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-007",
+      "question": "A 58-year-old woman undergoes wide excision with 2-cm margins and sentinel node biopsy for a melanoma on her back. Pathology results are shown below. PET scan shows no distant disease. Which of the following drugs is approved as adjuvant therapy for this patient?",
+      "table": [
+        [
+          "Finding",
+          "Result"
+        ],
+        [
+          "Breslow depth",
+          "3.2 mm"
+        ],
+        [
+          "Ulceration",
+          "Present"
+        ],
+        [
+          "Sentinel lymph nodes",
+          "0 of 3 positive"
+        ],
+        [
+          "BRAF status",
+          "Wild-type"
+        ]
+      ],
+      "answers": {
+        "A": "Dabrafenib",
+        "B": "Imiquimod",
+        "C": "Pembrolizumab",
+        "D": "Talimogene laherparepvec",
+        "E": "Tebentafusp"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Dabrafenib is an oral BRAF inhibitor used, usually with trametinib, for advanced BRAF-mutant melanoma; this tumor is BRAF wild-type.",
+        "B": "Imiquimod is a topical immune modifier used by some physicians for melanoma in situ that cannot be excised.",
+        "C": "Correct. This is a 3.2-mm ulcerated (T3b) node-negative melanoma, stage IIB; the PD-1 inhibitor pembrolizumab is approved as adjuvant therapy after wide excision for stage IIB and IIC disease (thicker than 2 mm).",
+        "D": "Talimogene laherparepvec is an oncolytic herpesvirus for advanced melanoma, not adjuvant therapy after complete excision.",
+        "E": "Tebentafusp is the systemic therapy approved specifically for uveal melanoma."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-008",
+      "question": "A 45-year-old man has an excisional biopsy of a changing nevus on his chest. Pathology shows a non-ulcerated invasive melanoma with a Breslow depth of 1.5 mm. He has no palpable lymph nodes, and he is scheduled for definitive wide local excision down to the deep fascia with sentinel node biopsy at the same time. Which surgical margin is recommended?",
+      "answers": {
+        "A": "0.5 cm",
+        "B": "1 cm",
+        "C": "1 to 2 cm",
+        "D": "2 cm",
+        "E": "3 cm"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Margins of 0.5 to 1 cm are recommended for melanoma in situ, not for an invasive melanoma 1.5 mm thick.",
+        "B": "A 1-cm margin is recommended for melanoma thinner than 1.0 mm.",
+        "C": "Correct. Excision margins are based on Breslow thickness, and melanomas 1 to 2 mm thick are excised with 1- to 2-cm margins.",
+        "D": "A 2-cm margin is the recommendation for melanoma thicker than 2 mm.",
+        "E": "No thickness category of melanoma in current guidelines calls for 3-cm margins."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-009",
+      "question": "A 60-year-old woman has a melanoma removed from her thigh. Her pathology report is shown below. She asks which single feature of her tumor best predicts her long-term survival. Which of the following findings is the most important prognostic factor?",
+      "table": [
+        [
+          "Feature",
+          "Result"
+        ],
+        [
+          "Histologic subtype",
+          "Nodular"
+        ],
+        [
+          "Breslow depth",
+          "1.6 mm"
+        ],
+        [
+          "Ulceration",
+          "Absent"
+        ],
+        [
+          "Mitotic rate",
+          "3 per mm²"
+        ],
+        [
+          "Tumor-infiltrating lymphocytes",
+          "Present"
+        ]
+      ],
+      "answers": {
+        "A": "Anatomic site on the thigh",
+        "B": "Breslow depth of 1.6 mm",
+        "C": "Mitotic rate of 3 per mm²",
+        "D": "Nodular histologic subtype",
+        "E": "Tumor-infiltrating lymphocytes"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Body site does not appear in AJCC staging and is not the strongest predictor of survival.",
+        "B": "Correct. Breslow depth, measured from the granular cell layer to the deepest tumor cell, is the single most important prognostic factor for melanoma survival; survival falls as thickness increases.",
+        "C": "Mitosis was part of the AJCC 7th edition but was dropped from the 8th edition staging.",
+        "D": "Subtype classification is not clinically useful, because depth determines prognosis and treatment whatever the subtype.",
+        "E": "Tumor-infiltrating lymphocytes are a histologic finding (lymphocytes within the melanocyte aggregates) but are not the main prognostic factor."
+      },
+      "explanationImage": {
+        "src": "images/melanoma-and-familial-skin-cancer-syndromes/009-exp.jpg",
+        "caption": "Breslow depth: measured from the granular cell layer to the deepest point of invasion (about 1.6 mm here)",
+        "credit": "Slides p. 51"
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-010",
+      "question": "A 63-year-old man comes to the clinic because of a dark band on his thumbnail that has widened over the past year. He recalls no trauma. The nail has become dystrophic, and pigment extends from the nail onto the proximal nail fold, shown below. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/melanoma-and-familial-skin-cancer-syndromes/010.jpg",
+        "caption": "Right thumb",
+        "credit": "Slides p. 47"
+      },
+      "answers": {
+        "A": "Fungal infection of the nail plate",
+        "B": "Melanoma arising from the nail matrix",
+        "C": "Periungual viral wart",
+        "D": "Squamous cell carcinoma of the nail bed",
+        "E": "Subungual hemorrhage after minor trauma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Onychomycosis thickens and discolors the nail but does not produce pigment spreading onto the proximal nail fold.",
+        "B": "Correct. A widening, irregular longitudinal nail streak (melanonychia striata) with pigment on the proximal nail fold (Hutchinson sign) indicates subungual melanoma, a variant of acral lentiginous melanoma, and the sign is associated with advanced disease and poor prognosis.",
+        "C": "A periungual wart is a verrucous papule; acral melanoma can be mistaken for a wart, but warts do not create a widening pigmented nail band.",
+        "D": "Nail bed squamous cell carcinoma does not present as a pigmented longitudinal band with nail fold pigmentation.",
+        "E": "Traumatic hemorrhage can mimic melanoma and cause a pseudo-Hutchinson sign, but it grows out with the nail over 6 to 8 months on a finger rather than widening."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-011",
+      "question": "A 66-year-old Black woman has had a dark lesion on the sole of her foot for about a year, previously treated as a plantar wart. The lesion, shown below, is an irregularly pigmented plaque with variegated color. Biopsy shows a marked increase in density and uneven distribution of atypical melanocytes in the epidermis, with invasion into the dermis. Which of the following is most characteristic of this melanoma subtype?",
+      "image": {
+        "src": "images/melanoma-and-familial-skin-cancer-syndromes/011.jpg",
+        "caption": "Lesion on the sole of the foot",
+        "credit": "Slides p. 43"
+      },
+      "answers": {
+        "A": "It arises most often within a Clark nevus",
+        "B": "It carries GNAQ mutations like blue nevi",
+        "C": "It is not associated with sun exposure",
+        "D": "It shows solar elastosis on histology",
+        "E": "Its incidence is highest in Black patients"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Superficial spreading melanoma, not acral lentiginous melanoma, is the subtype most often associated with a pre-existing dysplastic nevus.",
+        "B": "GNAQ is shared by uveal melanoma and blue nevi; acral lentiginous melanoma carries cKit, BRAF or NRAS mutations.",
+        "C": "Correct. Acral lentiginous melanoma occurs on the soles, palms and nails, is not associated with UV exposure, and is the most common subtype in darker-skinned people even though its incidence is similar across racial groups.",
+        "D": "Abundant solar elastosis with atrophic epidermis is the background of lentigo maligna melanoma on chronically sun-damaged skin.",
+        "E": "The incidence of acral lentiginous melanoma is similar across racial and ethnic groups; it makes up a larger share of melanomas in darker skin because other subtypes are rare there."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-012",
+      "question": "A 52-year-old man had a full skin examination 10 months ago that was normal. He now has a 1.2-cm raised, dark blue-black nodule on his back that his wife says appeared and grew rapidly over the past 3 months. It is symmetric with smooth borders. Which of the following histologic findings is most likely on excision?",
+      "answers": {
+        "A": "Atrophic epidermis with solar elastosis and solitary basal melanocytes",
+        "B": "Broad epidermal component with pagetoid melanocytes at all levels",
+        "C": "Clusters of sebocytes forming yellow dermal lobules",
+        "D": "Large dermal aggregates of atypical melanocytes in the reticular dermis",
+        "E": "Spindled melanocytes in fibrotic stroma resembling a scar"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "This is the pattern of lentigo maligna on chronically sun-damaged skin of older adults, a slow-growing flat lesion.",
+        "B": "A prominent radial (horizontal) epidermal growth phase with pagetoid scatter is the pattern of superficial spreading melanoma.",
+        "C": "Sebaceous neoplasms and keratoacanthomas with central craters are the skin tumors of Muir-Torre syndrome, not a rapidly growing pigmented nodule.",
+        "D": "Correct. A fast-growing nodule that lacks ABCD features and escapes yearly screening is nodular melanoma, whose vertical growth phase places sheets of atypical melanocytes in the reticular dermis, larger than any epidermal aggregates, obliterating adnexal structures.",
+        "E": "This describes desmoplastic melanoma, an indurated, often non-pigmented lesion of sun-exposed head and neck skin."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-013",
+      "question": "A 70-year-old man has a firm, skin-colored to pink, indurated plaque on his sun-damaged scalp, shown below, that was thought for over a year to be a scar from an old injury. Biopsy shows spindled atypical melanocytes in a dense fibrous stroma that initially suggested a neural neoplasm. Mutation of which gene is most characteristic of this tumor?",
+      "image": {
+        "src": "images/melanoma-and-familial-skin-cancer-syndromes/013.jpg",
+        "caption": "Lesion on the scalp",
+        "credit": "Slides p. 50"
+      },
+      "answers": {
+        "A": "BRAF V600E",
+        "B": "cKit",
+        "C": "GNAQ",
+        "D": "MSH2",
+        "E": "NF1"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "BRAF V600E is the most common mutation in superficial spreading melanoma on intermittently sun-exposed skin.",
+        "B": "cKit mutations are found in acral lentiginous melanoma.",
+        "C": "GNAQ is the mutation of uveal melanoma and blue nevi.",
+        "D": "MSH2 is a germline mismatch repair gene mutated in Muir-Torre syndrome.",
+        "E": "Correct. An indurated, often amelanotic plaque on sun-exposed head and neck skin of an older adult that simulates a scar or neural tumor is desmoplastic melanoma, which is associated with NF1 mutation."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-014",
+      "question": "A 31-year-old woman has had three separate primary invasive melanomas excised since age 22. Her father had two melanomas and died of pancreatic adenocarcinoma at 54, and her paternal aunt had melanoma at 35. Germline testing is planned. A mutation in which gene is most likely?",
+      "answers": {
+        "A": "BAP1",
+        "B": "CDKN2A",
+        "C": "GNAQ",
+        "D": "MSH2",
+        "E": "PTCH1"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Germline BAP1 mutation causes uveal and cutaneous melanoma, mesothelioma and renal cell carcinoma, not the classic melanoma-pancreatic cancer pattern.",
+        "B": "Correct. Three or more primary melanomas early in life with pancreatic cancer in the family suggest a CDKN2A mutation; CDKN2A and CDK4 account for the largest share of hereditary melanoma, and CDKN2A also raises pancreatic carcinoma risk.",
+        "C": "GNAQ is a somatic mutation of uveal melanoma and blue nevi, not a germline melanoma syndrome gene.",
+        "D": "Germline MSH2 mutation causes Muir-Torre syndrome, with sebaceous neoplasms, keratoacanthomas and colon, gynecologic and urothelial cancers.",
+        "E": "PTCH1 mutation causes basal cell nevus (Gorlin) syndrome with multiple basal cell carcinomas."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-015",
+      "question": "A family with multiple members affected by melanoma in their 20s and 30s undergoes genetic testing. CDKN2A sequencing is normal, but all affected members carry the same germline missense mutation in CDK4. Which of the following best explains how this mutation promotes melanoma?",
+      "answers": {
+        "A": "Constitutive activation of BRAF in the MAPK pathway",
+        "B": "Failure of mismatch repair causing microsatellite instability",
+        "C": "Loss of BAP1-mediated histone de-ubiquitination",
+        "D": "Loss of p14ARF leading to unchecked MDM2 activity",
+        "E": "Resistance of CDK4 to inhibition by p16"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "BRAF activation is a common somatic mutation in melanoma, but a CDK4 mutation acts at the cell-cycle level, not in the MAPK cascade.",
+        "B": "Mismatch repair failure with microsatellite instability is the mechanism of Muir-Torre syndrome.",
+        "C": "Loss of BAP1 function underlies the BAP1 tumor predisposition syndrome, not CDK4-related melanoma.",
+        "D": "p14ARF inhibits MDM2 and is the second product of CDKN2A, which is normal in this family.",
+        "E": "Correct. p16 (from CDKN2A) normally inhibits CDK4 to halt progression through G1; a CDK4 mutation renders the kinase resistant to p16, so cells progress through the cell cycle unchecked."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-016",
+      "question": "A 44-year-old man has several dome-shaped pink papules, 3 to 6 mm, on his trunk. Biopsy of one shows a nevus of large epithelioid (spitzoid) melanocytes that lack nuclear BAP1 protein expression. His mother had uveal melanoma, and his maternal uncle had renal cell carcinoma. Germline testing confirms a pathogenic BAP1 mutation. He is at increased risk for which additional cancer?",
+      "answers": {
+        "A": "Colon adenocarcinoma",
+        "B": "Mesothelioma",
+        "C": "Pancreatic adenocarcinoma",
+        "D": "Sebaceous carcinoma",
+        "E": "Urothelial carcinoma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Colon cancer is the main visceral cancer of Muir-Torre (Lynch) syndrome, caused by mismatch repair gene mutations.",
+        "B": "Correct. Germline BAP1 mutation raises the risk of uveal melanoma, cutaneous melanoma, mesothelioma and renal cell carcinoma, and BAP1-deficient (Weisner) nevi are a potential marker of it.",
+        "C": "Pancreatic carcinoma is the extracutaneous cancer of germline CDKN2A mutation.",
+        "D": "Sebaceous carcinoma is a skin tumor of Muir-Torre syndrome.",
+        "E": "Urothelial cancer is a visceral cancer of Muir-Torre syndrome, caused by mismatch repair gene mutations."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-017",
+      "question": "A 46-year-old man has several yellowish papules on his back and arms, one of which is shown below. Biopsies show sebaceous adenomas. Two years ago he had a keratoacanthoma removed from his forearm, and his father was diagnosed with colon cancer at 48. Molecular testing of one of his skin tumors would most likely show which of the following?",
+      "image": {
+        "src": "images/melanoma-and-familial-skin-cancer-syndromes/017.jpg",
+        "caption": "Papule on the arm",
+        "credit": "Slides p. 77"
+      },
+      "answers": {
+        "A": "BRAF V600E point mutation",
+        "B": "Loss of p16 expression",
+        "C": "Loss of PTCH1 function",
+        "D": "Microsatellite instability",
+        "E": "Nuclear BAP1 loss"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "BRAF V600E is the most common somatic mutation in superficial spreading melanoma, not in sebaceous neoplasms.",
+        "B": "Loss of p16 reflects CDKN2A inactivation, the most common cause of hereditary melanoma.",
+        "C": "PTCH1 loss causes basal cell nevus (Gorlin) syndrome with multiple basal cell carcinomas.",
+        "D": "Correct. Multiple non-facial sebaceous neoplasms with keratoacanthoma and early-onset colon cancer in the family suggest Muir-Torre syndrome, a Lynch subtype caused by germline mismatch repair gene mutation, which manifests as microsatellite instability.",
+        "E": "Loss of BAP1 is seen in BAP1-deficient (Weisner) nevi of the BAP1 tumor predisposition syndrome."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-018",
+      "question": "A 49-year-old woman has a sebaceous carcinoma excised from her back and has had two sebaceous adenomas removed from her trunk. Her brother had colon cancer at 45. Germline testing shows a pathogenic MSH2 mutation. Besides colon cancer, she is at increased risk for which of the following cancers?",
+      "answers": {
+        "A": "Endometrial carcinoma",
+        "B": "Mesothelioma",
+        "C": "Pancreatic adenocarcinoma",
+        "D": "Renal cell carcinoma",
+        "E": "Uveal melanoma"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Correct. Muir-Torre syndrome, a subtype of Lynch syndrome from germline MSH2 (most common), MLH1, MSH6 or PMS2 mutation, carries risk of colon, gynecologic (endometrial and ovarian) and urothelial cancers.",
+        "B": "Mesothelioma is associated with germline BAP1 mutation.",
+        "C": "Pancreatic carcinoma is the extracutaneous cancer associated with germline CDKN2A mutation.",
+        "D": "Renal cell carcinoma is part of the BAP1 tumor predisposition spectrum in this lecture; Muir-Torre carries urothelial cancer risk instead.",
+        "E": "Uveal melanoma is linked to GNAQ, GNA11 and BAP1 mutations, not to mismatch repair deficiency."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-019",
+      "question": "A 61-year-old man with stage IV melanoma metastatic to the lungs and liver begins an immune checkpoint inhibitor approved in 2011. Six weeks later he develops severe bloody diarrhea and abdominal pain; colonoscopy shows diffuse colitis, and stool studies are negative for infection. His laboratory results are shown below. The drug most likely binds which of the following targets?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Hemoglobin",
+          "11.2 g/dL",
+          "13.5-17.5 g/dL"
+        ],
+        [
+          "Leukocyte count",
+          "11,800/mm³",
+          "4,500-11,000/mm³"
+        ],
+        [
+          "C-reactive protein",
+          "8.4 mg/dL",
+          "< 0.8 mg/dL"
+        ],
+        [
+          "Lactate dehydrogenase (LDH)",
+          "410 U/L",
+          "100-250 U/L"
+        ]
+      ],
+      "answers": {
+        "A": "BRAF kinase",
+        "B": "CTLA-4",
+        "C": "MEK kinase",
+        "D": "PD-1",
+        "E": "PD-L1"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "BRAF inhibitors (vemurafenib, dabrafenib) are oral targeted drugs, not immune checkpoint inhibitors.",
+        "B": "Correct. Ipilimumab is an anti-CTLA-4 antibody that blocks the inhibitory signal that turns off activated T cells, sustaining immune activity against cancer; severe immune-mediated enterocolitis is a recognized side effect.",
+        "C": "Trametinib is the MEK inhibitor, an oral targeted therapy rather than an immune checkpoint inhibitor.",
+        "D": "Pembrolizumab and nivolumab target PD-1 and were approved in 2014, after ipilimumab.",
+        "E": "Anti-PD-L1 antibodies such as atezolizumab block the tumor ligand of PD-1; the first checkpoint inhibitor approved for melanoma targeted CTLA-4."
+      }
+    },
+    {
+      "id": "msk-melanoma-and-familial-skin-cancer-syndromes-020",
+      "question": "A 55-year-old woman has unresectable stage IV melanoma. Next-generation sequencing of her tumor shows a BRAF V600E mutation. She begins an oral combination of dabrafenib and a second drug that blocks the same signaling cascade one step downstream. The second drug inhibits which of the following?",
+      "answers": {
+        "A": "CDK4/6",
+        "B": "ERK",
+        "C": "MEK",
+        "D": "PD-1",
+        "E": "PI3K"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "CDK4/6 drives the cell cycle downstream of cyclin D1 and is inhibited by p16, but it is not the target of the drug paired with dabrafenib.",
+        "B": "ERK is the final kinase of the RAS-RAF-MEK-ERK cascade, but no ERK inhibitor is part of the approved melanoma combinations.",
+        "C": "Correct. Dabrafenib inhibits BRAF, and it is combined with trametinib, which inhibits MEK just downstream in the MAPK (RAS-RAF-MEK-ERK) pathway overactivated by BRAF mutation.",
+        "D": "PD-1 is the target of the checkpoint inhibitors pembrolizumab and nivolumab, which are antibodies, not oral kinase inhibitors.",
+        "E": "PI3K lies on a parallel survival pathway from RAS, not one step downstream of BRAF."
+      }
+    }
+  ]
+}

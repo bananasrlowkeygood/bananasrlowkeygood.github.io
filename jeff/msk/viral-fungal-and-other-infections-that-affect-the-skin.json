@@ -1,0 +1,628 @@
+{
+  "lecture": "Viral, Fungal, and Other Infections That Affect the Skin",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "questions": [
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-001",
+      "question": "A 47-year-old man has had a slowly enlarging, scaly plaque beside his right thumbnail for 2 years. It has not responded to liquid nitrogen. Biopsy shows squamous cell carcinoma in situ, and PCR of the tissue detects HPV type 16 DNA. Expression of the viral E7 protein in his keratinocytes allows uncontrolled DNA replication. E7 directly binds which host protein, freeing the transcription factor E2F?",
+      "answers": {
+        "A": "BAX",
+        "B": "Cyclin D1",
+        "C": "MDM2",
+        "D": "p53",
+        "E": "Retinoblastoma protein (Rb)"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "BAX is a pro-apoptotic protein downstream of p53; it is not the direct target of HPV E7.",
+        "B": "Cyclin D1 normally phosphorylates Rb through CDK4/6; E7 bypasses this step by binding Rb itself rather than cyclin D1.",
+        "C": "MDM2 is the cell's own ubiquitin ligase for p53; HPV uses E6 (with ubiquitin-mediated degradation), not E7, to remove p53.",
+        "D": "p53 is degraded by HPV E6 through ubiquitin-mediated proteolysis, not bound by E7.",
+        "E": "High-risk HPV E7 binds under-phosphorylated Rb; Rb can then no longer hold E2F, so E2F drives uncontrolled transcription and DNA replication."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-002",
+      "question": "A 30-year-old man from Iran has had growths on his hands for years and many pink-brown scaly macules on his trunk. In sun-exposed areas he has hyperkeratotic papules on red bases, and one biopsy shows actinic keratosis. His parents are first cousins and are unaffected. Genetic testing finds truncating mutations in EVER1. Which HPV types are most associated with his characteristic lesions?",
+      "answers": {
+        "A": "HPV 1 and 2",
+        "B": "HPV 3 and 10",
+        "C": "HPV 5 and 8",
+        "D": "HPV 6 and 11",
+        "E": "HPV 16 and 18"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Types 1 and 2 cause common warts (verrucae vulgares), not the widespread lesions of this inherited syndrome.",
+        "B": "Types 3 and 10 cause flat warts (verrucae planae); they are not the main types in this syndrome or its skin cancers.",
+        "C": "This is epidermodysplasia verruciformis (EVER1/EVER2, usually autosomal recessive); types 5 and 8 drive its lesions and its squamous cell carcinomas, so photoprotection and skin cancer surveillance are key.",
+        "D": "Types 6 and 11 are low-risk types that cause anogenital condyloma acuminata.",
+        "E": "Types 16 and 18 are the classic high-risk mucosal types for high-grade intraepithelial neoplasia, not epidermodysplasia verruciformis."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-003",
+      "question": "A 26-year-old woman has several cauliflower-like papules on her vulva. Her clinician prescribes a topical cream applied three times weekly that does not directly destroy tissue. Instead, it activates antigen-presenting cells to release IFN-α, IL-12 and IL-18, producing a Th1 response that clears infected cells. Which mechanism best describes this drug?",
+      "answers": {
+        "A": "Blister formation by disruption of keratinocyte adhesion",
+        "B": "Calcineurin inhibition in T lymphocytes",
+        "C": "Microtubule assembly inhibition in dividing cells",
+        "D": "TLR7 agonism on antigen-presenting cells",
+        "E": "Viral DNA polymerase inhibition after phosphorylation"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "This describes cantharidin (\"blister beetle juice\"), a destructive wart treatment rather than an immune modifier.",
+        "B": "Calcineurin inhibitors suppress T-cell activation, the opposite of what clears HPV.",
+        "C": "This is the antimitotic action of podofilox, a destructive wart treatment.",
+        "D": "Imiquimod is a TLR7 (and TLR8) agonist; NF-κB activation in antigen-presenting cells releases IFN-α, IL-12 and IL-18 and drives a Th1, cell-mediated response against HPV.",
+        "E": "This describes acyclovir and related antivirals for herpesviruses, not wart treatment."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-004",
+      "question": "A 38-year-old man has a painful rash on his right shoulder and upper arm for 4 days. Before the rash appeared, the area itched and felt numb. Examination shows grouped vesicles and scalloped ulcers on a red base in a band that stops at the midline. He feels otherwise well. Which best describes how the virus reached his skin during this episode?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/004.jpg",
+        "caption": "Rash on the patient's trunk",
+        "credit": "Slides p. 36"
+      },
+      "answers": {
+        "A": "Direct inoculation from a close contact",
+        "B": "Hematogenous spread after secondary viremia",
+        "C": "Lymphatic spread from regional nodes",
+        "D": "Retrograde axonal transport from the skin to a dorsal root ganglion",
+        "E": "Spread along a sensory nerve from a dorsal root ganglion to the skin"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "A dermatomal rash after a sensory prodrome reflects reactivation of latent virus, not new inoculation.",
+        "B": "Viremic spread happens in primary varicella, which is widespread and never localized to a dermatome.",
+        "C": "VZV does not reach the skin by lymphatic spread; the dermatomal pattern points to nerve transport.",
+        "D": "Retrograde transport carries the virus from the skin to the ganglion during primary infection (to establish latency), not back out to the skin.",
+        "E": "This is herpes zoster: VZV latent in one dorsal root ganglion reactivates and travels anterograde down that sensory nerve, so the rash is confined to its dermatome."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-005",
+      "question": "A 64-year-old man receiving chemotherapy for lymphoma is admitted with fever. Over 2 days, vesicles began on his left flank and have now spread across his trunk, arms and face, far beyond a single dermatome. A Tzanck smear of a vesicle shows multinucleated keratinocytes with nuclear molding. Which isolation precautions are required?",
+      "table": [
+        [
+          "Test",
+          "Result",
+          "Reference range"
+        ],
+        [
+          "Temperature",
+          "38.6 °C",
+          "36.1-37.2 °C"
+        ],
+        [
+          "WBC",
+          "1,400/mm³",
+          "4,500-11,000/mm³"
+        ],
+        [
+          "Absolute neutrophil count",
+          "600/mm³",
+          "1,500-8,000/mm³"
+        ]
+      ],
+      "answers": {
+        "A": "Airborne and contact precautions",
+        "B": "Contact precautions only",
+        "C": "Droplet and contact precautions",
+        "D": "Droplet precautions only",
+        "E": "Standard precautions only"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Disseminated zoster (widespread, not confined to dermatomes, in an immunocompromised host) and primary varicella need airborne (N95) plus contact precautions.",
+        "B": "Contact precautions alone are for localized zoster in one dermatome (± a few adjacent), until all lesions crust.",
+        "C": "Disseminated VZV spreads by the airborne route, so droplet precautions are not enough.",
+        "D": "This ignores both airborne spread and infectious vesicle fluid.",
+        "E": "Vesicle fluid is infectious and disseminated disease is airborne, so standard precautions are insufficient."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-006",
+      "question": "A 41-year-old man with HIV (CD4 count 90/mm³) has a painful perianal ulcer that has persisted for 3 months despite 6 weeks of oral acyclovir taken as prescribed. PCR of the ulcer base detects HSV-2. Which mechanism most likely explains the treatment failure?",
+      "table": [
+        [
+          "Test",
+          "Result"
+        ],
+        [
+          "CD4+ count",
+          "90/mm³"
+        ],
+        [
+          "HIV viral load",
+          "48,000 copies/mL"
+        ],
+        [
+          "Ulcer PCR",
+          "HSV-2 positive"
+        ]
+      ],
+      "answers": {
+        "A": "Increased host-cell efflux of acyclovir",
+        "B": "Mutation in cellular kinases that add the second and third phosphates",
+        "C": "Mutation in viral thymidine kinase",
+        "D": "Overexpression of host DNA polymerase",
+        "E": "Reduced oral absorption of acyclovir"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Drug efflux is not the mechanism of herpesvirus resistance to acyclovir.",
+        "B": "Cellular kinases are host enzymes; the virus cannot change them, and resistance arises in the viral enzyme.",
+        "C": "Viral thymidine kinase does the first, required phosphorylation of acyclovir; mutations in it are how herpesviruses become resistant. Chronic non-healing HSV ulcers in AIDS are sometimes called herpes maligna.",
+        "D": "Acyclovir triphosphate targets viral DNA synthesis; host polymerase levels do not explain resistance.",
+        "E": "He took the drug as prescribed, and absorption problems do not produce a resistant isolate; the lecture ties resistance to viral thymidine kinase."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-007",
+      "question": "A 2-year-old boy with lifelong atopic dermatitis has had a rapid worsening of his facial eczema over 3 days. He is febrile, irritable and drinking less. Examination shows many monomorphic, punched-out crusted erosions clustered over the eczematous skin of his face. Which finding on a scraping from the base of an erosion would most likely confirm the diagnosis?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/007.jpg",
+        "caption": "The patient's face",
+        "credit": "Slides p. 27"
+      },
+      "answers": {
+        "A": "Gram-positive cocci in clusters on Gram stain",
+        "B": "Henderson-Patterson bodies on histology",
+        "C": "Multinucleated keratinocytes on Tzanck smear",
+        "D": "Septate hyphae on KOH preparation",
+        "E": "Spirochetes on darkfield microscopy"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Staphylococcal superinfection is common in eczema, but sudden punched-out erosions with fever on eczematous skin point to HSV.",
+        "B": "These intracytoplasmic inclusions are diagnostic of molluscum contagiosum, which forms umbilicated papules, not punched-out erosions.",
+        "C": "This is eczema herpeticum (Kaposi varicelliform eruption), HSV superimposed on a broken skin barrier; Tzanck smear shows large, multinucleated keratinocytes with nuclear molding and chromatin margination.",
+        "D": "Hyphae suggest a dermatophyte or mold, which do not cause this acute febrile erosive eruption.",
+        "E": "Spirochetes indicate syphilis, which does not cause clustered erosions over eczema in a toddler."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-008",
+      "question": "A 35-year-old man has had 1 week of round lesions on his palms and soles and severe pain of his lips and mouth. He has had similar palm lesions two to three times a year. He and his girlfriend both get cold sores, and his current outbreak began with a cold sore 10 days ago. Examination shows lesions like those shown and erosive stomatitis. Which is the most appropriate way to prevent recurrences?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/008.jpg",
+        "caption": "Representative lesions",
+        "credit": "Slides p. 29"
+      },
+      "answers": {
+        "A": "Benzathine penicillin G monthly",
+        "B": "Imiquimod applied to the lips",
+        "C": "Prednisone at each outbreak",
+        "D": "Terbinafine for 12 weeks",
+        "E": "Valacyclovir taken daily"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Penicillin treats syphilis, which also involves palms and soles but does not cause target lesions after cold sores.",
+        "B": "Imiquimod is an immune modifier used for HPV warts, not HSV suppression.",
+        "C": "Steroids do not prevent the HSV outbreaks that trigger each episode.",
+        "D": "Terbinafine is an antifungal and has no effect on HSV.",
+        "E": "Recurrent erythema multiforme major (target lesions with mucositis) triggered by herpes labialis is prevented by suppressing HSV, e.g. valacyclovir 500 mg daily."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-009",
+      "question": "An 11-month-old girl is brought in because of a new rash. For the past 4 days she had high fevers but was playful and feeding well between doses of acetaminophen. This morning the fever resolved, and pink macules and papules appeared on her trunk and neck. She had one brief generalized seizure on day 2 of the fever. Which virus most likely caused her illness?",
+      "table": [
+        [
+          "Day",
+          "Maximum temperature"
+        ],
+        [
+          "1",
+          "40.2 °C (104.4 °F)"
+        ],
+        [
+          "2",
+          "40.6 °C (105.1 °F)"
+        ],
+        [
+          "3",
+          "40.3 °C (104.5 °F)"
+        ],
+        [
+          "4",
+          "40.1 °C (104.2 °F)"
+        ],
+        [
+          "5",
+          "37.0 °C (98.6 °F)"
+        ]
+      ],
+      "answers": {
+        "A": "Human herpesvirus 6",
+        "B": "Human herpesvirus 7",
+        "C": "Measles virus",
+        "D": "Parvovirus B19",
+        "E": "Rubella virus"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Roseola infantum (exanthem subitum, sixth disease) is HHV-6: 3-5 days of high fever in a well infant, febrile seizures in some, then a rose-pink trunk rash as the fever breaks.",
+        "B": "HHV-7 is associated with pityriasis rosea (herald patch, Christmas-tree pattern) in older children and young adults.",
+        "C": "Measles has a cough, coryza and conjunctivitis prodrome, Koplik spots, and a rash that starts at the hairline while the child is still febrile.",
+        "D": "Erythema infectiosum begins with slapped cheeks, followed by a lacy rash on the extremities, in school-aged children.",
+        "E": "Rubella's rash starts on the face with fever and URI symptoms, not after days of high fever that then resolves."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-010",
+      "question": "A 4-year-old unvaccinated boy has had 3 days of fever, cough, runny nose and red, watery eyes. Examination of his mouth shows the findings in the image. Two days later, red macules and papules appear at his hairline and spread down his body. Which supplement is recommended because low levels raise morbidity and mortality in this infection?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/010.jpg",
+        "caption": "Buccal mucosa",
+        "credit": "Slides p. 75 (Fitzpatrick's Dermatology, 9th ed.)"
+      },
+      "answers": {
+        "A": "Ascorbic acid (vitamin C)",
+        "B": "Cholecalciferol (vitamin D)",
+        "C": "Phytonadione (vitamin K)",
+        "D": "Retinol (vitamin A)",
+        "E": "Zinc"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Vitamin C is not part of measles treatment.",
+        "B": "Vitamin D deficiency causes rickets and osteomalacia; it is not the supplement given in measles.",
+        "C": "Vitamin K is given to newborns to prevent bleeding, not for measles.",
+        "D": "Koplik spots (gray-white buccal papules) during a cough, coryza and conjunctivitis prodrome are pathognomonic for measles; supportive care plus vitamin A is given because low vitamin A is associated with higher morbidity and mortality.",
+        "E": "Zinc is not the supplement the lecture links to measles outcomes."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-011",
+      "question": "A 7-year-old girl with sickle cell disease is brought in for 3 days of extreme fatigue and pallor. Her younger brother had bright red cheeks followed by a lacy rash on his arms last week. She is tachycardic and pale. Laboratory studies are shown. The virus that most likely caused her brother's rash is tropic for which cells?",
+      "table": [
+        [
+          "Test",
+          "Result",
+          "Reference range"
+        ],
+        [
+          "Hemoglobin",
+          "4.9 g/dL",
+          "Baseline 8.5 g/dL"
+        ],
+        [
+          "Reticulocyte count",
+          "0.2%",
+          "Baseline 9%"
+        ],
+        [
+          "Platelets",
+          "248,000/mm³",
+          "150,000-400,000/mm³"
+        ],
+        [
+          "Total bilirubin",
+          "1.1 mg/dL",
+          "0.1-1.2 mg/dL"
+        ]
+      ],
+      "answers": {
+        "A": "B lymphocytes",
+        "B": "Erythroid progenitor cells",
+        "C": "Hepatocytes",
+        "D": "Megakaryocytes",
+        "E": "Splenic macrophages"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "B cells are the target of EBV, which causes infectious mononucleosis, not aplastic crisis.",
+        "B": "Parvovirus B19 (erythema infectiosum, fifth disease) is tropic for erythroid progenitor cells; the reticulocytopenia is usually harmless but causes profound anemia or pancytopenia in at-risk people such as those with sickle cell disease.",
+        "C": "Hepatocyte infection would cause hepatitis with jaundice and high transaminases, not isolated anemia with no reticulocytes.",
+        "D": "Megakaryocyte injury would lower platelets; her problem is a lack of red cell production.",
+        "E": "Splenic sequestration raises reticulocytes as the marrow responds; her reticulocyte count is near zero."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-012",
+      "question": "A newborn boy has bilateral cataracts, fails his hearing screen, and has a continuous machinery murmur. His skin shows many purple papules described as a \"blueberry muffin\" pattern. His mother had no prenatal care. In her 10th week of pregnancy she had fever, headache and a red rash that began on her face, became confluent on her trunk, and cleared in about 3 days; her soft palate had petechial macules. Which virus most likely infected the fetus?",
+      "answers": {
+        "A": "Cytomegalovirus",
+        "B": "Measles virus",
+        "C": "Parvovirus B19",
+        "D": "Rubella virus",
+        "E": "Varicella zoster virus"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Congenital CMV also causes blueberry muffin skin, but the mother's 3-day facial-to-trunk rash with soft palate spots (Forchheimer spots) and the cataracts point to rubella.",
+        "B": "Measles causes a longer illness with cough, coryza, conjunctivitis and Koplik spots, and is not the classic cause of cataracts and deafness at birth.",
+        "C": "Fetal parvovirus infection causes anemia and hydrops, not cataracts, deafness and heart defects.",
+        "D": "Congenital rubella (maternal infection within the first 16 weeks) causes cataracts, deafness, congenital heart defects, CNS abnormalities and blueberry muffin skin from dermal hematopoiesis.",
+        "E": "Varicella embryopathy causes cutaneous scarring, hypoplastic limbs and eye defects, after a vesicular maternal rash."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-013",
+      "question": "A 17-year-old boy has fever, sore throat and tender posterior cervical lymph nodes. He is prescribed amoxicillin for presumed streptococcal pharyngitis. Eight days later he develops an itchy, pink-to-copper morbilliform rash that becomes confluent over pressure points. He has no wheezing or swelling. Laboratory studies are shown. Which is the most appropriate counseling about future antibiotics?",
+      "table": [
+        [
+          "Test",
+          "Result",
+          "Reference range"
+        ],
+        [
+          "WBC",
+          "14,200/mm³",
+          "4,500-11,000/mm³"
+        ],
+        [
+          "Lymphocytes",
+          "62% (many atypical)",
+          "20-40%"
+        ],
+        [
+          "Monospot (heterophile antibody)",
+          "Positive",
+          "Negative"
+        ],
+        [
+          "Rapid strep test",
+          "Negative",
+          "Negative"
+        ]
+      ],
+      "answers": {
+        "A": "He may receive penicillins again in the future",
+        "B": "He must avoid all beta-lactam antibiotics",
+        "C": "He must avoid all penicillins for life",
+        "D": "He needs desensitization before any future penicillin",
+        "E": "He needs penicillin skin testing before any beta-lactam"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "The EBV \"hypersensitivity\" rash, 7-10 days after penicillins (most cases) or cephalosporins during acute EBV, reflects transient drug sensitivity during infection, not allergy.",
+        "B": "The rash reflects increased drug sensitivity during acute EBV infection, not a true allergy, so no class avoidance is needed.",
+        "C": "The lecture states this rash does not preclude future use of the culprit drug.",
+        "D": "Desensitization is for true IgE-mediated allergy, which this is not.",
+        "E": "Testing is unnecessary because the EBV antibiotic rash is not a true allergy."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-014",
+      "question": "A 34-year-old man with HIV who stopped antiretroviral therapy a year ago notices a painless white patch on the side of his tongue (shown). It cannot be scraped off with a tongue blade. Laboratory studies are shown. Which is the most appropriate management?",
+      "table": [
+        [
+          "Test",
+          "Result",
+          "Reference range"
+        ],
+        [
+          "CD4+ count",
+          "540/mm³",
+          "500-1,500/mm³"
+        ],
+        [
+          "HIV viral load",
+          "62,000 copies/mL",
+          "Undetectable"
+        ]
+      ],
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/014.jpg",
+        "caption": "Lateral tongue",
+        "credit": "Slides p. 49"
+      },
+      "answers": {
+        "A": "Excise the lesion surgically",
+        "B": "Perform a biopsy to exclude carcinoma",
+        "C": "Prescribe oral fluconazole",
+        "D": "Prescribe topical corticosteroids",
+        "E": "Start antiretroviral therapy"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Oral hairy leukoplakia has no malignant potential, so excision is not needed.",
+        "B": "The lecture stresses that oral hairy leukoplakia has no malignant potential.",
+        "C": "Fluconazole treats oral candidiasis, whose white plaques scrape off; this lesion does not.",
+        "D": "Steroids do not treat the EBV infection or the underlying immunosuppression.",
+        "E": "Corrugated white plaques with hair-like projections on the lateral tongue are EBV-related oral hairy leukoplakia; it predicts HIV progression without antiviral therapy, and treatment is to begin ART."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-015",
+      "question": "A 58-year-old man who received a kidney transplant 3 years ago develops several violaceous papules and plaques on his legs and trunk over 4 months, like those shown. Biopsy shows a vascular proliferation that stains for HHV-8. His immunosuppression includes tacrolimus, mycophenolate and prednisone. Besides reducing immunosuppression overall, which medication change can reduce HHV-8 lytic replication?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/015.jpg",
+        "caption": "Representative lesions",
+        "credit": "Slides p. 68"
+      },
+      "answers": {
+        "A": "Add oral valganciclovir",
+        "B": "Increase the tacrolimus dose",
+        "C": "Replace mycophenolate with azathioprine",
+        "D": "Replace tacrolimus with cyclosporine",
+        "E": "Replace tacrolimus with sirolimus"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Valganciclovir is the lecture's anti-CMV drug; the lecture's specific step for transplant-associated Kaposi sarcoma is the sirolimus switch.",
+        "B": "More immunosuppression would speed progression; reducing or stopping it helps control the disease.",
+        "C": "Swapping one antiproliferative agent for another does not target HHV-8.",
+        "D": "Changing to another calcineurin inhibitor does not reduce HHV-8 lytic replication.",
+        "E": "Immunosuppressive-medication-associated Kaposi sarcoma behaves like AIDS-associated disease; reducing immunosuppression and switching tacrolimus to sirolimus can reduce HHV-8 lytic replication."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-016",
+      "question": "A 9-year-old girl has had skin-colored to pink papules on her face for 4 months (shown). Each papule has a small central dimple. Her mother says new papules appear in lines wherever the girl scratches. Her younger brother has similar lesions. A shave biopsy of one papule is done. Which finding is most likely?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/016.jpg",
+        "caption": "The patient's face",
+        "credit": "Slides p. 84"
+      },
+      "answers": {
+        "A": "Enlarged nuclei with nuclear \"owl's eye\" inclusions",
+        "B": "Eosinophilic intracytoplasmic viral inclusions",
+        "C": "Koilocytes with perinuclear clearing in the upper epidermis",
+        "D": "Multinucleated keratinocytes with nuclear molding",
+        "E": "Pigmented round \"copper penny\" bodies"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Owl's eye nuclear inclusions are the histologic sign of CMV.",
+        "B": "Umbilicated papules spreading by Koebnerization with scratching are molluscum contagiosum; biopsy shows Henderson-Patterson bodies.",
+        "C": "Koilocytes are the cytopathic effect of HPV in warts, which are not umbilicated.",
+        "D": "These are the herpesvirus changes seen on Tzanck smear of HSV or VZV vesicles.",
+        "E": "Copper penny bodies are seen in chromoblastomycosis, a slow fungal infection of the legs in rural workers."
+      },
+      "explanationImage": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/016-exp.jpg",
+        "caption": "Follicle-based papule filled with eosinophilic intracytoplasmic inclusions (Henderson-Patterson bodies)",
+        "credit": "Slides p. 85"
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-017",
+      "question": "A 4-year-old boy is brought in because his thumbnail is lifting off, as shown, and two toenails are loose. Six weeks ago he had fever, painful sores in his mouth and small vesicles on his palms, soles and buttocks; several classmates were ill at the same time. Which virus family most likely caused his earlier illness?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/017.jpg",
+        "caption": "The patient's thumbnail",
+        "credit": "Slides p. 88"
+      },
+      "answers": {
+        "A": "Herpesviridae",
+        "B": "Paramyxoviridae",
+        "C": "Parvoviridae",
+        "D": "Picornaviridae",
+        "E": "Poxviridae"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Herpesviruses cause grouped vesicles and ulcers but not the outbreak of hand, foot and mouth lesions followed by nail shedding.",
+        "B": "Measles is a paramyxovirus; it causes a cephalocaudal morbilliform rash and Koplik spots, not palm and sole vesicles.",
+        "C": "Parvovirus B19 causes slapped cheeks and a lacy rash, not oral and acral vesicles.",
+        "D": "Hand-foot-mouth disease is caused by coxsackievirus (a picornavirus, ssRNA; A6, A16, E71); onychomadesis follows when nail matrix growth arrests during infection and new nail pushes the old plate off.",
+        "E": "Poxviruses cause molluscum contagiosum and mpox; neither causes onychomadesis."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-018",
+      "question": "A 62-year-old man with poorly controlled diabetes is admitted to the ICU with pneumonia. On hospital day 2, a purpuric patch appears where an EKG lead was removed (shown). Over the next 6 hours it enlarges and becomes eroded. Laboratory studies are shown. Which is the most appropriate next step while the workup proceeds?",
+      "table": [
+        [
+          "Test",
+          "Result",
+          "Reference range"
+        ],
+        [
+          "Glucose",
+          "412 mg/dL",
+          "70-100 mg/dL"
+        ],
+        [
+          "Bicarbonate",
+          "14 mEq/L",
+          "22-28 mEq/L"
+        ],
+        [
+          "Serum ketones",
+          "Positive",
+          "Negative"
+        ],
+        [
+          "Creatinine",
+          "2.1 mg/dL",
+          "0.6-1.2 mg/dL"
+        ]
+      ],
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/018.jpg",
+        "caption": "Lesion at the former EKG lead site",
+        "credit": "Slides p. 103"
+      },
+      "answers": {
+        "A": "IV vancomycin and warm compresses",
+        "B": "Oral fluconazole and outpatient follow-up",
+        "C": "Surgery plus IV amphotericin B",
+        "D": "Terbinafine for 12 weeks",
+        "E": "Topical clotrimazole and observation"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Vancomycin covers gram-positive bacteria and would not treat an angioinvasive mold.",
+        "B": "Fluconazole does not cover Mucor, and this rapidly spreading infection cannot wait.",
+        "C": "A rapidly enlarging purpuric lesion at a skin break in a diabetic, ill patient is an angioinvasive fungus such as zygomycosis (Mucor, Rhizopus, Absidia); it is an emergency treated with empiric IV amphotericin B and prompt surgical removal, and frozen section gives a rapid diagnosis.",
+        "D": "Terbinafine is used for slow infections such as chromoblastomycosis, not an emergency like this.",
+        "E": "Topical therapy cannot treat an angioinvasive infection that spreads over hours."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-019",
+      "question": "A 36-year-old man with AIDS (CD4 count 28/mm³) who is not taking antiretroviral therapy has had 3 weeks of headache and 2 weeks of small papules on his face, some with a central dimple (shown). He keeps racing pigeons on his apartment roof. Biopsy of a papule shows round, encapsulated yeast. Which organism is most likely?",
+      "table": [
+        [
+          "Test",
+          "Result",
+          "Reference range"
+        ],
+        [
+          "CD4+ count",
+          "28/mm³",
+          "500-1,500/mm³"
+        ],
+        [
+          "HIV viral load",
+          "310,000 copies/mL",
+          "Undetectable"
+        ]
+      ],
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/019.jpg",
+        "caption": "The patient's face",
+        "credit": "Slides p. 97"
+      },
+      "answers": {
+        "A": "Aspergillus fumigatus",
+        "B": "Cryptococcus neoformans",
+        "C": "Molluscum contagiosum virus",
+        "D": "Rhizopus species",
+        "E": "Treponema pallidum"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Aspergillus is an angioinvasive mold that causes purpuric lesions in neutropenic or transplant patients, not encapsulated yeast in molluscum-like papules.",
+        "B": "Cryptococcus (carried by pigeons) usually starts in the lungs of patients with AIDS or severe immunosuppression; skin lesions are often molluscum-like, and the headache suggests the feared CNS involvement.",
+        "C": "Molluscum causes umbilicated papules too, but a biopsy would show Henderson-Patterson bodies, not yeast, and it does not cause headache.",
+        "D": "Rhizopus is a zygomycete that causes rapidly spreading purpuric lesions, especially in diabetes.",
+        "E": "Syphilis causes a chancre and a palm and sole rash, not yeast forms on biopsy."
+      }
+    },
+    {
+      "id": "msk-viral-fungal-and-other-infections-that-affect-the-skin-020",
+      "question": "A 22-year-old woman has had 3 days of fever and pain that moved from her right knee to her left wrist and ankle. Her symptoms began during her menstrual period. Examination shows tenderness and swelling along the extensor tendons of the left wrist and a few pustules on her hands, some with necrotic centers (shown). She has a new sexual partner. Which is the most appropriate treatment?",
+      "image": {
+        "src": "images/viral-fungal-and-other-infections-that-affect-the-skin/020.jpg",
+        "caption": "The patient's hands",
+        "credit": "Slides p. 111"
+      },
+      "answers": {
+        "A": "Benzathine penicillin G",
+        "B": "Ceftriaxone",
+        "C": "Oral valacyclovir",
+        "D": "Topical mupirocin",
+        "E": "Voriconazole"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Penicillin G treats syphilis, whose secondary rash is non-itchy macules on the palms, soles and trunk without migratory arthritis and necrotic pustules.",
+        "B": "Migratory polyarthritis, tenosynovitis and a few necrotic pustules on the hands, starting during menses, are disseminated gonococcemia; treatment is a third-generation cephalosporin, specifically ceftriaxone.",
+        "C": "Valacyclovir treats HSV and VZV, which cause grouped vesicles, not septic arthritis-tenosynovitis.",
+        "D": "Topical therapy cannot treat a disseminated bacterial infection.",
+        "E": "Voriconazole treats invasive fungal infections such as aspergillosis and cryptococcosis."
+      }
+    }
+  ]
+}

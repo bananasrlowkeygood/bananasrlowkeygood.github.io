@@ -47,6 +47,21 @@
       ]
     },
     {
+      "file": "common-dermatologic-conditions-in-adults.json",
+      "name": "Common Dermatologic Conditions in Adults",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.17-CM-Common-Dermatologic-Conditions-in-Adults---Notes-ae3b900d5d.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.17-CM-Common-Dermatologic-Conditions-in-Adults---Slides-e2f94b1ba6.pdf"
+        }
+      ]
+    },
+    {
       "file": "common-lower-limb-musculoskeletal-injuries.json",
       "name": "Common Lower Limb Musculoskeletal Injuries",
       "count": 20,
@@ -73,6 +88,36 @@
         {
           "label": "slides",
           "file": "12.11-CM-Common-Upper-Limb-MSK-Injuries---Slides-75c73b869c.pdf"
+        }
+      ]
+    },
+    {
+      "file": "cutaneous-manifestations-of-systemic-disease.json",
+      "name": "Cutaneous Manifestations of Systemic Disease",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.18-CM-Cutaneous-Manifestations-of-Systemic-Disease---Notes-405152410e.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.18-CM-Cutaneous-Manifestations-of-Systemic-Disease---Slides-0ae0f1ee69.pdf"
+        }
+      ]
+    },
+    {
+      "file": "dermatopathology-cases.json",
+      "name": "Dermatopathology Cases",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.17-CM-Dermatopathology-Cases---Notes-b9fe6ee696.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.17-CM-Dermatopathology-Cases---Slides-7725037e4d.pdf"
         }
       ]
     },
@@ -197,6 +242,21 @@
       ]
     },
     {
+      "file": "introduction-to-dermatology-and-description-of-skin-lesions.json",
+      "name": "Introduction to Dermatology and Description of Skin Lesions",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.15-CM-Introduction-to-Dermatology-and-Description-of-Skin-Lesions---Notes-3664959522.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.15-CM-Introduction-to-Dermatology-and-Description-of-Skin-Lesions---Slides-009e85401a.pdf"
+        }
+      ]
+    },
+    {
       "file": "leg-and-foot.json",
       "name": "The Leg and Foot",
       "count": 20,
@@ -212,6 +272,21 @@
       ]
     },
     {
+      "file": "melanoma-and-familial-skin-cancer-syndromes.json",
+      "name": "Melanoma and Familial Skin Cancer Syndromes",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.15-CM-Melanoma-and-Familial-Skin-Cancer-Syndromes---Notes-e70c07e888.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.15-CM-Melanoma-and-Familial-Skin-Cancer-Syndromes---Slides-d67bcee152.pdf"
+        }
+      ]
+    },
+    {
       "file": "metabolic-bone-disease.json",
       "name": "Metabolic Bone Disease",
       "count": 20,
@@ -223,6 +298,21 @@
         {
           "label": "slides",
           "file": "12.01-CM-Metabolic-Bone-Disease---Slides-eb22fd7905.pdf"
+        }
+      ]
+    },
+    {
+      "file": "non-melanoma-skin-cancer.json",
+      "name": "Non-Melanoma Skin Cancer",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.15-CM-Non-Melanoma-Skin-Cancer---Notes-7932b51604.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.15-CM-Non-Melanoma-Skin-Cancer---Slides-a90e46389c.pdf"
         }
       ]
     },
@@ -282,6 +372,21 @@
       ]
     },
     {
+      "file": "papulosquamous-psoriasis-and-atopic-dermatitis.json",
+      "name": "Papulosquamous - Psoriasis & Atopic Dermatitis",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.18-CM-Papulosquamous-Psoriasis-and-Atopic-Dermatitis---Notes-2f564900af.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.18-CM-Papulosquamous-Psoriasis-and-Atopic-Dermatitis---Slides-4fef1e5434.pdf"
+        }
+      ]
+    },
+    {
       "file": "pathology-of-primary-bone-tumors.json",
       "name": "Pathology of Primary Bone Tumors",
       "count": 20,
@@ -327,6 +432,21 @@
       ]
     },
     {
+      "file": "viral-fungal-and-other-infections-that-affect-the-skin.json",
+      "name": "Viral, Fungal, and Other Infections That Affect the Skin",
+      "count": 20,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "12.17-CM-Viral-Fungal-and-Other-Infections-That-Affect-the-Skin---Notes-209e973ace.pdf"
+        },
+        {
+          "label": "slides",
+          "file": "12.17-CM-Viral-Fungal-and-Other-Infections-That-Affect-the-Skin---Slides-4e2d707c7e.pdf"
+        }
+      ]
+    },
+    {
       "file": "week-1-cbl.json",
       "name": "CBL Week 1: Osteoporosis and Hip Fracture",
       "count": 40,
@@ -334,6 +454,28 @@
         {
           "label": "notes",
           "file": "CBL-Week-1-Osteoporosis-and-Hip-Fracture---Notes-8ac6f89b1b.pdf"
+        }
+      ]
+    },
+    {
+      "file": "week-2-cbl.json",
+      "name": "CBL Week 2: Low Back Pain",
+      "count": 40,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "CBL-Week-2-Low-Back-Pain---Notes-fd115a3c18.pdf"
+        }
+      ]
+    },
+    {
+      "file": "week-3-cbl.json",
+      "name": "CBL Week 3: Skin Cancer and Zoster in Transplant",
+      "count": 40,
+      "pdfs": [
+        {
+          "label": "notes",
+          "file": "CBL-Week-3-Skin-Cancer-and-Zoster-in-Transplant---Notes-eb6aca50ed.pdf"
         }
       ]
     }

@@ -1,0 +1,594 @@
+{
+  "lecture": "Cutaneous Manifestations of Systemic Disease",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "questions": [
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-001",
+      "question": "A 24-year-old man with poorly controlled epilepsy was started on a new antiseizure medication 2 weeks ago. He now has fever, conjunctivitis, painful oral erosions, and a tender rash that began on his trunk as dusky macules and within a day progressed to flaccid bullae and sloughing over about 35% of his body surface area. Gentle rubbing of normal-appearing skin produces a blister. Which of the following is the most appropriate next step in management?",
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/001.jpg",
+        "caption": "Skin of the patient on admission",
+        "credit": "Slides p. 17"
+      },
+      "answers": {
+        "A": "Discontinue the new drug and transfer to a burn unit",
+        "B": "Give oral valacyclovir and topical steroids at home",
+        "C": "Prescribe oral azithromycin and supportive care",
+        "D": "Start IV sodium thiosulfate and low-calcium dialysis",
+        "E": "Start oral dapsone and a gluten-free diet"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "This is TEN (detachment >30% BSA, positive Nikolsky sign, mucositis 1-3 weeks after an aromatic anticonvulsant); stopping the culprit drug and burn-unit supportive care (fluids, wound care, airway and eye protection) are the mainstay.",
+        "B": "Antivirals treat HSV-triggered erythema multiforme, which has fixed acral targets and does not progress to widespread sloughing.",
+        "C": "A macrolide plus supportive care is the approach to Mycoplasma-induced EM or RIME, not a drug-induced epidermal necrolysis.",
+        "D": "Sodium thiosulfate and low-calcium dialysis treat calciphylaxis, which causes painful retiform purpura and necrotic ulcers in ESRD.",
+        "E": "Dapsone and a gluten-free diet treat dermatitis herpetiformis, an itchy grouped vesicular eruption, not TEN."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-002",
+      "question": "A 38-year-old woman develops a painful, widespread blistering eruption with oral and genital erosions 10 days after starting trimethoprim-sulfamethoxazole for a urinary tract infection. Skin biopsy shows necrotic keratinocytes throughout the epidermis with sparse inflammation. Which of the following mechanisms best explains the keratinocyte death in her condition?",
+      "answers": {
+        "A": "CD8+ T cell-mediated apoptosis via Fas-FasL binding",
+        "B": "Complement activation by IgG immune complexes in venules",
+        "C": "IgA autoantibodies to tissue transglutaminase",
+        "D": "IgE-mediated mast cell degranulation",
+        "E": "Light-chain protein deposition in vessel walls"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "SJS/TEN, most often from sulfonamides, is a CD8+ cytotoxic T-cell type IV reaction in which Fas-FasL binding drives keratinocyte apoptosis; IVIG's anti-Fas antibodies target this step.",
+        "B": "IgG immune complexes in postcapillary venules (type III) cause leukocytoclastic vasculitis and palpable purpura, not epidermal necrosis.",
+        "C": "IgA against transglutaminase deposits in the dermal papillae in dermatitis herpetiformis, producing itchy grouped vesicles.",
+        "D": "IgE-mediated (type I) reactions cause urticaria and anaphylaxis within minutes, not delayed full-thickness epidermal necrosis.",
+        "E": "AL light-chain deposition in vessel walls causes the pinch purpura of systemic amyloidosis, not blistering."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-003",
+      "question": "A 61-year-old man started allopurinol for gout 3 weeks ago. He now has tender dusky patches on the trunk that are rapidly evolving into flaccid bullae and sheet-like sloughing, with painful hemorrhagic crusting of the lips. Nikolsky sign is positive. A skin biopsy is taken to distinguish his condition from staphylococcal scalded skin syndrome. Which of the following findings is most likely?",
+      "explanationImage": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/003-exp.jpg",
+        "caption": "Detachment of a necrotic epidermis from the dermis in SJS/TEN",
+        "credit": "Slides p. 18"
+      },
+      "answers": {
+        "A": "Full-thickness epidermal necrosis",
+        "B": "Granular IgA deposits in the dermal papillae",
+        "C": "Neutrophilic microabscesses in the dermal papillae",
+        "D": "Non-caseating granulomas with minimal inflammation",
+        "E": "Subcorneal split with an otherwise intact epidermis"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Drug-induced SJS/TEN shows broad full-thickness necrosis of the epidermis with minimal perivascular lymphocytic inflammation (less than EM).",
+        "B": "Granular IgA in the dermal papillae on DIF is the hallmark of dermatitis herpetiformis.",
+        "C": "Neutrophilic papillary microabscesses are the H&E finding of dermatitis herpetiformis.",
+        "D": "Naked non-caseating granulomas define sarcoidosis.",
+        "E": "A subcorneal blister high in the epidermis is the finding in staphylococcal scalded skin syndrome, the main mimic of TEN."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-004",
+      "question": "A 52-year-old man is admitted with toxic epidermal necrolysis involving 40% of his body surface area after starting carbamazepine. He has no history of cancer. Admission findings are shown. What is his SCORTEN score?",
+      "table": [
+        [
+          "Parameter",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Pulse",
+          "126/min",
+          "60-100/min"
+        ],
+        [
+          "BUN",
+          "34 mg/dL",
+          "7-20 mg/dL"
+        ],
+        [
+          "Glucose",
+          "180 mg/dL",
+          "70-100 mg/dL"
+        ],
+        [
+          "Bicarbonate",
+          "18 mmol/L",
+          "22-28 mmol/L"
+        ],
+        [
+          "Body surface area detached",
+          "40%",
+          "n/a"
+        ]
+      ],
+      "answers": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "This undercounts; age, BUN, pulse, bicarbonate and BSA each meet SCORTEN cutoffs.",
+        "B": "This undercounts; five of the seven features are present.",
+        "C": "This undercounts; age ≥40, BUN >28 mg/dL, pulse ≥120/min, bicarbonate <20 mmol/L and BSA >10% each score a point.",
+        "D": "This misses one feature; glucose (180 mg/dL) is the only laboratory value below its cutoff of >252 mg/dL, and he has no malignancy.",
+        "E": "One point each for age ≥40, BUN >28 mg/dL, pulse ≥120/min, bicarbonate <20 mmol/L and BSA >10% gives 5; a SCORTEN of ≥5 predicts about 90% mortality."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-005",
+      "question": "An otherwise healthy 19-year-old man has had an asymptomatic rash on both palms for 3 days. Each lesion has three concentric zones. Two days before the rash appeared he had a cluster of painful blisters at the edge of his upper lip. He takes no medications and has no fever, dysphagia, or oral or genital ulcers. Which of the following is the most appropriate treatment?",
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/005.jpg",
+        "caption": "The patient's palm",
+        "credit": "Slides p. 5"
+      },
+      "answers": {
+        "A": "IV immunoglobulin",
+        "B": "Oral azithromycin",
+        "C": "Oral dapsone",
+        "D": "Oral prednisone",
+        "E": "Oral valacyclovir"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "IVIG is a controversial therapy for SJS/TEN; EM does not progress to SJS/TEN and does not need it.",
+        "B": "A macrolide is used when Mycoplasma pneumoniae triggers EM or RIME; the cold sore points to HSV.",
+        "C": "Dapsone treats dermatitis herpetiformis and some leukocytoclastic vasculitis, not erythema multiforme.",
+        "D": "Systemic steroids are reserved for select severe EM major and do not necessarily shorten EM; this is mild EM minor.",
+        "E": "This is EM minor triggered by HSV (the most common trigger); treating the underlying infection with acyclovir or valacyclovir can hasten resolution of this self-limited reaction."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-006",
+      "question": "A 14-year-old boy has had a dry cough and low-grade fever for 10 days. Over the past 3 days he has developed painful erosions of the lips and buccal mucosa, bilateral conjunctivitis, and urethral erosions. Skin examination shows only a few atypical targets on the trunk. He takes no medications. Chest x-ray shows patchy interstitial infiltrates. Which of the following is the most likely trigger of his eruption?",
+      "answers": {
+        "A": "Herpes simplex virus",
+        "B": "Human herpesvirus 8",
+        "C": "Mycoplasma pneumoniae",
+        "D": "Staphylococcus aureus",
+        "E": "Streptococcus pyogenes"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "HSV is the classic trigger of erythema multiforme, which features acral target lesions with little mucosal disease, not mucosa-predominant disease.",
+        "B": "HHV-8 causes Kaposi sarcoma, violaceous vascular papules and plaques.",
+        "C": "Mucositis at ≥2 sites with minimal skin rash (few truncal atypical targets) after an atypical pneumonia, without drug exposure, is RIME; its prototype is MIRM, Mycoplasma-induced rash and mucositis.",
+        "D": "S. aureus toxin causes staphylococcal scalded skin syndrome, which spares mucosa and shows a subcorneal split.",
+        "E": "Strep pharyngitis is the most common identifiable cause of erythema nodosum, which presents with tender shin nodules."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-007",
+      "question": "A 30-year-old man has had four episodes of target lesions on his hands and feet over the past year. Each episode was preceded a few days earlier by a cold sore, lasted about 2-3 weeks, and resolved without scarring. There has never been significant mucosal involvement. He asks how to prevent further episodes. Which of the following is the most appropriate recommendation?",
+      "answers": {
+        "A": "Daily oral valacyclovir",
+        "B": "Gluten-free diet",
+        "C": "Long-term oral prednisone",
+        "D": "Monthly IV immunoglobulin",
+        "E": "Oral colchicine"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Recurrent HSV-associated erythema multiforme is prevented by antiviral prophylaxis, which suppresses the triggering HSV outbreaks.",
+        "B": "A gluten-free diet controls dermatitis herpetiformis, which is gluten driven, not HSV driven.",
+        "C": "Systemic steroids are reserved for select severe EM major and do not prevent HSV reactivation.",
+        "D": "IVIG is a controversial acute therapy for SJS/TEN, not prophylaxis for recurrent EM.",
+        "E": "Colchicine inhibits neutrophil chemotaxis and is used for leukocytoclastic vasculitis, not EM."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-008",
+      "question": "A 27-year-old woman of Finnish ancestry has intensely itchy, symmetric, grouped papules and vesicles on her elbows, knees, and buttocks, with many excoriations. She also reports bloating and intermittent non-bloody diarrhea. Lesional H&E biopsy shows a subepidermal blister with neutrophils. Which of the following is most likely to be seen on direct immunofluorescence of perilesional skin?",
+      "explanationImage": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/008-exp.jpg",
+        "caption": "Granular IgA in the dermal papillae on direct immunofluorescence",
+        "credit": "Slides p. 26"
+      },
+      "answers": {
+        "A": "Intercellular IgG throughout the epidermis",
+        "B": "Linear IgG along the basement membrane",
+        "C": "Papillary dermal granular IgA",
+        "D": "Perivascular IgA in dermal vessel walls",
+        "E": "Perivascular IgG and C3 in venules"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Intercellular IgG is the pattern of pemphigus, an intraepidermal blistering disease without gluten sensitivity.",
+        "B": "Linear basement membrane IgG is the pattern of bullous pemphigoid, an autoimmune blistering disease of older adults.",
+        "C": "Dermatitis herpetiformis shows granular IgA deposition in the dermal papillae (at the DEJ) on DIF of perilesional skin, reflecting IgA against transglutaminase in a patient with gluten-sensitive enteropathy.",
+        "D": "Perivascular IgA in vessel walls diagnoses IgA vasculitis (HSP), which presents as palpable purpura, not grouped vesicles.",
+        "E": "IgG immune complexes and complement in postcapillary venules underlie leukocytoclastic vasculitis."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-009",
+      "question": "A 45-year-old man with dermatitis herpetiformis diagnosed 15 years ago has never followed a gluten-free diet. He now has weight loss, abdominal pain, and night sweats. His serum tissue transglutaminase IgA level is markedly elevated. Which of the following malignancies is he at greatest increased risk for because of his skin disease?",
+      "answers": {
+        "A": "Acute myeloid leukemia",
+        "B": "Enteropathy-associated T-cell lymphoma",
+        "C": "Kaposi sarcoma",
+        "D": "Multiple myeloma",
+        "E": "Squamous cell carcinoma of skin"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "AML is associated with pyoderma gangrenosum, not dermatitis herpetiformis.",
+        "B": "Chronic antigenic stimulation of the gut in dermatitis herpetiformis and celiac disease raises the risk of enteropathy-associated T-cell lymphoma of the small bowel; a high tTG level indicates poor dietary compliance.",
+        "C": "Kaposi sarcoma is an HHV-8 vascular neoplasm of HIV and immunosuppression.",
+        "D": "Multiple myeloma underlies AL amyloidosis, not dermatitis herpetiformis.",
+        "E": "Cutaneous SCC can cause chronic ulcers but is not linked to gluten-sensitive enteropathy."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-010",
+      "question": "A 58-year-old man has a rash on both lower legs 10 days after starting amoxicillin for sinusitis. The lesions are non-blanching, raised, and can be felt on palpation. He also has mild ankle pain. Biopsy shows perivascular neutrophils, nuclear fragmentation of leukocytes, and fibrinoid degeneration of small vessel walls. Which of the following best describes the mechanism of his rash?",
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/010.jpg",
+        "caption": "Rash on the patient's leg",
+        "credit": "Slides p. 32"
+      },
+      "answers": {
+        "A": "Calcification and thrombosis of small arteries",
+        "B": "CD8+ T-cell attack on keratinocytes",
+        "C": "IgE-mediated mast cell degranulation",
+        "D": "IgG immune complex deposition in postcapillary venules",
+        "E": "Non-caseating granulomatous inflammation"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Calcification and thrombosis of small arteries is calciphylaxis, which causes retiform purpura and necrotic ulcers in ESRD.",
+        "B": "CD8+ T cells killing keratinocytes is the type IV mechanism of SJS/TEN and EM, not a vasculitis.",
+        "C": "Type I hypersensitivity causes urticaria; it does not produce leukocytoclasis or fibrinoid vessel damage.",
+        "D": "This is leukocytoclastic vasculitis, a type III reaction: IgG immune complexes in postcapillary venules activate complement, producing palpable purpura on the legs; β-lactam antibiotics are a classic trigger.",
+        "E": "Naked non-caseating granulomas are the histology of sarcoidosis."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-011",
+      "question": "A 6-year-old boy is brought in with a rash on his legs and buttocks, a swollen painful knee, and colicky abdominal pain. Two weeks ago he had an upper respiratory infection. Examination shows palpable purpura. Urinalysis shows microscopic hematuria. Skin biopsy shows leukocytoclastic vasculitis. Which of the following findings on direct immunofluorescence would confirm the specific diagnosis?",
+      "answers": {
+        "A": "Granular IgA in the dermal papillae",
+        "B": "Intercellular IgG in the epidermis",
+        "C": "Linear C3 along the basement membrane",
+        "D": "No immunoreactant deposition",
+        "E": "Perivascular IgA deposition"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Granular IgA in the dermal papillae is dermatitis herpetiformis, an itchy grouped vesicular eruption.",
+        "B": "Intercellular epidermal IgG is the pattern of pemphigus, not a vasculitis.",
+        "C": "Linear basement membrane deposits indicate bullous pemphigoid, not vasculitis.",
+        "D": "A negative DIF would not separate IgA vasculitis from other LCV; the reason to always obtain DIF in LCV is to look for IgA.",
+        "E": "IgA vasculitis (Henoch-Schönlein purpura) is LCV caused by IgA immune complexes; perivascular IgA on DIF makes the diagnosis in this child aged 3-10 with purpura, arthritis, abdominal pain and hematuria after a URI."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-012",
+      "question": "A 52-year-old man is diagnosed with IgA vasculitis after developing palpable purpura on his legs and buttocks, arthralgias, and abdominal pain. His skin, joint, and GI symptoms improve with systemic corticosteroids. Current values are shown. Which of the following is the most appropriate follow-up plan?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Creatinine",
+          "1.0 mg/dL",
+          "0.6-1.2 mg/dL"
+        ],
+        [
+          "Urinalysis, RBC",
+          "3/hpf",
+          "0-2/hpf"
+        ],
+        [
+          "Urinalysis, protein",
+          "Trace",
+          "Negative"
+        ]
+      ],
+      "answers": {
+        "A": "Annual skin examination only",
+        "B": "Repeat skin biopsy in 1 month",
+        "C": "Serial ASO titers for 3 months",
+        "D": "Serial urinalysis and creatinine for 6 months",
+        "E": "Weekly serum tissue transglutaminase"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Skin findings resolve without predicting renal outcome; adults have a much higher risk of chronic renal impairment that needs active monitoring.",
+        "B": "The diagnosis is already made; repeat biopsy does not detect delayed renal involvement.",
+        "C": "ASO titers support streptococcal infection (e.g., erythema nodosum work-up) and do not track IgA vasculitis.",
+        "D": "Renal involvement in IgA vasculitis can be delayed and immunosuppression may not prevent it, so UA and creatinine are monitored for up to 6 months; adults have about 30% risk of chronic renal impairment versus 1-3% in children.",
+        "E": "Tissue transglutaminase tracks gluten exposure in dermatitis herpetiformis and celiac disease, not vasculitis."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-013",
+      "question": "A 62-year-old obese woman with end-stage renal disease on hemodialysis takes warfarin for atrial fibrillation. Over 6 weeks, painful violaceous net-like patches on her thighs have become stellate purpura and then black necrotic ulcers with eschar. Laboratory values are shown. Which of the following is the most appropriate treatment?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Calcium",
+          "10.6 mg/dL",
+          "8.5-10.5 mg/dL"
+        ],
+        [
+          "Phosphate",
+          "7.8 mg/dL",
+          "2.5-4.5 mg/dL"
+        ],
+        [
+          "PTH",
+          "880 pg/mL",
+          "10-65 pg/mL"
+        ],
+        [
+          "Albumin",
+          "2.9 g/dL",
+          "3.5-5.0 g/dL"
+        ]
+      ],
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/013.jpg",
+        "caption": "Thigh lesion photographed over several weeks",
+        "credit": "Slides p. 36"
+      },
+      "answers": {
+        "A": "Increase warfarin dose",
+        "B": "Intravenous sodium thiosulfate",
+        "C": "Oral dapsone",
+        "D": "Oral vitamin D and calcium supplements",
+        "E": "Topical corticosteroids"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Warfarin is a risk factor: it inhibits the vitamin K-dependent Gla protein that normally prevents arterial calcium deposition.",
+        "B": "This is calciphylaxis (calcific uremic arteriolopathy); IV sodium thiosulfate, a chelating agent that increases solubility of calcium deposits, plus correction of calcium, phosphate and PTH and wound care, is the treatment.",
+        "C": "Dapsone treats neutrophilic diseases such as dermatitis herpetiformis and LCV, not vascular calcification.",
+        "D": "Calcium and vitamin D are themselves risk factors that worsen the abnormal calcium-phosphate homeostasis driving calciphylaxis.",
+        "E": "Corticosteroids are a risk factor for calciphylaxis and do nothing for the arterial calcification and thrombosis."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-014",
+      "question": "A 66-year-old man has a 4-month-old painless ulcer on his left lower leg that has not improved with local wound care and a course of oral cephalexin. He has no diabetes, and his pedal pulses are normal. The ulcer is 3 cm with a rolled edge and a clean base. Which of the following is the most appropriate next step in evaluation?",
+      "answers": {
+        "A": "Empiric course of systemic corticosteroids",
+        "B": "Serum tissue transglutaminase",
+        "C": "Skin biopsy with swab and tissue cultures",
+        "D": "Surgical debridement without biopsy",
+        "E": "Topical antibiotic for another 4 weeks"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Steroids are first-line for pyoderma gangrenosum, but PG is a diagnosis of exclusion; starting them before ruling out infection or cancer could worsen infection.",
+        "B": "tTG is used in dermatitis herpetiformis and celiac disease, not in the work-up of a chronic ulcer.",
+        "C": "Every ulcer of unknown cause, especially long-standing or treatment-resistant, needs a biopsy, swab culture and tissue culture to sort through infection, neoplasm (BCC, SCC, melanoma, lymphoma), vasculitis/vasculopathy and pyoderma gangrenosum.",
+        "D": "Debridement without a diagnosis risks missing a malignancy and would worsen pyoderma gangrenosum through pathergy.",
+        "E": "Continuing empiric treatment delays diagnosis of an ulcer that has already failed therapy."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-015",
+      "question": "A 35-year-old woman with ulcerative colitis well controlled on adalimumab noticed a tender pustule on her lower leg after bumping it on a table. Over 2 weeks it became a rapidly expanding, painful ulcer with an undermined gunmetal gray border and a cribriform base. Biopsy shows dense neutrophilic inflammation; tissue cultures are negative. Which of the following is the most appropriate initial treatment?",
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/015.jpg",
+        "caption": "An ulcer similar to the patient's",
+        "credit": "Slides p. 44"
+      },
+      "answers": {
+        "A": "Intravenous sodium thiosulfate",
+        "B": "Oral valacyclovir",
+        "C": "Prolonged IV antibiotics",
+        "D": "Surgical debridement of the ulcer",
+        "E": "Systemic corticosteroids"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Sodium thiosulfate treats calciphylaxis, which has retiform purpura and eschar in ESRD rather than an undermined neutrophilic ulcer.",
+        "B": "Antivirals treat HSV and HSV-associated EM, not a sterile neutrophilic ulcer.",
+        "C": "Cultures are negative; antibiotics are only for superimposed wound infection in pyoderma gangrenosum.",
+        "D": "Debridement is contraindicated in pyoderma gangrenosum because trauma enlarges the ulcer (pathergy).",
+        "E": "Pyoderma gangrenosum, associated most with ulcerative colitis and triggered by minor trauma (pathergy), is treated first-line with corticosteroids, plus immunosuppressants and non-adherent dressings."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-016",
+      "question": "A 66-year-old man has 6 months of fatigue, leg swelling, and numbness of the first three fingers of both hands. Purpura appears around his eyes after coughing, and he has waxy papules on the eyelids. His tongue is enlarged with lateral indentations. Laboratory values are shown. Which of the following findings is most likely on abdominal fat pad aspiration?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Urine protein",
+          "6.2 g/24 h",
+          "<0.15 g/24 h"
+        ],
+        [
+          "Serum albumin",
+          "2.4 g/dL",
+          "3.5-5.0 g/dL"
+        ],
+        [
+          "Serum free λ light chain",
+          "310 mg/L",
+          "5.7-26.3 mg/L"
+        ],
+        [
+          "Echocardiogram",
+          "Thickened ventricular walls, restrictive filling",
+          "Normal"
+        ]
+      ],
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/016.jpg",
+        "caption": "Periorbital skin of the patient",
+        "credit": "Slides p. 49"
+      },
+      "answers": {
+        "A": "Fibrinoid necrosis with leukocytoclasis",
+        "B": "Granular IgA deposits in dermal papillae",
+        "C": "Non-caseating naked granulomas",
+        "D": "Polarized apple-green birefringence with Congo red",
+        "E": "Spongiform keratinocyte necrosis"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Fibrinoid vessel wall damage with leukocytoclasis is leukocytoclastic vasculitis, which causes palpable purpura on the legs.",
+        "B": "Granular papillary IgA is dermatitis herpetiformis.",
+        "C": "Naked granulomas are sarcoidosis, which does not cause macroglossia or nephrotic syndrome.",
+        "D": "Primary systemic (AL) amyloidosis from a plasma cell dyscrasia deposits light-chain protein that shows apple-green color under polarized light with Congo red; fat pad aspiration or rectal biopsy can diagnose it when skin is spared.",
+        "E": "Keratinocyte necrosis is the epidermal finding of EM and SJS/TEN, not a fat pad finding."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-017",
+      "question": "A 38-year-old man with untreated HIV infection has multiple painless violaceous papules and plaques on his legs and a purple patch on his hard palate. He recently had melena. Laboratory values are shown. Which of the following is the causative agent of his skin lesions?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "CD4+ T cells",
+          "90/μL",
+          "500-1500/μL"
+        ],
+        [
+          "HIV viral load",
+          "210,000 copies/mL",
+          "Undetectable"
+        ],
+        [
+          "Hemoglobin",
+          "10.1 g/dL",
+          "13.5-17.5 g/dL"
+        ]
+      ],
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/017.jpg",
+        "caption": "Skin lesions of the patient",
+        "credit": "Slides p. 53"
+      },
+      "answers": {
+        "A": "Cytomegalovirus",
+        "B": "Epstein-Barr virus",
+        "C": "Herpes simplex virus 1",
+        "D": "Human herpesvirus 8",
+        "E": "Human papillomavirus"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "CMV causes retinitis and colitis in advanced AIDS, not vascular skin tumors.",
+        "B": "EBV drives some lymphomas in AIDS but does not cause violaceous vascular papules.",
+        "C": "HSV-1 causes painful grouped vesicles and erosions and is the main trigger of EM.",
+        "D": "Kaposi sarcoma is a low-grade vascular neoplasm induced by HHV-8, most common with HIV and immunosuppression; the GI tract is its most common extracutaneous site, explaining the melena.",
+        "E": "HPV causes warts and squamous cell carcinomas, not violaceous vascular plaques."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-018",
+      "question": "A 42-year-old African American woman has violaceous, doughy papules and plaques on the nasal alar rims and cheeks that have grown over a year. She has a mild dry cough. Skin biopsy shows non-caseating granulomas with minimal surrounding lymphocytic inflammation. Which of the following additional findings is most likely?",
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/018.jpg",
+        "caption": "Face of the patient",
+        "credit": "Slides p. 58"
+      },
+      "answers": {
+        "A": "Elevated anti-streptolysin O titer",
+        "B": "Elevated serum tissue transglutaminase IgA",
+        "C": "Hilar adenopathy on chest x-ray",
+        "D": "Lambda light chain on serum electrophoresis",
+        "E": "Positive HHV-8 PCR of the lesion"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "An elevated ASO titer points to streptococcal infection, the most common identifiable cause of erythema nodosum.",
+        "B": "tTG IgA is elevated in dermatitis herpetiformis and celiac disease, not granulomatous disease.",
+        "C": "This is lupus pernio, a form of cutaneous sarcoidosis (naked granulomas) that is highly predictive of pulmonary sarcoidosis; hilar adenopathy on CXR supports the diagnosis.",
+        "D": "A monoclonal λ light chain suggests AL amyloidosis, whose biopsy shows amorphous pink deposits rather than granulomas.",
+        "E": "HHV-8 causes Kaposi sarcoma, a vascular neoplasm, not granulomas."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-019",
+      "question": "A 24-year-old female medical student has had multiple tender, red nodules on both shins for 3 days, along with ankle aches. She has been taking acetaminophen for a sore throat that began 10 days ago. She takes no other medications and is not pregnant. Laboratory values are shown. Which of the following is the most appropriate management?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Anti-streptolysin O titer",
+          "620 IU/mL",
+          "<200 IU/mL"
+        ],
+        [
+          "Throat culture",
+          "Group A Streptococcus",
+          "No growth of pathogens"
+        ],
+        [
+          "Urine hCG",
+          "Negative",
+          "Negative"
+        ]
+      ],
+      "image": {
+        "src": "images/cutaneous-manifestations-of-systemic-disease/019.jpg",
+        "caption": "The patient's lower legs",
+        "credit": "Slides p. 60"
+      },
+      "answers": {
+        "A": "Excisional biopsy of a nodule",
+        "B": "IV sodium thiosulfate",
+        "C": "Lifelong oral dapsone",
+        "D": "Surgical debridement and steroids",
+        "E": "Treat the strep infection and give NSAIDs"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Erythema nodosum is a clinical diagnosis; biopsy is reserved for atypical presentations.",
+        "B": "Sodium thiosulfate treats calciphylaxis, a vasculopathy of ESRD with necrotic ulcers.",
+        "C": "Most infection-triggered erythema nodosum is self-limited over weeks once the trigger is treated; long-term therapy is not needed.",
+        "D": "Debridement has no role in erythema nodosum, whose nodules do not ulcerate.",
+        "E": "Strep pharyngitis is the most common identifiable cause of erythema nodosum; treat the strep and give supportive care (NSAIDs or prednisone for faster relief), as the nodules resolve once the trigger is addressed."
+      }
+    },
+    {
+      "id": "msk-cutaneous-manifestations-of-systemic-disease-020",
+      "question": "A 33-year-old man has intensely itchy, grouped vesicles on his elbows, knees, and buttocks. Endoscopy shows villous atrophy of the small bowel, and perilesional direct immunofluorescence shows granular IgA in the dermal papillae. He has started a strict gluten-free diet but is told it may take months to control the rash. Which of the following drugs will most rapidly improve his rash?",
+      "answers": {
+        "A": "Colchicine",
+        "B": "Dapsone",
+        "C": "Hydroxychloroquine",
+        "D": "Sodium thiosulfate",
+        "E": "Valacyclovir"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Colchicine inhibits neutrophil chemotaxis and is used in leukocytoclastic vasculitis, not dermatitis herpetiformis.",
+        "B": "In dermatitis herpetiformis, oral dapsone rapidly improves the rash, while the gluten-free diet treats both the skin and the gut over time.",
+        "C": "Hydroxychloroquine is a treatment for cutaneous sarcoidosis.",
+        "D": "Sodium thiosulfate is the IV chelating treatment for calciphylaxis.",
+        "E": "Despite the name, dermatitis herpetiformis is not caused by herpesvirus; 'herpetiform' only describes grouped vesicles."
+      }
+    }
+  ]
+}

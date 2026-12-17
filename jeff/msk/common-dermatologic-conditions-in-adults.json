@@ -1,0 +1,504 @@
+{
+  "lecture": "Common Dermatologic Conditions in Adults",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "questions": [
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-001",
+      "question": "A 22-year-old woman comes to the clinic for acne that has worsened over several years. She has inflammatory papules and pustules concentrated on the lower face and jawline, and coarse dark hair on her upper lip and cheeks. Her BMI is 33 kg/m². She reports menstrual cycles every 45 to 90 days. Which of the following tests is most appropriate to evaluate the cause of her acne?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/001.jpg",
+        "caption": "Lower face of the patient",
+        "credit": "Slides p. 8"
+      },
+      "answers": {
+        "A": "Antinuclear antibody titer",
+        "B": "Free and total testosterone",
+        "C": "Patch testing to common allergens",
+        "D": "Serum total IgE level",
+        "E": "Skin biopsy with immunofluorescence"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "ANA is part of the workup for treatment-refractory chronic urticaria or suspected autoimmune disease, not for acne with hirsutism.",
+        "B": "Jawline acne with hirsutism, obesity and irregular periods suggests hyperandrogenism such as polycystic ovary syndrome, so she needs free and total testosterone (with DHEA-S, 17-hydroxyprogesterone, and prolactin, TSH and beta-hCG to exclude mimickers).",
+        "C": "Patch testing is the gold standard for identifying allergens in allergic contact dermatitis, which does not cause acne or hirsutism.",
+        "D": "Total IgE has no role here; IgE matters in type I reactions such as urticaria, and anti-IgE therapy (omalizumab) is for refractory urticaria.",
+        "E": "Biopsy with immunofluorescence diagnoses autoimmune blistering diseases such as pemphigus and pemphigoid, not hormonal acne."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-002",
+      "question": "A 19-year-old man has had deep, painful, inflamed nodules and cysts on his face, jaw and neck for 3 years, as shown, with early scarring. Topical tretinoin, benzoyl peroxide-clindamycin, and 6 months of oral doxycycline have not helped. Which medication acts on all of the major pathogenic factors of his condition?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/002.jpg",
+        "caption": "Jaw and neck of the patient",
+        "credit": "Slides p. 7"
+      },
+      "answers": {
+        "A": "Oral isotretinoin",
+        "B": "Oral minocycline",
+        "C": "Oral spironolactone",
+        "D": "Topical clascoterone",
+        "E": "Topical tretinoin"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Oral isotretinoin targets abnormal follicular keratinization, androgen-driven sebum production and C. acnes-driven inflammation, and it is reserved for severe or recalcitrant (nodulocystic) acne like his.",
+        "B": "Minocycline is an oral antibiotic that acts only on C. acnes and inflammation, and a similar drug (doxycycline) has already failed.",
+        "C": "Spironolactone acts only on androgen-driven sebum production and is used for hormonal acne in women.",
+        "D": "Topical clascoterone reduces androgen-driven sebum production only and is not enough for severe nodulocystic disease.",
+        "E": "Topical tretinoin targets abnormal follicular keratinization only, and it has already failed."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-003",
+      "question": "A 47-year-old man develops an eruption of red papules and pustules over his chest, shoulders and face 3 weeks after starting a new medication, as shown. He did not have acne as a teenager. Which of the following newly started medications is the most likely cause?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/003.jpg",
+        "caption": "Chest and shoulder of the patient",
+        "credit": "Slides p. 9"
+      },
+      "answers": {
+        "A": "Amlodipine",
+        "B": "Atorvastatin",
+        "C": "Hydrochlorothiazide",
+        "D": "Isoniazid",
+        "E": "Metformin"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Amlodipine is not among the drugs that cause acneiform eruptions (systemic steroids, testosterone, isoniazid, EGFR inhibitors, lithium); its typical side effect is ankle edema.",
+        "B": "Atorvastatin is not a cause of acneiform eruptions; its notable side effects are myopathy and raised liver enzymes.",
+        "C": "Hydrochlorothiazide is not a cause of acneiform eruptions; it is better known for photosensitivity and electrolyte changes.",
+        "D": "Isoniazid (for latent tuberculosis) is one of the drugs that cause acneiform eruptions, which resemble acne but begin after a new medication in an adult.",
+        "E": "Metformin is not a cause of acneiform eruptions; its common side effects are gastrointestinal."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-004",
+      "question": "A 34-year-old woman with obesity who smokes has had recurrent painful nodules and draining abscesses in both axillae and the groin for 10 years. Examination shows multiple interconnected sinus tracts with extensive scarring across the whole axilla and little normal skin between lesions, as shown. She is starting an anti-TNF biologic. Which additional treatment is most appropriate for her chronic sinus tracts?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/004.jpg",
+        "caption": "Axilla of the patient",
+        "credit": "Slides p. 14"
+      },
+      "answers": {
+        "A": "Laser hair removal",
+        "B": "Oral isotretinoin",
+        "C": "Pulsed dye laser",
+        "D": "Surgical deroofing",
+        "E": "Topical clindamycin"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Laser hair removal targets follicular occlusion and is used in early hidradenitis suppurativa, not for established sinus tracts (Hurley stage III).",
+        "B": "Isotretinoin is a retinoid that targets follicular occlusion; it does not remove established sinus tracts and scarring.",
+        "C": "Pulsed dye laser is the most effective treatment for the telangiectasias of erythematotelangiectatic rosacea, not for sinus tracts.",
+        "D": "Sinus tracts and scarring in hidradenitis suppurativa are treated with deroofing, surgical excision or CO₂ laser, alongside lifestyle change and biologics.",
+        "E": "Topical clindamycin addresses the bacterial contribution and helps mild disease, but it cannot treat interconnected sinus tracts."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-005",
+      "question": "A 28-year-old Black man has had itchy bumps on the back of his neck and lower occipital scalp for 5 years. They began as small follicular papules after close haircuts and have merged into the firm, raised plaque shown, with hair loss over it. What is the most likely diagnosis?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/005.jpg",
+        "caption": "Posterior neck and occipital scalp",
+        "credit": "Slides p. 16"
+      },
+      "answers": {
+        "A": "Acne keloidalis nuchae",
+        "B": "Hidradenitis suppurativa",
+        "C": "Keratosis pilaris",
+        "D": "Pseudofolliculitis barbae",
+        "E": "Rosacea"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Chronic itchy follicular papules on the posterior neck and occipital scalp that thicken into keloidal plaques with alopecia, in a man with coarse, tightly curled hair, are acne keloidalis nuchae.",
+        "B": "Hidradenitis suppurativa affects apocrine gland-rich areas (axillae, groin, anogenital region, inframammary folds) with nodules, abscesses and sinus tracts.",
+        "C": "Keratosis pilaris is non-inflammatory follicular hyperkeratotic papules on the extensor arms, thighs, buttocks and cheeks, without plaques or scarring.",
+        "D": "Pseudofolliculitis barbae involves the shaved beard area of the face and neck, not the occipital scalp, and does not form keloidal plaques.",
+        "E": "Rosacea involves the central face (and eyes), not the posterior neck and scalp."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-006",
+      "question": "A 24-year-old man with tightly curled hair has painful, itchy, firm papules and pustules over the beard area of his neck, as shown. They began after he started shaving daily with a razor for a new job and improve when he grows a beard. Which mechanism best explains these lesions?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/006.jpg",
+        "caption": "Neck of the patient",
+        "credit": "Slides p. 17"
+      },
+      "answers": {
+        "A": "Antigen cross-linking of IgE on mast cells",
+        "B": "Autoantibodies against desmoglein 1",
+        "C": "Deficient filaggrin in the epidermal barrier",
+        "D": "Hair shafts curving back to pierce the skin",
+        "E": "Sebaceous gland overgrowth with fibrosis"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "IgE cross-linking on mast cells causes urticaria, whose wheals last less than 24 hours and are not follicular papules tied to shaving.",
+        "B": "Autoantibodies to desmoglein 1 cause pemphigus foliaceus, with superficial crusted erosions rather than shaving-related papules.",
+        "C": "Filaggrin mutations underlie keratosis pilaris, which gives non-inflammatory papules on the extensor arms and thighs.",
+        "D": "In pseudofolliculitis barbae, shaved curly hair shafts curve back into the skin (transfollicular or extrafollicular penetration) and provoke inflammatory papules, so treatment starts with stopping shaving.",
+        "E": "Sebaceous gland overgrowth with fibrosis is the mechanism of phymatous rosacea, such as rhinophyma."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-007",
+      "question": "A 41-year-old fair-skinned woman has had persistent redness of her central face for 2 years, with crops of small red papules and pustules that come and go, as shown. Flares follow red wine and hot weather. There are no open or closed comedones. Along with trigger avoidance and sunscreen, which topical agent targets an organism that contributes to her condition?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/007.jpg",
+        "caption": "Face of the patient",
+        "credit": "Slides p. 20"
+      },
+      "answers": {
+        "A": "Benzoyl peroxide",
+        "B": "Clascoterone",
+        "C": "Ivermectin",
+        "D": "Oxymetazoline",
+        "E": "Tretinoin"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Benzoyl peroxide targets Cutibacterium acnes in acne; this is papulopustular rosacea (no comedones), in which the implicated organism is Demodex.",
+        "B": "Clascoterone is a topical agent that reduces androgen-driven sebum production in acne, not an anti-Demodex agent.",
+        "C": "Papulopustular rosacea is driven by innate immune overactivity partly triggered by increased Demodex density, and topical ivermectin is the anti-Demodex treatment.",
+        "D": "Oxymetazoline is a topical vasoconstrictor that reduces background erythema in erythematotelangiectatic rosacea; it has no antimicrobial effect.",
+        "E": "Tretinoin is a topical retinoid that targets abnormal follicular keratinization in acne; comedones are absent here."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-008",
+      "question": "A 50-year-old woman has persistent redness of her cheeks and nose with burning and stinging, and visible dilated small vessels across both cheeks. There are no papules or pustules. She avoids triggers and uses sunscreen daily, and topical brimonidine reduced the background redness, but the dilated vessels persist. Which is the most effective treatment for the remaining lesions?",
+      "answers": {
+        "A": "Low-dose oral doxycycline",
+        "B": "Oral isotretinoin",
+        "C": "Pulsed dye laser",
+        "D": "Topical ivermectin",
+        "E": "Topical metronidazole"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Low-dose oral doxycycline is used for ocular rosacea; it does not remove established telangiectasias.",
+        "B": "Oral isotretinoin is used for early phymatous rosacea (and severe acne), not for telangiectasias.",
+        "C": "In erythematotelangiectatic rosacea, chronic vasodilation from neurovascular dysregulation leads to telangiectasias, and pulsed dye laser is the most effective treatment for persistent telangiectasias.",
+        "D": "Ivermectin is the anti-Demodex treatment for papulopustular rosacea, which she does not have.",
+        "E": "Metronidazole is an anti-inflammatory topical for papulopustular rosacea and does not treat dilated vessels."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-009",
+      "question": "A 68-year-old man with long-standing facial redness and flushing has the nasal change shown, which has enlarged slowly over 10 years. Which process best explains the change in his nose?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/009.jpg",
+        "caption": "Face of the patient",
+        "credit": "Slides p. 21"
+      },
+      "answers": {
+        "A": "Dermal deposition of mucin",
+        "B": "Fibrosis with sebaceous gland overgrowth",
+        "C": "Granulomas from mycobacterial infection",
+        "D": "Keloid formation around ingrown hairs",
+        "E": "Proliferation of malignant basal cells"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Dermal mucin deposition is not part of rosacea; the lecture attributes phyma to fibrosis and sebaceous overgrowth.",
+        "B": "This is rhinophyma, the phymatous subtype of rosacea (almost exclusively in men), in which longstanding inflammation thickens the skin through fibrosis and sebaceous gland overgrowth.",
+        "C": "Mycobacterial granulomas would not produce a symmetric, slowly enlarging thickened nose in a man with long-standing rosacea.",
+        "D": "Keloidal plaques around hair follicles describe acne keloidalis nuchae on the posterior neck and occipital scalp, not the nose.",
+        "E": "Basal cell carcinoma gives a single growing lesion, not diffuse thickening of the whole nose in a patient with rosacea."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-010",
+      "question": "A 16-year-old girl with a history of atopic dermatitis has rough, non-itchy, pink pinpoint papules centred on hair follicles over the backs of her upper arms and thighs, as shown. Her father has similar bumps. A mutation in the gene for which protein most likely underlies her condition?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/010.jpg",
+        "caption": "Upper arm of the patient",
+        "credit": "Slides p. 23"
+      },
+      "answers": {
+        "A": "Collagen VII",
+        "B": "Desmoglein 1",
+        "C": "Filaggrin",
+        "D": "Keratin 5",
+        "E": "Laminin-332"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Collagen VII defects cause dystrophic epidermolysis bullosa, with blistering and scarring rather than follicular papules.",
+        "B": "Desmoglein 1 is the target of autoantibodies in pemphigus foliaceus and of staphylococcal exfoliative toxin; it is not mutated in this condition.",
+        "C": "Keratosis pilaris (non-inflammatory follicular hyperkeratotic papules on extensor arms, thighs, buttocks and cheeks) is due to filaggrin mutations, usually autosomal dominant with incomplete penetrance, and is associated with atopic dermatitis.",
+        "D": "Keratin 5/14 defects cause epidermolysis bullosa simplex, an intra-epidermal blistering disorder.",
+        "E": "Laminin-332 defects cause junctional epidermolysis bullosa, with a lamina lucida split."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-011",
+      "question": "A 55-year-old man receives intravenous radiocontrast for the first time for an abdominal CT scan. Within 20 minutes he develops widespread itchy, raised pink swellings like those shown, and each lesion fades within a few hours. Which mechanism best explains his eruption?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/011.jpg",
+        "caption": "Back of the patient",
+        "credit": "Slides p. 25"
+      },
+      "answers": {
+        "A": "Antigen cross-linking of preformed IgE",
+        "B": "Complement activation by immune complexes",
+        "C": "Delayed T cell-mediated hypersensitivity",
+        "D": "Direct IgE-independent mast cell release",
+        "E": "Exfoliative toxin cleaving desmoglein 1"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "IgE cross-linking (immunologic, type I) urticaria needs prior sensitization, and this was his first exposure to contrast.",
+        "B": "Immune complexes activating complement is type III hypersensitivity (e.g. systemic lupus erythematosus), not hives within minutes.",
+        "C": "Delayed T cell-mediated (type IV) reactions such as allergic contact dermatitis appear 24 to 72 hours after re-exposure, not within minutes.",
+        "D": "Radiocontrast dye (like opiates and aspirin) causes non-immunologic urticaria by direct, IgE-independent release of mast cell contents, and the wheals last under 24 hours.",
+        "E": "Exfoliative toxin cleaving desmoglein 1 causes bullous impetigo and staphylococcal scalded skin syndrome, which produce blisters, not wheals."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-012",
+      "question": "A 36-year-old woman has had itchy hives nearly every day for 10 weeks. Each wheal fades within a day, leaving normal skin. She has no new medications, avoids aspirin and NSAIDs, and has no lip or tongue swelling. She takes cetirizine at the standard dose with only partial relief. Laboratory studies are shown. Which is the most appropriate next step in management?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "WBC",
+          "7,200/mm³",
+          "4,500–11,000/mm³"
+        ],
+        [
+          "ESR",
+          "8 mm/h",
+          "0–20 mm/h"
+        ],
+        [
+          "TSH",
+          "2.1 μU/mL",
+          "0.4–4.0 μU/mL"
+        ],
+        [
+          "ANA",
+          "Negative",
+          "Negative"
+        ]
+      ],
+      "answers": {
+        "A": "Add daily naproxen",
+        "B": "Begin omalizumab injections",
+        "C": "Begin oral prednisone for 3 months",
+        "D": "Check serum total IgE",
+        "E": "Increase cetirizine dose up to 4-fold"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "NSAIDs such as naproxen are triggers of mast cell release and should be avoided in urticaria.",
+        "B": "Omalizumab is for antihistamine-refractory urticaria; she has not yet had an up-titrated antihistamine.",
+        "C": "Long systemic steroid courses are not part of urticaria management; systemic steroids with a short taper are used for severe allergic contact dermatitis.",
+        "D": "Total IgE is not part of the suggested workup for refractory chronic urticaria (CBC, CMP, ESR/CRP, ANA, TSH, anti-TPO) and does not change management.",
+        "E": "She has chronic urticaria (6 weeks or longer); first-line treatment is a non-sedating antihistamine such as cetirizine, up-titrated to 4 times the standard dose if needed, before omalizumab."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-013",
+      "question": "A 52-year-old man has had painful erosions of his gums and buccal mucosa for 2 months, as shown, and now has flaccid blisters and erosions on his chest and back. Gentle lateral pressure on normal-appearing skin next to a blister makes the epidermis shear off. Autoantibodies against which target are most likely present?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/013.jpg",
+        "caption": "Mouth of the patient",
+        "credit": "Slides p. 32"
+      },
+      "answers": {
+        "A": "BP180 and BP230",
+        "B": "Collagen VII",
+        "C": "Desmoglein 1 alone",
+        "D": "Desmoglein 1 and desmoglein 3",
+        "E": "Keratin 5 and keratin 14"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "BP180 and BP230 are hemidesmosomal antigens targeted in bullous pemphigoid, which gives tense blisters, a negative Nikolsky sign and less oral involvement.",
+        "B": "Collagen VII is defective in dystrophic epidermolysis bullosa, an inherited (not autoimmune) blistering disorder.",
+        "C": "Antibodies to desmoglein 1 alone cause pemphigus foliaceus, which spares the mucosa because desmoglein 3 maintains mucosal adhesion.",
+        "D": "Painful oral erosions plus flaccid skin blisters with a positive Nikolsky sign is mucocutaneous pemphigus vulgaris, caused by antibodies to both desmoglein 1 and desmoglein 3 (type II hypersensitivity).",
+        "E": "Keratin 5/14 defects cause epidermolysis bullosa simplex, which is inherited and starts in childhood."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-014",
+      "question": "An 81-year-old woman has had intensely itchy, tense blisters for 3 weeks arising on red, urticarial plaques on her trunk and thighs, as shown. Her mouth is spared. Gentle lateral pressure on normal skin does not produce a blister. A skin biopsy is most likely to show which finding?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/014.jpg",
+        "caption": "Trunk of the patient",
+        "credit": "Slides p. 33"
+      },
+      "answers": {
+        "A": "Full-thickness keratinocyte necrosis",
+        "B": "Intra-epidermal split above the basal layer",
+        "C": "Split below the lamina densa",
+        "D": "Split beneath the stratum corneum",
+        "E": "Subepidermal split with eosinophils"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Full-thickness keratinocyte necrosis is the blistering mechanism of Stevens-Johnson syndrome, not of an elderly patient with itchy tense bullae.",
+        "B": "An intra-epidermal split is seen in pemphigus vulgaris, which gives flaccid blisters, a positive Nikolsky sign and oral erosions.",
+        "C": "A sublamina densa split is the level of dystrophic epidermolysis bullosa, an inherited disorder that begins in childhood.",
+        "D": "A subcorneal split occurs in pemphigus foliaceus, bullous impetigo and staphylococcal scalded skin syndrome, which give fragile flaccid blisters.",
+        "E": "Bullous pemphigoid, the most common autoimmune blistering disease, affects the elderly with tense, itchy bullae on urticarial plaques and a negative Nikolsky sign; biopsy shows a subepidermal split with eosinophils."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-015",
+      "question": "A 48-year-old woman has had crusted, scaly erosions on her scalp, face and upper back for 3 months, as shown. Intact blisters are rarely seen, and the scale looks like cornflakes. Her oral and genital mucosa are normal. Biopsy shows a split beneath the stratum corneum, and immunofluorescence confirms an autoimmune cause. Which best explains the absence of mucosal lesions?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/015.jpg",
+        "caption": "Back of the patient",
+        "credit": "Slides p. 31"
+      },
+      "answers": {
+        "A": "Collagen VII anchors the mucosal basement membrane",
+        "B": "Desmoglein 3 maintains adhesion in the mucosa",
+        "C": "Hemidesmosomes are absent from the mucosa",
+        "D": "Mucosal keratinocytes lack desmosomes",
+        "E": "Toxin cannot reach the mucosa by blood"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Collagen VII is a basement membrane component defective in dystrophic epidermolysis bullosa; it is not why the mucosa is spared in a desmoglein disease.",
+        "B": "This is pemphigus foliaceus (autoantibodies to desmoglein 1, subcorneal split); it spares the mucosa because mucosal adhesion depends mainly on desmoglein 3, which is not targeted.",
+        "C": "Hemidesmosomes anchor the basal layer to the basement membrane; their components are the targets in bullous pemphigoid, which is not this disease.",
+        "D": "Mucosal keratinocytes do have desmosomes; desmoglein 3 is prominent throughout the mucous membranes.",
+        "E": "Hematogenous toxin spread describes staphylococcal scalded skin syndrome, not an autoimmune disease confirmed by immunofluorescence."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-016",
+      "question": "A 67-year-old man receiving hemodialysis for end-stage renal disease develops fever and tender red skin, followed within a day by widespread flaccid bullae and sheet-like peeling, as shown. Gentle lateral pressure on normal skin causes the epidermis to slide off. Cultures of blister fluid are sterile, but a nasal swab grows Staphylococcus aureus. Which best explains his skin findings?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/016.jpg",
+        "caption": "Trunk of the patient",
+        "credit": "Slides p. 35"
+      },
+      "answers": {
+        "A": "Autoantibodies to desmoglein 1",
+        "B": "Bacterial invasion of the epidermis",
+        "C": "Circulating toxin cleaving desmoglein 1",
+        "D": "Full-thickness keratinocyte necrosis",
+        "E": "IgE-mediated mast cell degranulation"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Autoantibodies to desmoglein 1 cause pemphigus foliaceus, a slower autoimmune disease without fever or a distant Staph source.",
+        "B": "Bacteria at the blister site define bullous impetigo, which is localized; here blisters are sterile and widespread.",
+        "C": "This is staphylococcal scalded skin syndrome: exfoliative toxin from a distant Staph aureus focus spreads hematogenously and cleaves desmoglein 1, and adults with renal dysfunction are at risk because they clear the toxin poorly.",
+        "D": "Full-thickness keratinocyte necrosis is the mechanism of Stevens-Johnson syndrome, which is not caused by a staphylococcal toxin.",
+        "E": "Mast cell degranulation causes urticarial wheals, not flaccid bullae and sheet-like desquamation."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-017",
+      "question": "A 14-year-old boy has had fragile skin that blisters with minor friction since birth. His blisters heal with scarring, and his fingers have become fused, as shown. A defect in which protein most likely causes his condition?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/017.jpg",
+        "caption": "Hands of the patient",
+        "credit": "Slides p. 34"
+      },
+      "answers": {
+        "A": "Collagen VII",
+        "B": "Desmoglein 3",
+        "C": "Filaggrin",
+        "D": "Keratin 14",
+        "E": "Laminin-332"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Dystrophic epidermolysis bullosa is caused by collagen VII defects with a sublamina densa split; it causes scarring and pseudosyndactyly (mitten deformities) and a high risk of aggressive squamous cell carcinoma in chronic wounds.",
+        "B": "Desmoglein 3 is the autoantibody target in pemphigus vulgaris, an acquired disease of middle age.",
+        "C": "Filaggrin mutations cause keratosis pilaris, which does not blister.",
+        "D": "Keratin 5/14 defects cause epidermolysis bullosa simplex, with an intra-epidermal split that does not typically cause scarring or mitten deformities.",
+        "E": "Laminin-332 (and collagen XVII) defects cause junctional epidermolysis bullosa, with a lamina lucida split."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-018",
+      "question": "A 29-year-old nurse has had red, cracked, painful skin on the backs of both hands for 2 months, as shown. She reports burning and stinging more than itch, and the rash worsens during weeks when she washes her hands and uses alcohol sanitizer more often. The rash stays limited to the exposed skin. Which best describes the mechanism of her dermatitis?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/018.jpg",
+        "caption": "Hand of the patient",
+        "credit": "Slides p. 37"
+      },
+      "answers": {
+        "A": "Antigen cross-linking of IgE on mast cells",
+        "B": "Direct cytotoxic damage to the skin",
+        "C": "Immune complex activation of complement",
+        "D": "Sensitized T cells reacting on re-exposure",
+        "E": "Toxin-mediated cleavage of desmoglein 1"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "IgE cross-linking on mast cells causes urticaria, with transient itchy wheals rather than chronic burning dermatitis.",
+        "B": "Irritant contact dermatitis, the more common type (80%), is a non-immune, dose-related cytotoxic injury that burns and stings more than it itches and does not spread beyond exposed skin.",
+        "C": "Immune complexes activating complement is type III hypersensitivity, as in systemic lupus erythematosus.",
+        "D": "Sensitized T cells reacting on re-exposure is allergic contact dermatitis, which is intensely itchy and can spread to distant sites.",
+        "E": "Exfoliative toxin cleaving desmoglein 1 causes bullous impetigo and staphylococcal scalded skin syndrome."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-019",
+      "question": "A 35-year-old man develops intensely itchy, linear streaks of redness and vesicles on his forearms, as shown, 2 days after clearing brush from a wooded area of his yard. He had a similar rash after a camping trip years ago. Which type of reaction is responsible?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/019.jpg",
+        "caption": "Forearm of the patient",
+        "credit": "Slides p. 43"
+      },
+      "answers": {
+        "A": "Nonimmune irritant reaction",
+        "B": "Type I hypersensitivity",
+        "C": "Type II hypersensitivity",
+        "D": "Type III hypersensitivity",
+        "E": "Type IV hypersensitivity"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "An irritant reaction needs no prior exposure, burns more than it itches and is dose-related; this rash followed earlier sensitization and appeared after a delay.",
+        "B": "Type I (IgE, mast cell) reactions such as urticaria begin within minutes, not 2 days later, and form wheals rather than linear vesicles.",
+        "C": "Type II reactions are antibodies against cell-surface antigens, as in pemphigus vulgaris.",
+        "D": "Type III reactions are immune complexes activating complement, as in systemic lupus erythematosus.",
+        "E": "This is rhus dermatitis, allergic contact dermatitis to urushiol from poison ivy, oak or sumac (the most common cause of ACD in the US); it is a delayed, T cell-mediated type IV reaction 24 to 72 hours after re-exposure."
+      }
+    },
+    {
+      "id": "msk-common-dermatologic-conditions-in-adults-020",
+      "question": "A 26-year-old woman has a recurring, intensely itchy, eczematous rash just below her navel, as shown, that flares 1 to 3 days after she wears jeans with a metal button. She also gets itchy rashes on her earlobes from inexpensive earrings. Patch testing is planned. Which allergen is most likely responsible?",
+      "image": {
+        "src": "images/common-dermatologic-conditions-in-adults/020.jpg",
+        "caption": "Abdomen of the patient",
+        "credit": "Slides p. 41"
+      },
+      "answers": {
+        "A": "Fragrance",
+        "B": "Latex",
+        "C": "Neomycin",
+        "D": "Nickel",
+        "E": "Urushiol"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Fragrance is a contact allergen, but it would not explain reactions limited to metal buttons and earrings.",
+        "B": "Latex reactions follow glove or balloon contact, not contact with metal buttons and jewelry.",
+        "C": "Neomycin causes allergic contact dermatitis where topical antibiotic ointment is applied, not under metal fasteners.",
+        "D": "Nickel, found in metal buttons, belt buckles and cheap jewelry, is the most common cause of allergic contact dermatitis worldwide; patch testing is the gold standard to confirm it.",
+        "E": "Urushiol from poison ivy, oak and sumac is the most common cause of allergic contact dermatitis in the US, but it gives linear vesicular streaks after outdoor plant exposure."
+      }
+    }
+  ]
+}

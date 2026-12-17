@@ -1,0 +1,550 @@
+{
+  "lecture": "Dermatopathology Cases",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "questions": [
+    {
+      "id": "msk-dermatopathology-cases-001",
+      "question": "A 25-year-old woman has a 3-day history of discrete, non-scaly targetoid macules on both palms and forearms, shown. She has had similar episodes that resolved over a few weeks. She denies fever, chills, or upper respiratory symptoms. A punch biopsy is performed. Which of the following findings is most likely?",
+      "image": {
+        "src": "images/dermatopathology-cases/001.jpg",
+        "caption": "Lesions on the palm",
+        "credit": "Slides p. 59"
+      },
+      "answers": {
+        "A": "Band-like lymphocytic infiltrate with wedge-shaped hypergranulosis",
+        "B": "Even psoriasiform hyperplasia with neutrophilic parakeratosis",
+        "C": "Intercellular epidermal edema with intraepidermal vesicles",
+        "D": "Necrotic keratinocytes with vacuolar change at the DE junction",
+        "E": "Thickened dermal collagen bundles without increased fibroblasts"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "A dense band of lymphocytes with wedge-shaped hypergranulosis and saw-toothed hyperplasia is lichen planus, the prototype lichenoid dermatitis, not a targetoid acral eruption.",
+        "B": "Evenly elongated rete ridges with mounds of parakeratosis containing neutrophils describe psoriasis, which presents as scaly plaques rather than non-scaly targets.",
+        "C": "Spongiosis with intraepidermal vesicles is the pattern of allergic contact, nummular, and dyshidrotic dermatitis, not erythema multiforme.",
+        "D": "Recurrent, non-scaly targetoid lesions on the palms are erythema multiforme, a vacuolar interface dermatitis with vacuolar alteration of the dermoepidermal junction, scattered necrotic keratinocytes, and a normal basket-weave cornified layer.",
+        "E": "Thickened collagen bundles with normal fibroblast numbers are the hallmark of the sclerodermas such as morphea, which present as indurated plaques."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-002",
+      "question": "A 24-year-old woman has her third episode of targetoid macules on the palms, soles, and extensor forearms. Each prior episode resolved within a few weeks. She first denies any infections, but on careful questioning recalls a painful blister on her lip about 1 week before each eruption. Biopsy shows vacuolar interface dermatitis with scattered necrotic keratinocytes and a normal basket-weave cornified layer. Which of the following is the most likely trigger of her eruptions?",
+      "answers": {
+        "A": "Group A Streptococcus",
+        "B": "Herpes simplex virus",
+        "C": "Hydrochlorothiazide",
+        "D": "Mycoplasma pneumoniae",
+        "E": "Parvovirus B19"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Streptococcal infection is associated with erythema multiforme, but it does not explain recurrent eruptions that each follow a lip blister.",
+        "B": "Most cases of erythema multiforme are a hypersensitivity reaction to herpes simplex virus; patients often deny HSV, so a careful search for labial (cold sore) or genital lesions is needed.",
+        "C": "Hydrochlorothiazide is a common cause of lichenoid drug eruption, a band-like lymphocytic pattern, not recurrent targetoid lesions.",
+        "D": "Mycoplasma is a recognized cause of erythema multiforme, particularly in children, but would not explain recurrent episodes preceded by lip blisters.",
+        "E": "Parvovirus B19 is not among the infections the lecture links to erythema multiforme (HSV, Mycoplasma, streptococcus)."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-003",
+      "question": "A 34-year-old woman has a rash on her ears. Examination shows hypopigmented and hyperpigmented scarring plaques on both ear lobes and hyperpigmented macules near the ear canals. A punch biopsy is shown. Which additional finding is most likely on further evaluation of this biopsy?",
+      "image": {
+        "src": "images/dermatopathology-cases/003.jpg",
+        "caption": "Punch biopsy of the ear lesion, H&E, low to high power",
+        "credit": "Slides p. 68"
+      },
+      "answers": {
+        "A": "Collections of neutrophils in the cornified layer",
+        "B": "Hairy palm sign with compact orthokeratosis",
+        "C": "IgA deposits around vessels on immunofluorescence",
+        "D": "Langerhans cell collections within intraepidermal vesicles",
+        "E": "Thickened basement membrane on PAS stain"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Neutrophils in the cornified layer (Munro microabscesses) are a feature of psoriasis, not discoid lupus.",
+        "B": "A follicle topped by volar-type cornified and granular layers (hairy palm sign) is seen in lichen simplex chronicus from chronic rubbing.",
+        "C": "Perivascular IgA on direct immunofluorescence is diagnostic of Henoch-Schonlein purpura, a leukocytoclastic vasculitis.",
+        "D": "Langerhans cell granulomas within spongiotic vesicles are seen in spongiotic dermatitis such as allergic contact dermatitis.",
+        "E": "This is discoid lupus erythematosus: a dense perivascular and periadnexal lymphocytic infiltrate with interface change, follicular plugging, melanophages, increased mucin, and a basement membrane thickening that PAS highlights."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-004",
+      "question": "A 31-year-old woman has a 6-month history of scaly plaques on the conchal bowls and scalp that heal with scarring and pigment change. She feels well, and review of systems is negative. Biopsy shows vacuolar interface change, a dense perivascular and periadnexal lymphocytic infiltrate, follicular plugging, melanophages, and increased dermal mucin. Laboratory results are shown. Which of the following is the most appropriate counseling about her prognosis?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Hemoglobin",
+          "13.4 g/dL",
+          "12.0-16.0 g/dL"
+        ],
+        [
+          "Platelets",
+          "262,000/mm3",
+          "150,000-400,000/mm3"
+        ],
+        [
+          "Creatinine",
+          "0.8 mg/dL",
+          "0.6-1.2 mg/dL"
+        ],
+        [
+          "Urinalysis protein",
+          "Negative",
+          "Negative"
+        ],
+        [
+          "Antinuclear antibody",
+          "Negative",
+          "Negative"
+        ]
+      ],
+      "answers": {
+        "A": "Chronic skin lesions with minimal risk of organ involvement",
+        "B": "Fleeting rash signaling an acute systemic lupus flare",
+        "C": "High risk of progression to systemic sclerosis",
+        "D": "Lesions that resolve within 2 years without scarring",
+        "E": "Likely renal impairment requiring urinalysis monitoring"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "This is discoid LE; the skin lesions can be chronic, but the risk of other organ involvement is minimal (about 5% have systemic disease).",
+        "B": "A transient rash that marks an acute systemic flare describes the malar rash of acute LE, which does not scar or alter the epidermis.",
+        "C": "Discoid LE is a lupus interface dermatitis and does not progress to systemic sclerosis, a collagen-thickening disease.",
+        "D": "Resolution within about 2 years describes lichen planus; discoid LE scars and alters the epidermis.",
+        "E": "Monitoring the kidneys is the key follow-up for IgA vasculitis (Henoch-Schonlein purpura), not discoid LE."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-005",
+      "question": "A 52-year-old man has had several weeks of brightly erythematous, sharply demarcated, scaly papules and plaques on his extremities. He also reports aching in the small joints of his hands. A punch biopsy is shown. Which additional finding is most likely in this biopsy?",
+      "image": {
+        "src": "images/dermatopathology-cases/005.jpg",
+        "caption": "Punch biopsy of an extremity plaque, H&E",
+        "credit": "Slides p. 33"
+      },
+      "answers": {
+        "A": "Band-like lymphocytic infiltrate obscuring the DE junction",
+        "B": "Dilated tortuous capillaries in the dermal papillae",
+        "C": "Hypergranulosis with compact orthokeratosis",
+        "D": "Intraepidermal vesicles with outstretched desmosomes",
+        "E": "Thickened basement membrane with follicular plugging"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "A dense band of lymphocytes obscuring the dermoepidermal junction is lichenoid interface dermatitis (lichen planus).",
+        "B": "This is psoriasis: evenly elongated thin rete ridges with thinned suprapapillary plates, and dilated tortuous capillaries in the papillae that cause the redness and Auspitz sign.",
+        "C": "Psoriasis has a diminished granular layer; hypergranulosis with compact orthokeratosis and irregular hyperplasia indicates lichen simplex chronicus.",
+        "D": "Outstretched desmosomes and intraepidermal vesicles are spongiotic dermatitis, the pattern of allergic contact dermatitis.",
+        "E": "A thickened basement membrane and follicular plugging are features of discoid lupus erythematosus."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-006",
+      "question": "A 45-year-old man has a scaly, well-demarcated red plaque on his thigh. Biopsy shows even psoriasiform hyperplasia, a diminished granular layer, and mounds of parakeratosis containing neutrophils. Before diagnosing psoriasis, the pathologist orders a periodic acid-Schiff stain. Which of the following conditions is this stain intended to exclude?",
+      "answers": {
+        "A": "Allergic contact dermatitis",
+        "B": "Dermatophytosis",
+        "C": "Discoid lupus erythematosus",
+        "D": "Lichen simplex chronicus",
+        "E": "Morphea"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Allergic contact dermatitis is a spongiotic dermatitis diagnosed by its pattern and history, not by a PAS stain.",
+        "B": "Dermatophyte infection can simulate psoriasis histologically, so a PAS stain is usually performed to look for fungal hyphae before diagnosing psoriasis.",
+        "C": "PAS can show the thickened basement membrane of discoid LE, but DLE is an interface dermatitis and does not mimic psoriasiform hyperplasia.",
+        "D": "Lichen simplex chronicus is separated from psoriasis by irregular hyperplasia and hypergranulosis on H&E, not by a PAS stain.",
+        "E": "Morphea is a sclerosing disease with thickened dermal collagen; it does not cause psoriasiform hyperplasia."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-007",
+      "question": "A 74-year-old man develops tense blisters on his trunk and thighs. Biopsy shows separation of the entire epidermis from the dermis. Further studies show autoantibodies against the structure that anchors basal keratinocytes to the underlying basement membrane. Which of the following structures is the target of these antibodies?",
+      "answers": {
+        "A": "Adherens junction",
+        "B": "Desmosome",
+        "C": "Hemidesmosome",
+        "D": "Keratohyaline granule",
+        "E": "Tight junction"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Adherens junctions link neighboring cells through the actin cytoskeleton; the lecture does not describe them as the basal-to-basement membrane anchor.",
+        "B": "Desmosomes attach keratinocytes to each other in the basal and spinous layers; antibodies against them would split keratinocytes apart within the epidermis.",
+        "C": "Basal keratinocytes attach to the basement membrane through hemidesmosomes; autoimmune attack on basement membrane zone structures causes chronic blistering diseases such as bullous pemphigoid.",
+        "D": "Keratohyaline granules in the granular layer hold lipids, enzymes, and antibacterial peptides that form the corneum matrix; they are not adhesion structures.",
+        "E": "Tight junctions seal the space between cells near the surface and do not anchor basal cells to the basement membrane."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-008",
+      "question": "A 33-year-old woman has a slowly enlarging, mildly itchy, firm plaque on her abdomen. Examination shows a 4-cm indurated plaque with a violaceous hue. She has no Raynaud phenomenon, dysphagia, or shortness of breath. A punch biopsy is shown. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/dermatopathology-cases/008.jpg",
+        "caption": "Punch biopsy of the abdominal plaque, H&E",
+        "credit": "Slides p. 80"
+      },
+      "answers": {
+        "A": "Discoid lupus erythematosus",
+        "B": "Lichen planus",
+        "C": "Lichen simplex chronicus",
+        "D": "Morphea",
+        "E": "Subacute cutaneous lupus erythematosus"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Discoid LE shows interface change, a dense perivascular and periadnexal infiltrate, and follicular plugging, not a dermis replaced by thick collagen.",
+        "B": "Lichen planus has a dense band-like lymphocytic infiltrate at the dermoepidermal junction with wedge-shaped hypergranulosis.",
+        "C": "Lichen simplex chronicus is an epidermal change (irregular psoriasiform hyperplasia, hypergranulosis) from rubbing, not a dermal sclerosis.",
+        "D": "An indurated violaceous plaque with thickened collagen bundles, homogenized papillary dermis, and a perivascular lymphocyte and plasma cell infiltrate is morphea, a localized skin-limited scleroderma.",
+        "E": "Subacute LE gives annular non-scarring plaques with vacuolar interface change and a superficial and deep perivascular infiltrate."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-009",
+      "question": "A 29-year-old woman has a single indurated, shiny plaque on her back. Biopsy shows a superficial perivascular and interstitial infiltrate of lymphocytes and plasma cells, thickened collagen bundles in the upper dermis, and homogenization of the papillary dermis. Fibroblasts are not increased in number. Which of the following best explains the dermal change?",
+      "answers": {
+        "A": "Decreased degradation of normal collagen",
+        "B": "Deposition of immune complexes in vessel walls",
+        "C": "Increased dermal mucin deposition",
+        "D": "Increased production of collagen",
+        "E": "Proliferation of dermal fibroblasts"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Sclerodermas are believed to result from increased collagen production rather than decreased degradation.",
+        "B": "Immune complex deposition in vessel walls is the mechanism of leukocytoclastic vasculitis, not dermal sclerosis.",
+        "C": "Increased interstitial mucin (glycosaminoglycans) is a feature of cutaneous lupus, not the cause of thickened collagen bundles.",
+        "D": "Sclerodermas, including morphea, share thickened collagen bundles thought to result from increased collagen production, without an increase in fibroblasts.",
+        "E": "The lecture stresses that fibroblasts are not increased in scleroderma; the excess collagen comes from increased production."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-010",
+      "question": "A 7-year-old boy is brought to the emergency department with 4 days of a progressively worsening rash on his legs and buttocks, cramping abdominal pain, and knee discomfort. He had an upper respiratory infection 2 weeks ago. He is afebrile. Examination shows many palpable petechial papules, densest on the shins, and mild abdominal tenderness. Laboratory results are shown. A skin biopsy shows perivascular neutrophils with nuclear debris, extravasated erythrocytes, and fibrin around small vessels. Direct immunofluorescence of a second biopsy is most likely to show perivascular deposition of which of the following?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Hemoglobin",
+          "12.6 g/dL",
+          "11.5-15.5 g/dL"
+        ],
+        [
+          "Platelets",
+          "298,000/mm3",
+          "150,000-400,000/mm3"
+        ],
+        [
+          "Creatinine",
+          "0.4 mg/dL",
+          "0.3-0.7 mg/dL"
+        ],
+        [
+          "Urine RBCs",
+          "15/hpf",
+          "0-2/hpf"
+        ],
+        [
+          "Urine protein",
+          "Trace",
+          "Negative"
+        ]
+      ],
+      "answers": {
+        "A": "IgA",
+        "B": "IgD",
+        "C": "IgE",
+        "D": "IgG",
+        "E": "IgM"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Palpable purpura, abdominal pain, joint pain, and hematuria after a URI in a child is Henoch-Schonlein purpura; direct immunofluorescence shows IgA immune complexes around the small vessels.",
+        "B": "IgD is not among the immune complex components deposited in leukocytoclastic vasculitis (C3, IgM, IgA, IgG).",
+        "C": "IgE mediates type I hypersensitivity such as urticaria; it is not the deposit in an immune complex vasculitis.",
+        "D": "IgG can be deposited in other immune complex vasculitides, but IgA deposition defines Henoch-Schonlein purpura.",
+        "E": "IgM may be part of the deposits in leukocytoclastic vasculitis generally, but this clinical picture is IgA vasculitis."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-011",
+      "question": "A 12-year-old girl is diagnosed with IgA small-vessel vasculitis after presenting with palpable purpura on her legs, abdominal cramping, and joint pain. Skin biopsy showed leukocytoclastic vasculitis, and direct immunofluorescence showed perivascular IgA. Her symptoms resolve over 5 weeks with supportive care. Which of the following follow-up evaluations is most important?",
+      "answers": {
+        "A": "Chest radiograph",
+        "B": "Echocardiogram",
+        "C": "Kidney function tests",
+        "D": "Liver function tests",
+        "E": "Slit-lamp eye examination"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "The lungs are not the end organ the lecture flags for monitoring in IgA vasculitis.",
+        "B": "Cardiac involvement is not the expected complication of IgA vasculitis in this lecture.",
+        "C": "Patients with Henoch-Schonlein purpura, especially those with IgA immune complex deposition, have a higher risk of future renal impairment, so the kidneys must be monitored.",
+        "D": "Liver function tests are part of the initial work-up for causes of leukocytoclastic vasculitis, but the liver is not the end organ at risk.",
+        "E": "Eye involvement is not the complication that needs monitoring in IgA vasculitis."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-012",
+      "question": "A 60-year-old man with chronic lymphocytic leukemia develops crops of palpable purpura on both lower legs. Biopsy shows neutrophils surrounding small dermal vessels, karyorrhectic nuclear debris, extravasated erythrocytes, and fibrin in the vessel walls. Which vessels are primarily affected by this process?",
+      "answers": {
+        "A": "Arterioles",
+        "B": "Large elastic arteries",
+        "C": "Lymphatic channels",
+        "D": "Medium-sized muscular arteries",
+        "E": "Post-capillary venules"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Arterioles are not the vessel the lecture names for leukocytoclastic vasculitis.",
+        "B": "Large elastic arteries are affected by large-vessel vasculitides, which do not cause palpable purpura.",
+        "C": "Lymphatics are not the site of immune complex deposition in cutaneous vasculitis.",
+        "D": "Medium-vessel vasculitis does not give the small-vessel picture of palpable purpura with leukocytoclasis.",
+        "E": "Leukocytoclastic vasculitis (palpable purpura), which can be triggered by lymphomas and leukemias, is a type III hypersensitivity reaction of small vessels, namely post-capillary venules."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-013",
+      "question": "A 58-year-old man has a 6-week history of an extremely pruritic rash of flat-topped, violaceous, polygonal papules on his wrists and lower back, and roughness inside his mouth with white patches on the buccal mucosa. He has never had a similar rash. A skin biopsy is shown. Laboratory results are shown. Which of the following tests is most appropriate next?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "ALT",
+          "72 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "AST",
+          "61 U/L",
+          "10-40 U/L"
+        ],
+        [
+          "Total bilirubin",
+          "0.9 mg/dL",
+          "0.1-1.2 mg/dL"
+        ],
+        [
+          "Platelets",
+          "210,000/mm3",
+          "150,000-400,000/mm3"
+        ]
+      ],
+      "image": {
+        "src": "images/dermatopathology-cases/013.jpg",
+        "caption": "Skin biopsy of a wrist papule, H&E",
+        "credit": "Slides p. 50"
+      },
+      "answers": {
+        "A": "Anti-Ro (SSA) antibody",
+        "B": "Antinuclear antibody",
+        "C": "Hepatitis C antibody",
+        "D": "HLA-B27 typing",
+        "E": "Rheumatoid factor"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Anti-Ro antibodies are associated with subacute cutaneous LE, which shows vacuolar, not lichenoid, interface change.",
+        "B": "ANA testing is part of the work-up for lupus, a vacuolar interface dermatitis, not for a band-like lichenoid infiltrate.",
+        "C": "A dense band-like lymphocytic infiltrate with saw-toothed hyperplasia in an itchy rash with mucosal involvement is lichen planus, which is associated with hepatitis B and C, so viral hepatitis status is checked.",
+        "D": "HLA-B27 is not linked to lichen planus in this lecture.",
+        "E": "Rheumatoid factor is part of the work-up for leukocytoclastic vasculitis, not lichen planus."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-014",
+      "question": "A 67-year-old man with hypertension has taken amlodipine for 5 years. Three months ago, his physician added a second antihypertensive drug. He now has itchy, violaceous, flat-topped papules on his trunk and arms. Biopsy shows a dense band-like lymphocytic infiltrate obscuring the dermoepidermal junction, wedge-shaped hypergranulosis, and compact hyperkeratosis. Which of the following drugs is most likely responsible?",
+      "answers": {
+        "A": "Amlodipine",
+        "B": "Hydrochlorothiazide",
+        "C": "Lisinopril",
+        "D": "Losartan",
+        "E": "Metoprolol"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "He tolerated amlodipine for years before the eruption; the newly added drug is the more likely culprit.",
+        "B": "Hydrochlorothiazide, a frequently used antihypertensive, is a common culprit of lichenoid drug eruption, which mimics lichen planus histologically.",
+        "C": "Lisinopril is not the drug the lecture names as a common cause of lichenoid drug eruption.",
+        "D": "Losartan is not the drug the lecture names as a common cause of lichenoid drug eruption.",
+        "E": "Metoprolol is not the drug the lecture names as a common cause of lichenoid drug eruption."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-015",
+      "question": "A 32-year-old medical student develops itchy linear streaks of red papules and vesicles on the forearms 2 days after chasing her dog through the woods, shown. The diagnosis is clear clinically, but she asks for a biopsy to show her friends. Which histologic pattern is the biopsy most likely to show?",
+      "image": {
+        "src": "images/dermatopathology-cases/015.jpg",
+        "caption": "Forearm eruption",
+        "credit": "Slides p. 43"
+      },
+      "answers": {
+        "A": "Interface dermatitis, lichenoid type",
+        "B": "Interface dermatitis, vacuolar type",
+        "C": "Perivascular dermatitis without epidermal change",
+        "D": "Psoriasiform dermatitis",
+        "E": "Spongiotic dermatitis"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "A lichenoid interface pattern is seen in lichen planus and lichenoid drug eruption, not a plant contact reaction.",
+        "B": "Vacuolar interface dermatitis is seen in erythema multiforme, lupus, and dermatomyositis.",
+        "C": "Perivascular dermatitis without epidermal involvement is the pattern of viral exanthems and morbilliform drug eruptions.",
+        "D": "Psoriasiform hyperplasia is the pattern of psoriasis and lichen simplex chronicus.",
+        "E": "Linear vesicular streaks after exposure in the woods are rhus (poison ivy) allergic contact dermatitis, the prototype spongiotic dermatitis: intercellular edema and intraepidermal vesicles with perivascular lymphocytes."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-016",
+      "question": "A 40-year-old gardener develops an itchy vesicular eruption on his forearms 48 hours after clearing poison ivy from his yard. Biopsy shows spongiosis with intraepidermal vesicles, a perivascular lymphocytic infiltrate with a few eosinophils, and minimal change of the cornified layer. Which of the following mechanisms underlies this eruption?",
+      "answers": {
+        "A": "Complement-fixing antibodies to keratinocytes (type II)",
+        "B": "Delayed T cell-mediated reaction (type IV)",
+        "C": "IgE-mediated mast cell degranulation (type I)",
+        "D": "Immune complex deposition in vessels (type III)",
+        "E": "Nonimmune irritant damage to keratinocytes"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Type II reactions are antibodies against fixed cell or tissue antigens; allergic contact dermatitis is not antibody mediated.",
+        "B": "Poison ivy (rhus) dermatitis is the prototype allergic contact dermatitis, a type IV delayed hypersensitivity reaction to Toxicodendron resin.",
+        "C": "Type I hypersensitivity causes urticaria, a perivascular and interstitial dermatitis with neutrophils, within minutes to hours.",
+        "D": "Type III reactions cause leukocytoclastic vasculitis with neutrophils and fibrin around vessels.",
+        "E": "A reaction to plant resin appearing after a 48-hour delay with lymphocytes is immune mediated, not a direct irritant effect."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-017",
+      "question": "A 27-year-old man has a 4-day history of a widespread, minimally itchy, red maculopapular rash on his trunk and arms. He took ibuprofen for aches for a day or so before the rash began. A biopsy from the trunk is shown; the epidermis is unremarkable. Which of the following diagnoses is best supported by the cells in this infiltrate?",
+      "image": {
+        "src": "images/dermatopathology-cases/017.jpg",
+        "caption": "Biopsy from the trunk, H&E, high power",
+        "credit": "Slides p. 29"
+      },
+      "answers": {
+        "A": "Allergic contact dermatitis",
+        "B": "Erythema multiforme",
+        "C": "Morbilliform drug eruption",
+        "D": "Urticaria",
+        "E": "Viral exanthem"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Allergic contact dermatitis involves the epidermis with spongiosis and vesicles; this epidermis is normal.",
+        "B": "Erythema multiforme shows vacuolar interface change with necrotic keratinocytes, not a purely dermal perivascular infiltrate.",
+        "C": "A sparse superficial perivascular lymphocytic infiltrate with scattered interstitial eosinophils is the most common pattern of drug eruption, the morbilliform type.",
+        "D": "Urticaria shows perivascular lymphocytes with interstitial neutrophils and presents as transient wheals.",
+        "E": "Viral exanthem also gives a superficial perivascular dermatitis, but the interstitial eosinophils favor a drug eruption."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-018",
+      "question": "A 22-year-old woman has itchy, raised, pink wheals on her trunk that appear within an hour of eating shellfish and fade within a day. A biopsy of a fresh lesion shows a perivascular lymphocytic infiltrate with interstitial neutrophils and an unremarkable epidermis. Which of the following mechanisms underlies this eruption?",
+      "answers": {
+        "A": "Complement-fixing antibodies to keratinocytes (type II)",
+        "B": "Delayed T cell-mediated reaction (type IV)",
+        "C": "IgE-mediated mast cell degranulation (type I)",
+        "D": "Immune complex deposition in vessels (type III)",
+        "E": "Nonimmune irritant damage to keratinocytes"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Type II reactions target fixed cell antigens and do not produce transient wheals.",
+        "B": "Type IV reactions, such as allergic contact dermatitis, take days and give spongiotic dermatitis.",
+        "C": "Perivascular and interstitial dermatitis with neutrophils is the pattern of urticaria, a type I hypersensitivity reaction.",
+        "D": "Type III reactions give leukocytoclastic vasculitis with palpable purpura, nuclear debris, and fibrin in vessel walls.",
+        "E": "The epidermis is normal and the wheals follow an ingested allergen, so this is not an irritant reaction."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-019",
+      "question": "A 26-year-old woman with long-standing atopic dermatitis has a thick, leathery, hyperpigmented plaque on her ankle that she rubs constantly. A biopsy is shown. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/dermatopathology-cases/019.jpg",
+        "caption": "Biopsy of the ankle plaque, H&E",
+        "credit": "Slides p. 42"
+      },
+      "answers": {
+        "A": "Allergic contact dermatitis",
+        "B": "Discoid lupus erythematosus",
+        "C": "Lichen planus",
+        "D": "Lichen simplex chronicus",
+        "E": "Psoriasis"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Allergic contact dermatitis is spongiotic, with intercellular edema and vesicles, and minimal epidermal hyperplasia.",
+        "B": "Discoid LE shows interface change, epidermal atrophy, follicular plugging, and a thickened basement membrane.",
+        "C": "Lichen planus has a dense band-like lymphocytic infiltrate obscuring the DE junction, which is absent here.",
+        "D": "Chronic rubbing produces lichen simplex chronicus: irregular psoriasiform hyperplasia, hypergranulosis, compact orthokeratosis, and the hairy palm sign at follicles.",
+        "E": "Psoriasis shows even, thin rete ridges, a diminished granular layer, and parakeratosis with neutrophils rather than hypergranulosis and compact orthokeratosis."
+      }
+    },
+    {
+      "id": "msk-dermatopathology-cases-020",
+      "question": "A 48-year-old woman has annular and polycyclic red plaques on her upper back and chest that have not scarred. They appeared 2 months after she started a new medication. Laboratory results are shown. A skin biopsy is shown; it also shows increased interstitial mucin. Which of the following is the most likely diagnosis?",
+      "table": [
+        [
+          "Test",
+          "Value",
+          "Reference Range"
+        ],
+        [
+          "Antinuclear antibody",
+          "Positive, 1:320",
+          "Negative"
+        ],
+        [
+          "Anti-Ro (SSA) antibody",
+          "Positive",
+          "Negative"
+        ],
+        [
+          "Anti-dsDNA antibody",
+          "Negative",
+          "Negative"
+        ],
+        [
+          "Creatinine",
+          "0.8 mg/dL",
+          "0.6-1.2 mg/dL"
+        ]
+      ],
+      "image": {
+        "src": "images/dermatopathology-cases/020.jpg",
+        "caption": "Skin biopsy of a back plaque, H&E",
+        "credit": "Slides p. 66"
+      },
+      "answers": {
+        "A": "Acute cutaneous lupus erythematosus",
+        "B": "Dermatomyositis",
+        "C": "Discoid lupus erythematosus",
+        "D": "Erythema multiforme",
+        "E": "Subacute cutaneous lupus erythematosus"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Acute LE is the fleeting malar rash of a systemic flare, with a transient vacuolar interface dermatitis on the face.",
+        "B": "Dermatomyositis can look like LE histologically, but it presents with facial and scalp erythema, shawl sign, and Gottron papules, not annular plaques with anti-Ro.",
+        "C": "Discoid LE scars and alters the epidermis, with follicular plugging and a thickened basement membrane, mostly on the face, scalp, and ears.",
+        "D": "Erythema multiforme gives targetoid lesions on the palms and extremities with a normal cornified layer, not annular plaques with anti-Ro antibodies.",
+        "E": "Annular or polycyclic non-scarring plaques with anti-Ro antibodies, vacuolar interface change, epidermal atrophy, a superficial and deep perivascular infiltrate, and mucin are subacute LE; drug-induced LE presents this way."
+      }
+    }
+  ]
+}

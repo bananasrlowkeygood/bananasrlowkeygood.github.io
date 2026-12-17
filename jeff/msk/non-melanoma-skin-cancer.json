@@ -1,0 +1,513 @@
+{
+  "lecture": "Non-Melanoma Skin Cancer",
+  "block": "msk",
+  "generated": "2026-12-17",
+  "questions": [
+    {
+      "id": "msk-non-melanoma-skin-cancer-001",
+      "question": "A 68-year-old fair-skinned man who worked outdoors as a roofer for 40 years has a slowly enlarging lesion on the side of his nose that he first noticed 2 years ago. It occasionally bleeds after minor trauma. Examination shows a 7-mm smooth, translucent, pearly papule with prominent telangiectasias, shown below. A shave biopsy is performed. Which of the following histologic findings is most likely?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/001.jpg",
+        "caption": "Lesion on the side of the nose",
+        "credit": "Slides p. 14"
+      },
+      "answers": {
+        "A": "Atypical keratinocytes involving the full thickness of the epidermis",
+        "B": "Crater filled with a central keratin plug and well-differentiated squamous cells",
+        "C": "Islands of basophilic cells with peripheral palisading and retraction clefts",
+        "D": "Pink-staining atypical cells in the dermis forming keratinaceous cysts",
+        "E": "Sheets of monotonous round blue cells with salt-and-pepper chromatin"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Full-thickness epidermal atypia confined to the epidermis is SCC in situ (Bowen disease), which presents as a thin pink scaly plaque, not a pearly papule.",
+        "B": "A central keratin plug is the hallmark of keratoacanthoma-type SCC, a rapidly growing nodule, unlike this slowly enlarging pearly papule.",
+        "C": "A smooth, translucent, pearly papule with telangiectasias on the nose is nodular basal cell carcinoma; its histology shows aggregates of basophilic (purple) cells with peripheral palisading, clefting (retraction artifact) from the stroma and a pale fibromucinous stroma.",
+        "D": "Dermal aggregates of atypical pink-staining cells with keratin cysts describe invasive SCC, which presents as an erythematous nodule or eroded plaque.",
+        "E": "This is Merkel cell carcinoma, a rapidly growing pink-to-violaceous nodule, not a slow pearly papule."
+      },
+      "explanationImage": {
+        "src": "images/non-melanoma-skin-cancer/001-exp.jpg",
+        "caption": "Basophilic tumor islands in the dermis with clefts separating them from the stroma",
+        "credit": "Slides p. 22"
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-002",
+      "question": "An 88-year-old woman is brought by her daughter for a lesion on her nose that has grown over 6 years. She has never sought care. Examination shows the ulcerated, destructive tumor shown below, extending into the underlying cartilage. Biopsy shows basophilic tumor islands with peripheral palisading. CT shows invasion too extensive for surgical resection, and she declines radiation. An oral drug is started. Which of the following is the most likely mechanism of action of this drug?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/002.jpg",
+        "caption": "Lesion of the nose",
+        "credit": "Slides p. 46"
+      },
+      "answers": {
+        "A": "Blockade of epidermal growth factor receptor signaling",
+        "B": "Blockade of PD-1 on cytotoxic T lymphocytes",
+        "C": "Cross-linking of DNA strands by a platinum compound",
+        "D": "Inhibition of Smoothened in the Hedgehog pathway",
+        "E": "Inhibition of the mTOR kinase pathway"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "EGFR inhibitors are a systemic option for advanced squamous cell carcinoma, not the targeted therapy for basal cell carcinoma.",
+        "B": "PD-1/PD-L1 inhibitors are used for advanced NMSC including BCC, but they are given intravenously and the classic oral targeted drug for BCC acts on the Hedgehog pathway.",
+        "C": "Cisplatin-based chemotherapy is used for unresectable or metastatic SCC, not as the targeted oral therapy for BCC.",
+        "D": "Most BCCs have loss of PTCH1, which normally restrains Smoothened; vismodegib and sonidegib inhibit Smoothened and are used for unresectable or metastatic BCC.",
+        "E": "mTOR is the pathway activated by Merkel cell polyomavirus small T antigen; it is not the target of BCC therapy."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-003",
+      "question": "A 60-year-old man who received a heart transplant 9 years ago and takes tacrolimus and mycophenolate has a growing lesion on his left temple. Biopsy shows invasive, poorly differentiated squamous cell carcinoma. He feels well. Findings are shown. Which of the following is the most appropriate next step in management?",
+      "table": [
+        [
+          "Finding",
+          "Result"
+        ],
+        [
+          "Lesion diameter",
+          "2.3 cm"
+        ],
+        [
+          "Location",
+          "Left temple"
+        ],
+        [
+          "Differentiation on biopsy",
+          "Poor"
+        ],
+        [
+          "Parotid, cervical and supraclavicular nodes",
+          "Not palpable"
+        ]
+      ],
+      "answers": {
+        "A": "Cryotherapy with liquid nitrogen",
+        "B": "Elective neck lymph node dissection",
+        "C": "Electrodesiccation and curettage",
+        "D": "Pre-operative CT or PET/CT imaging",
+        "E": "Topical 5-fluorouracil field therapy"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Cryotherapy is a destructive treatment for actinic keratoses and some superficial lesions; it gives no histologic margin control and is inappropriate for a high-risk invasive SCC.",
+        "B": "Prophylactic lymph node dissection without clinical or radiographic evidence of nodal disease is not standard practice.",
+        "C": "ED&C is a destructive method without histologic confirmation of cure, reserved for low-risk or in situ lesions.",
+        "D": "A >2-cm, poorly differentiated SCC in a transplant recipient is high risk for nodal metastasis; even with no palpable nodes, pre-operative imaging should rule out subclinical nodal disease before Mohs surgery or wide local excision.",
+        "E": "Topical 5-FU is a field therapy for numerous actinic keratoses, not for invasive high-risk SCC."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-004",
+      "question": "A 72-year-old balding man who spent decades farming has had rough spots on his scalp for years. They feel like sandpaper and occasionally scale off. Examination shows more than 30 thin, gritty, scaly pink papules across the scalp, shown below, with no indurated or nodular lesions. Which of the following is the most appropriate treatment?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/004.jpg",
+        "caption": "Scalp of the patient",
+        "credit": "Slides p. 27"
+      },
+      "answers": {
+        "A": "Liquid nitrogen cryotherapy to each lesion",
+        "B": "Mohs micrographic surgery",
+        "C": "Oral vismodegib",
+        "D": "Topical 5-fluorouracil",
+        "E": "Wide local excision"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Cryotherapy is the usual treatment when there are a few isolated actinic keratoses; with dozens of lesions a field therapy is preferable.",
+        "B": "Mohs surgery is for skin cancers in critical locations, with high risk, ill-defined borders or in immunosuppressed patients, not for precancerous actinic keratoses.",
+        "C": "Smoothened inhibitors are reserved for unresectable or metastatic basal cell carcinoma.",
+        "D": "These are actinic keratoses, thin gritty papules on sun-damaged skin that are potential SCC precursors; when there are dozens, field therapy with topical 5-FU, imiquimod or photodynamic therapy is preferred.",
+        "E": "Excision is used for invasive skin cancers; it would be impractical and unnecessary for numerous thin actinic keratoses."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-005",
+      "question": "A 47-year-old man has had a lesion around his right thumbnail for 18 months that has been treated repeatedly with cryotherapy as a wart without improvement. The nail plate is now partly destroyed, as shown below. He has a history of anogenital warts. Biopsy shows invasive squamous cell carcinoma. Which of the following mechanisms most likely contributed to this tumor?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/005.jpg",
+        "caption": "Right thumb of the patient",
+        "credit": "Slides p. 31"
+      },
+      "answers": {
+        "A": "C-to-T pyrimidine dimer mutations from UVB",
+        "B": "Loss of PTCH1 with constitutive Smoothened activity",
+        "C": "Truncated large T antigen inactivating Rb and p53",
+        "D": "Viral E6 protein binding p53 and blocking its DNA binding",
+        "E": "Viral E7 protein activating telomerase transcription"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "UV-signature p53 mutations drive SCC on sun-exposed skin; periungual SCC in a patient with genital HPV disease is attributed to high-risk HPV instead.",
+        "B": "PTCH1 loss and Hedgehog pathway activation are the key event in basal cell carcinoma, not SCC.",
+        "C": "Integration and truncation of large T antigen is the mechanism of Merkel cell polyomavirus in Merkel cell carcinoma.",
+        "D": "Digital (periungual) SCC is usually caused by high-risk HPV, most often HPV-16, and is often mistaken for a wart; the most important oncogenic mechanism is HPV E6 binding p53 and preventing it from binding DNA.",
+        "E": "HPV E7 contributes by inactivating the retinoblastoma protein (pRB), not by activating telomerase; E6 binding p53 is the most important mechanism."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-006",
+      "question": "A 79-year-old man has a rapidly growing, painless red-purple nodule on his cheek that appeared 2 months ago. Excisional biopsy shows a dermal tumor of monotonous round cells with large nuclei, finely granular chromatin and frequent mitoses infiltrating the subcutis, shown below. A chest radiograph is normal. Which of the following immunohistochemical profiles would best confirm the primary skin origin of this tumor?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/006.jpg",
+        "caption": "Biopsy of the nodule, H&E; arrows mark mitoses",
+        "credit": "Slides p. 41"
+      },
+      "answers": {
+        "A": "CK20 negative, TTF-1 negative",
+        "B": "CK20 negative, TTF-1 positive",
+        "C": "CK20 positive, TTF-1 negative",
+        "D": "CK20 positive, TTF-1 positive",
+        "E": "S100 positive, CK20 negative"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Lack of CK20 argues against Merkel cell carcinoma, which is characteristically CK20 positive.",
+        "B": "This profile points to small cell lung carcinoma, which looks identical to Merkel cell carcinoma on H&E.",
+        "C": "Monotonous round blue cells with salt-and-pepper chromatin in the dermis are Merkel cell carcinoma; it is indistinguishable from small cell lung carcinoma on H&E, and CK20 positivity with TTF-1 negativity identifies the skin primary.",
+        "D": "TTF-1 positivity favors small cell lung carcinoma; Merkel cell carcinoma is TTF-1 negative.",
+        "E": "This pattern does not identify Merkel cell carcinoma, which is defined by CK20 positivity and TTF-1 negativity."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-007",
+      "question": "A 74-year-old woman with chronic lymphocytic leukemia has a 1.8-cm violaceous nodule on her cheek that grew over 6 weeks, shown below. Biopsy confirms Merkel cell carcinoma (CK20 positive, TTF-1 negative). There is no palpable cervical or parotid lymphadenopathy. Wide local excision is planned. Which of the following should also be performed at the time of surgery?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/007.jpg",
+        "caption": "Lesion on the cheek",
+        "credit": "Slides p. 39"
+      },
+      "answers": {
+        "A": "Adjuvant cisplatin-based chemotherapy",
+        "B": "Elective complete neck dissection",
+        "C": "No additional procedure",
+        "D": "Sentinel lymph node biopsy",
+        "E": "Topical imiquimod to the scar"
+      },
+      "correct": "D",
+      "explanations": {
+        "A": "Merkel cell carcinoma responds poorly to traditional chemotherapy, which has shown little survival benefit.",
+        "B": "A full dissection is not indicated without evidence of nodal disease; nodal status is assessed with sentinel node biopsy.",
+        "C": "Merkel cell carcinoma frequently involves regional nodes even when they are not palpable, so nodal staging is required.",
+        "D": "Sentinel lymph node biopsy is recommended in all cases of Merkel cell carcinoma, which often involves regional nodes; a negative result carries a much better 5-year survival than a positive one.",
+        "E": "Topical imiquimod is a field therapy for actinic keratoses and superficial BCC, not Merkel cell carcinoma."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-008",
+      "question": "A 70-year-old man who has taken azathioprine for 15 years after a kidney transplant develops a rapidly enlarging pink-violaceous dermal nodule on his forearm. Biopsy shows sheets of small round blue cells with salt-and-pepper chromatin that are CK20 positive. Molecular testing shows a viral genome clonally integrated into the tumor DNA. Which of the following best explains how this virus causes the tumor?",
+      "answers": {
+        "A": "Binding of p53 by viral E6, preventing DNA binding",
+        "B": "Constitutive activation of GLI transcription factors",
+        "C": "Inactivation of pRB by viral E7 alone",
+        "D": "Production of C-to-T dimers at dipyrimidine sites",
+        "E": "Truncated large T antigen inactivating Rb and p53"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "E6 binding p53 is the mechanism of HPV in digital and genital squamous cell carcinoma.",
+        "B": "GLI activation follows PTCH1 loss in basal cell carcinoma, not viral oncogenesis.",
+        "C": "E7 is an HPV oncoprotein; Merkel cell polyomavirus inactivates both Rb and p53 through its large T antigen.",
+        "D": "Pyrimidine dimers are the UVB signature mutation, not a viral mechanism.",
+        "E": "This is Merkel cell carcinoma, and most cases contain Merkel cell polyomavirus; oncogenesis requires integration into host DNA plus truncation of large T antigen, which inactivates Rb and p53 and removes the G1 checkpoint."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-009",
+      "question": "A 71-year-old woman notices a bump below her left eye that has grown quickly over the past 6 weeks. Examination shows a 1.5-cm dome-shaped nodule with a central plug of keratin, shown below. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/009.jpg",
+        "caption": "Lesion below the left eye",
+        "credit": "Slides p. 30"
+      },
+      "answers": {
+        "A": "Keratoacanthoma-type squamous cell carcinoma",
+        "B": "Merkel cell carcinoma",
+        "C": "Nodular basal cell carcinoma",
+        "D": "Squamous cell carcinoma in situ",
+        "E": "Superficial basal cell carcinoma"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "A rapidly growing nodule with a central keratin plug (volcano appearance) is keratoacanthoma-type SCC, which may be self-limited but is often mistaken for BCC or a wart.",
+        "B": "Merkel cell carcinoma grows rapidly but is a smooth red-to-violaceous nodule that very rarely ulcerates and has no keratin plug.",
+        "C": "Nodular BCC is a slow-growing, smooth, translucent, pearly papule with telangiectasias, without a central keratin plug.",
+        "D": "SCC in situ (Bowen disease) is a thin pink papule or plaque with adherent scale, not a nodule.",
+        "E": "Superficial BCC is a thin erythematous plaque with slightly raised borders, not a dome-shaped nodule."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-010",
+      "question": "A 67-year-old woman has a scaly pink plaque on her lower leg that has slowly enlarged over 3 years. It was treated as eczema with a topical corticosteroid for 4 months without improvement. Examination shows the thin plaque with adherent scale shown below. Biopsy shows a thickened epidermis with parakeratotic scale and enlarged, atypical keratinocytes in disarray through the full thickness of the epidermis; the dermis is uninvolved. Which of the following is the most likely diagnosis?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/010.jpg",
+        "caption": "Lesion on the lower leg",
+        "credit": "Slides p. 28"
+      },
+      "answers": {
+        "A": "Actinic keratosis",
+        "B": "Bowen disease",
+        "C": "Invasive squamous cell carcinoma",
+        "D": "Plaque psoriasis",
+        "E": "Superficial basal cell carcinoma"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "An actinic keratosis is a thin gritty papule with less substance than SCC; full-thickness epidermal atypia defines SCC in situ instead.",
+        "B": "SCC in situ (Bowen disease) is a thin pink plaque with adherent scale that is often mistaken for eczema, psoriasis or actinic keratosis; histology shows full-thickness keratinocyte atypia confined to the epidermis.",
+        "C": "Invasive SCC extends into the dermis or deeper; here the dermis is uninvolved.",
+        "D": "Psoriasis is a common mimic of Bowen disease, but it would not show atypical keratinocytes in disarray.",
+        "E": "Superficial BCC shows basophilic cell aggregates with peripheral palisading, not full-thickness squamous atypia."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-011",
+      "question": "A 59-year-old man has a slowly enlarging, pale, slightly firm area beside his upper lip that his wife says looks like an old scar, shown below. He recalls no injury. Examination shows a flesh-colored, flat plaque with ill-defined borders. Biopsy shows basal cell carcinoma with thin infiltrating strands. Which of the following is the most appropriate treatment?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/011.jpg",
+        "caption": "Lesion beside the upper lip",
+        "credit": "Slides p. 21"
+      },
+      "answers": {
+        "A": "Cryotherapy",
+        "B": "Electrodesiccation and curettage",
+        "C": "Mohs micrographic surgery",
+        "D": "Topical imiquimod",
+        "E": "Wide local excision with breadloaf sectioning"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Cryotherapy is destructive and gives no histologic confirmation that the poorly defined tumor edges were cleared.",
+        "B": "ED&C provides no histologic margin control and is unsuitable for a tumor with ill-defined borders on the face.",
+        "C": "Sclerosing (morpheaform) BCC resembles a scar and has ill-defined borders; ill-defined borders and a cosmetically critical location are indications for Mohs surgery, which examines 100% of the margin and spares normal tissue.",
+        "D": "Topical imiquimod is a field therapy suited to superficial BCC, not an infiltrative morpheaform tumor.",
+        "E": "Breadloaf sectioning examines less than 1% of the margin, so subclinical extensions of an ill-defined tumor are easily missed, and a 4-mm margin sacrifices tissue near the lip."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-012",
+      "question": "A healthy 52-year-old woman has a 2-cm pink, scaly patch on her upper back that has slowly enlarged over a year, shown below. It is a thin erythematous plaque with a slightly raised, rolled border. Biopsy shows basal cell carcinoma budding from the epidermis without deep invasion. She wants to avoid a surgical scar. Which of the following is the most appropriate treatment?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/012.jpg",
+        "caption": "Lesion on the upper back",
+        "credit": "Slides p. 20"
+      },
+      "answers": {
+        "A": "External beam radiation",
+        "B": "Intravenous PD-1 inhibitor",
+        "C": "Mohs micrographic surgery",
+        "D": "Oral sonidegib",
+        "E": "Topical imiquimod"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Radiation for BCC is reserved for elderly patients or poor surgical candidates, not a healthy 52-year-old.",
+        "B": "PD-1/PD-L1 inhibitors are for locally advanced or metastatic disease.",
+        "C": "Mohs is indicated for critical locations, high-risk tumors, ill-defined borders or immunosuppressed patients; this is a well-defined superficial lesion on the trunk.",
+        "D": "Smoothened inhibitors are reserved for unresectable or metastatic BCC.",
+        "E": "This is superficial BCC (thin erythematous plaque with raised borders); a superficial lesion can be treated with a field therapy such as topical imiquimod, avoiding surgery."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-013",
+      "question": "A 76-year-old man has a basal cell carcinoma on the nasal tip that recurred 3 years after electrodesiccation and curettage. His dermatologist recommends a procedure in which a thin, bowl-shaped layer of tissue with a 1-3 mm margin is removed, mapped with orientation marks and examined under the microscope while he waits, with further tissue taken only where tumor remains. Which of the following features of this procedure best explains why it has the lowest recurrence rate of all treatment options?",
+      "answers": {
+        "A": "Destruction of tumor cells by freezing",
+        "B": "Examination of 100% of the surgical margin",
+        "C": "Fusiform excision down to subcutaneous fat",
+        "D": "Random cross-sections every 2 mm of specimen",
+        "E": "Wider 4-mm margin of normal-appearing skin"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "Cryotherapy is destructive and gives no histologic confirmation of cure; its recurrence rate for recurrent BCC is higher.",
+        "B": "Mohs micrographic surgery evaluates the entire deep and peripheral margin intraoperatively, which gives it the highest cure rate (lowest 5-year recurrence for primary and recurrent BCC) while sparing normal tissue.",
+        "C": "A fusiform specimen to fat describes wide local excision, which has higher recurrence than Mohs.",
+        "D": "Breadloaf sectioning in wide local excision examines less than 1% of the margin, so tumor extensions between sections are missed.",
+        "E": "Wide local excision takes a 4-mm margin; Mohs uses a smaller 1-3 mm margin yet has a higher cure rate because the whole margin is examined."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-014",
+      "question": "A 30-year-old fair-skinned woman develops erythema after 20 minutes of midday sun without protection. Before a beach day, she applies an SPF 30 sunscreen but uses only about half of the recommended 1 ounce for her body. Details are shown. Approximately how long can she stay in the sun before erythema develops?",
+      "table": [
+        [
+          "Parameter",
+          "Value"
+        ],
+        [
+          "Time to erythema, bare skin",
+          "20 minutes"
+        ],
+        [
+          "Labeled SPF",
+          "30"
+        ],
+        [
+          "Amount applied",
+          "About 0.5 ounce"
+        ]
+      ],
+      "answers": {
+        "A": "About 1.8 hours",
+        "B": "About 10 hours",
+        "C": "About 15 hours",
+        "D": "About 20 minutes",
+        "E": "About 5 hours"
+      },
+      "correct": "A",
+      "explanations": {
+        "A": "Applying half the needed amount gives an effective SPF equal to the square root of the labeled SPF (about 5.5 for SPF 30); 20 minutes x 5.5 is about 110 minutes.",
+        "B": "20 minutes x 30 = 600 minutes would apply only if she used the full 1 ounce; underapplication sharply lowers protection.",
+        "C": "This overestimates protection; even a full application of SPF 30 would give only about 10 hours.",
+        "D": "This assumes no protection at all; a half application still gives an effective SPF of about 5.5.",
+        "E": "This halves the full-application time linearly, but the relationship is not linear: half the amount gives the square root of the SPF."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-015",
+      "question": "A 34-year-old woman develops an itchy, eczematous eruption confined to her face and arms 2 days after using a new sunscreen containing oxybenzone and avobenzone. Patch testing confirms allergy to oxybenzone. She asks for a sunscreen less likely to cause allergy that is also more effective. Which of the following ingredients best fits, and why?",
+      "answers": {
+        "A": "Avobenzone, because it absorbs UVA",
+        "B": "Octocrylene, because it absorbs UVB",
+        "C": "Oxybenzone at a higher SPF, because it absorbs more UV",
+        "D": "Urocanic acid, because it absorbs UVB",
+        "E": "Zinc oxide, because it reflects and scatters UV"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Avobenzone is a chemical blocker that absorbs UVR; chemical blockers carry a greater risk of allergic reaction.",
+        "B": "Octocrylene is another chemical (absorbing) blocker with a higher allergy risk than physical blockers.",
+        "C": "She is allergic to oxybenzone; a higher SPF does not remove the allergen.",
+        "D": "Urocanic acid is a natural UVB absorber produced from filaggrin breakdown in the stratum corneum, not a sunscreen ingredient.",
+        "E": "Zinc oxide and titanium dioxide are physical blockers that reflect and scatter UVR; they are more effective than chemical blockers and less likely to cause allergic reactions."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-016",
+      "question": "A 22-year-old woman spends an afternoon at the beach without sunscreen. Within minutes of sun exposure her skin darkens slightly, and this fades by evening. Three days later she develops a deeper tan that lasts several weeks. Which of the following best explains the tan that appeared after 3 days?",
+      "answers": {
+        "A": "Histamine and IL-1 release from injured keratinocytes",
+        "B": "Increased tyrosinase activity and melanocyte numbers",
+        "C": "Photo-oxidation of preexisting melanin",
+        "D": "Redistribution of existing melanosomes",
+        "E": "Thickening of the stratum corneum with urocanic acid"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "These inflammatory mediators cause the erythema of sunburn, not pigmentation.",
+        "B": "Delayed tanning is induced by UVB and appears about 72 hours after exposure through increased melanin synthesis (tyrosinase activity) and more melanocytes.",
+        "C": "Photo-oxidation of existing melanin causes immediate pigment darkening, induced by UVA and visible light, which fades quickly.",
+        "D": "Melanosome redistribution is part of immediate pigment darkening, the transient darkening she saw within minutes.",
+        "E": "The stratum corneum reflects UV and urocanic acid absorbs UVB, but these do not produce a tan."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-017",
+      "question": "A 64-year-old man who received a kidney transplant 12 years ago and takes tacrolimus has a firm, scaly, pink nodule on the back of his hand that has grown over 4 months, shown below. Biopsy shows aggregates of enlarged, atypical pink-staining cells in the dermis with keratinaceous cysts. Mutation of which gene is most likely present in this tumor?",
+      "image": {
+        "src": "images/non-melanoma-skin-cancer/017.jpg",
+        "caption": "Lesion on the back of the hand",
+        "credit": "Slides p. 29"
+      },
+      "answers": {
+        "A": "BRAF",
+        "B": "KIT",
+        "C": "PTCH1",
+        "D": "RB1",
+        "E": "TP53"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "BRAF mutations are characteristic of melanoma, not of cutaneous squamous cell carcinoma.",
+        "B": "KIT mutations occur in some melanomas and in GI stromal tumors, not in cutaneous squamous cell carcinoma.",
+        "C": "PTCH1 loss in the Hedgehog pathway is the signature of basal cell carcinoma, whose histology shows basophilic islands with peripheral palisading rather than pink-staining cells with keratin cysts.",
+        "D": "Rb is inactivated by viral proteins (HPV E7, Merkel cell polyomavirus large T antigen), but RB1 is not the signature mutation of cutaneous SCC.",
+        "E": "This is invasive SCC, for which transplant recipients have a greatly increased risk; p53 is mutated in about 90% of cutaneous SCCs, typically by UVB-induced C-to-T pyrimidine dimers."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-018",
+      "question": "A 69-year-old man has a 1.4-cm squamous cell carcinoma excised from his cheek. His physician reviews the pathology report, shown below, to decide whether the tumor is high risk for recurrence and nodal metastasis. Which of the following findings in the report places this tumor in the high-risk category?",
+      "table": [
+        [
+          "Pathology finding",
+          "Result"
+        ],
+        [
+          "Clinical diameter",
+          "1.4 cm"
+        ],
+        [
+          "Site",
+          "Left cheek"
+        ],
+        [
+          "Differentiation",
+          "Well differentiated"
+        ],
+        [
+          "Depth",
+          "Confined to the dermis"
+        ],
+        [
+          "Perineural invasion",
+          "Present"
+        ]
+      ],
+      "answers": {
+        "A": "Diameter of 1.4 cm",
+        "B": "Location on the cheek",
+        "C": "Perineural involvement",
+        "D": "Tumor confined to the dermis",
+        "E": "Well-differentiated histology"
+      },
+      "correct": "C",
+      "explanations": {
+        "A": "Size becomes a high-risk feature only above a clinical diameter of 2 cm.",
+        "B": "The high-risk locations named are the lip and ear (and temple); the cheek is not one of them.",
+        "C": "Perineural involvement is a high-risk feature of SCC, along with diameter >2 cm, poor differentiation, lip or ear location and invasion beyond fat; high-risk SCC carries a 20-30% risk of nodal metastasis.",
+        "D": "Invasion beyond subcutaneous fat is the high-risk depth feature; a tumor confined to the dermis is not.",
+        "E": "Poor differentiation, not good differentiation, is the high-risk feature."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-019",
+      "question": "A 66-year-old man with fair skin who worked as a lifeguard and then a landscaper has had several squamous cell carcinomas removed from his face. Sequencing of one tumor shows mutations of the TP53 gene consisting of C-to-T transitions at adjacent pyrimidine sites. Which of the following DNA repair pathways normally removes the lesions that cause these mutations?",
+      "answers": {
+        "A": "Base excision repair",
+        "B": "Homologous recombination",
+        "C": "Mismatch repair",
+        "D": "Nonhomologous end joining",
+        "E": "Nucleotide excision repair"
+      },
+      "correct": "E",
+      "explanations": {
+        "A": "Base excision repair removes single damaged bases (such as oxidized or deaminated bases), not bulky pyrimidine dimers.",
+        "B": "Homologous recombination repairs double-strand breaks using a sister chromatid template.",
+        "C": "Mismatch repair corrects replication errors such as base mismatches and small insertion-deletion loops.",
+        "D": "Nonhomologous end joining ligates double-strand breaks without a template.",
+        "E": "UVB causes cyclobutane pyrimidine dimers that give the signature C-to-T mutation in p53; nucleotide excision repair proteins cut out these UV-induced dimers."
+      }
+    },
+    {
+      "id": "msk-non-melanoma-skin-cancer-020",
+      "question": "A 68-year-old fair-skinned man has 10 actinic keratoses on his forearms and face. He asks about the chance that one of them will turn into squamous cell carcinoma. Assuming each lesion has an annual transformation rate of about 1%, which of the following best estimates his risk that at least one lesion becomes SCC over the next year?",
+      "answers": {
+        "A": "About 1%",
+        "B": "About 10%",
+        "C": "About 50%",
+        "D": "Less than 0.1%",
+        "E": "More than 90%"
+      },
+      "correct": "B",
+      "explanations": {
+        "A": "About 1% is the risk for a single actinic keratosis; having many lesions raises his overall risk.",
+        "B": "With an annual transformation rate of about 1% per lesion and about 10 lesions, the chance that at least one becomes SCC in the next year is about 10%, which is why patients with numerous AKs are treated.",
+        "C": "This greatly overestimates the risk from 10 lesions at about 1% each.",
+        "D": "This underestimates even the risk of a single lesion.",
+        "E": "Most actinic keratoses never transform; this estimate is far too high."
+      }
+    }
+  ]
+}
