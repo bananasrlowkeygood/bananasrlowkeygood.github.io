@@ -413,14 +413,15 @@
       return `<div class="card tile"><div class="k">${esc(k)}</div><div class="v ${cls}">${v}</div><div class="d">${d}</div></div>`;
     }
 
-    // "+12%" against the earlier number, green when up
-    function delta(now, before, money = false) {
-      if (!before) return now ? "" : "";
+    // "+12%" against the earlier number: green when better (up, or down for a cost)
+    function delta(now, before, lowerIsBetter = false) {
+      if (!before) return "";
       const p = Math.round((100 * (now - before)) / Math.abs(before));
-      const cls = p > 0 ? "up" : p < 0 ? "down" : "";
+      const better = lowerIsBetter ? p < 0 : p > 0;
+      const cls = p === 0 ? "" : better ? "up" : "down";
       return `<span class="delta ${cls}">${p > 0 ? "+" : p < 0 ? "−" : ""}${Math.abs(p)}%</span>`;
     }
-    const versus = (now, before, label, f = fmt) => `${delta(now, before)}<span>vs ${esc(f(before))} ${esc(label)}</span>`;
+    const versus = (now, before, label, f = fmt, lowerIsBetter = false) => `${delta(now, before, lowerIsBetter)}<span>vs ${esc(f(before))} ${esc(label)}</span>`;
 
     // cols: [label, "n" for numbers, extra class, width]; rows: arrays of cell html/text
     function table(cols, rows, opts = {}) {
@@ -511,7 +512,7 @@
       const month = data.month_start, last = data.last_month_start;
       $("monthName").textContent = new Date(month + 864e5).toLocaleDateString("en-US", { month: "long" });
       const c = data.cost || {};
-      const cost = tile("Model Cost", usd(c.this_month), versus(c.this_month, c.last_month, "last month", usd));
+      const cost = tile("Model Cost", usd(c.this_month), versus(c.this_month, c.last_month, "last month", usd, true));
       const paidAccts = data.buyers.filter((b) => !b.me);
       const subscribed = paidAccts.filter((b) => b.plan && ["active", "trialing"].includes(b.plan_status)).length;
       if (s.error) {
