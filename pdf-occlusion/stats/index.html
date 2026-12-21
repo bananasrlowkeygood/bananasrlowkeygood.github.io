@@ -100,7 +100,9 @@
 
     /* tiles */
     .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-    @media (max-width: 640px) { .tiles { grid-template-columns: 1fr; } }
+    #growth.tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    @media (max-width: 900px) { #growth.tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .tiles, #growth.tiles { grid-template-columns: 1fr; } }
     .tile .k { font-size: 0.86rem; color: var(--ink-2); }
     .tile .v { font-family: var(--mono); font-size: 1.7rem; font-weight: 500; margin-top: 2px; }
     .tile .d { font-size: 0.8rem; color: var(--muted); margin-top: 3px; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
@@ -251,6 +253,17 @@
         <h2>Growth <span class="sub">Last 7 Days</span></h2>
         <div class="tiles" id="growth"></div>
         <div class="card trend" id="trend"></div>
+      </section>
+
+      <section>
+        <h2>Website Visitors <span class="sub">Last 30 Days</span></h2>
+        <div class="tiles" id="visitTiles"></div>
+        <div class="card">
+          <h3 class="part">Where They Came From</h3>
+          <div class="funnel" id="visitSources"></div>
+          <h3 class="part">First Page They Saw</h3>
+          <div class="funnel" id="visitPages"></div>
+        </div>
       </section>
 
       <section>
@@ -482,9 +495,12 @@
       const active = weekly("active"), made = weekly("made");
       const fresh = new Array(data.weeks).fill(0);
       for (const r of data.new_weekly) if (keep(r) && r.wk < data.weeks) fresh[r.wk] += r.n;
+      const cards = new Array(data.weeks).fill(0);
+      for (const r of data.cards_weekly || []) if (keep(r) && r.wk < data.weeks) cards[r.wk] += r.n;
       $("growth").innerHTML = [
         tile("Active Computers", fmt(active[0]), versus(active[0], active[1], "last week")),
-        tile("Making Cards", fmt(made[0]), versus(made[0], made[1], "last week")),
+        tile("Computers Making Cards", fmt(made[0]), versus(made[0], made[1], "last week")),
+        tile("Cards Made", fmt(cards[0]), versus(cards[0], cards[1], "last week")),
         tile("New Computers", fmt(fresh[0]), versus(fresh[0], fresh[1], "last week")),
       ].join("");
 
@@ -496,7 +512,7 @@
       const max = Math.max(...idx.map((w) => active[w]), 1);
       const startOf = (w) => data.now - (w + 1) * 7 * 864e5;
       const bars = idx.map((w) => {
-        const tip = `Week of ${shortDate(startOf(w))}\nActive ${fmt(active[w])}\nMaking Cards ${fmt(made[w])}`;
+        const tip = `Week of ${shortDate(startOf(w))}\nActive ${fmt(active[w])}\nMaking Cards ${fmt(made[w])}\nCards Made ${fmt(cards[w])}`;
         const h = (100 * active[w]) / max, mh = active[w] ? Math.min(100, (100 * made[w]) / active[w]) : 0;
         return `<div class="wk" data-tip="${esc(tip)}"><div class="a" style="height:${h}%"><div class="m" style="height:${mh}%"></div></div></div>`;
       }).join("");
@@ -578,6 +594,44 @@
         return `<div class="frow"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${(100 * v) / top}%"></div></div>
           <span class="val">${fmt(v)}</span><span class="of${low ? " low" : ""}">${share}</span></div>`;
       }).join("");
+    }
+
+    // ---------------------------------------------------------------- visitors
+
+    // where a browser's first visit came from: the referring site, a campaign
+    // tag, or nothing (typed, a bookmark, or an app such as Anki)
+    function source(v) {
+      const ref = String(v.ref || "").toLowerCase().replace(/^www\./, "");
+      if (v.utm) return `Campaign: ${v.utm}`;
+      if (/(^|\.)google\./.test(ref)) return "Google";
+      const named = { "bing.com": "Bing", "duckduckgo.com": "DuckDuckGo", "reddit.com": "Reddit", "old.reddit.com": "Reddit",
+        "checkout.stripe.com": "Stripe Checkout", "github.com": "GitHub", "ankiweb.net": "AnkiWeb", "youtube.com": "YouTube" };
+      if (named[ref]) return named[ref];
+      if (ref) return ref;
+      if (String(v.path || "").startsWith("/link")) return "Anki (Signing In)";
+      return "No Referrer (Typed, Bookmark or App)";
+    }
+    const PAGE = { "/": "Home", "/make/": "PDF Occlusion Web", "/pricing/": "Pricing", "/account/": "Account", "/link/": "Link Anki",
+      "/quiz/": "Quizzes", "/privacy/": "Privacy", "/terms/": "Terms", "/help/": "Help" };
+
+    function renderVisitors() {
+      const weekly = new Array(data.weeks).fill(0);
+      for (const r of data.visits_weekly || []) if (keep(r) && r.wk < data.weeks) weekly[r.wk] += r.n;
+      // test pages on this computer are not visitors
+      const list = (data.visitors || []).filter(keep).filter((v) => !/^(127\.0\.0\.1|localhost)$/.test(String(v.ref || "")));
+      $("visitTiles").innerHTML = [
+        tile("Visitors This Week", fmt(weekly[0]), versus(weekly[0], weekly[1], "last week")),
+        tile("Visitors in 30 Days", fmt(list.length), `<span>${fmt(list.reduce((a, v) => a + v.views, 0))} page views</span>`),
+        tile("From Search", fmt(list.filter((v) => ["Google", "Bing", "DuckDuckGo"].includes(source(v))).length), `<span>Google, Bing, DuckDuckGo</span>`),
+      ].join("");
+      const count = (key) => {
+        const m = new Map();
+        for (const v of list) { const k = key(v); m.set(k, (m.get(k) || 0) + 1); }
+        return [...m].sort((a, b) => b[1] - a[1]);
+      };
+      const rows = (pairs) => pairs.length ? frows(pairs.slice(0, 12).map(([k, n]) => [k, n, list.length])) : `<div class="empty">Nothing yet</div>`;
+      $("visitSources").innerHTML = rows(count(source));
+      $("visitPages").innerHTML = rows(count((v) => PAGE[v.path] || v.path || "Unknown"));
     }
 
     function renderFunnel() {
@@ -868,6 +922,7 @@
     function render() {
       $("asof").textContent = "Updated " + when(data.now);
       renderGrowth();
+      renderVisitors();
       renderMoney();
       renderFunnel();
       renderProblems();
