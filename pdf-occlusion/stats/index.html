@@ -267,6 +267,16 @@
       </section>
 
       <section>
+        <h2>Add-on Versions <span class="sub">Computers That Opened Anki</span></h2>
+        <div class="card">
+          <h3 class="part">Last 7 Days</h3>
+          <div class="funnel" id="versionsWeek"></div>
+          <h3 class="part">Last 30 Days</h3>
+          <div class="funnel" id="versionsMonth"></div>
+        </div>
+      </section>
+
+      <section>
         <h2>Money <span class="sub" id="monthName"></span></h2>
         <div class="tiles" id="money"></div>
         <details class="card fold" id="purchasesFold">
@@ -634,6 +644,18 @@
       $("visitPages").innerHTML = rows(count((v) => PAGE[v.path] || v.path || "Unknown"));
     }
 
+    function renderVersions() {
+      const by = (key) => {
+        const m = new Map();
+        for (const r of (data.versions || []).filter(keep)) m.set(r.version || "Unknown", (m.get(r.version || "Unknown") || 0) + (r[key] || 0));
+        const pairs = [...m].filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
+        const total = pairs.reduce((a, [, n]) => a + n, 0);
+        return pairs.length ? frows(pairs.map(([v, n]) => [v, n, total])) : `<div class="empty">Nothing yet</div>`;
+      };
+      $("versionsWeek").innerHTML = by("week");
+      $("versionsMonth").innerHTML = by("month");
+    }
+
     function renderFunnel() {
       const reached = new Array(STEPS.length).fill(0);
       for (const c of data.computers.filter(keep)) for (let i = 0; i <= step(c); i++) reached[i]++;
@@ -923,6 +945,7 @@
       $("asof").textContent = "Updated " + when(data.now);
       renderGrowth();
       renderVisitors();
+      renderVersions();
       renderMoney();
       renderFunnel();
       renderProblems();
