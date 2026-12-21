@@ -596,11 +596,12 @@
       return 0;
     }
 
-    function frows(rows) {
+    // bar rows; a share under 20% is marked as a drop-off, unless plain (shares of a whole)
+    function frows(rows, plain = false) {
       const top = Math.max(rows[0]?.[1] || 0, 1);
       return rows.map(([k, v, base]) => {
         const share = base == null ? "" : pct(v, base) || "0%";
-        const low = base != null && base && v / base < 0.2;
+        const low = !plain && base != null && base && v / base < 0.2;
         return `<div class="frow"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${(100 * v) / top}%"></div></div>
           <span class="val">${fmt(v)}</span><span class="of${low ? " low" : ""}">${share}</span></div>`;
       }).join("");
@@ -639,7 +640,7 @@
         for (const v of list) { const k = key(v); m.set(k, (m.get(k) || 0) + 1); }
         return [...m].sort((a, b) => b[1] - a[1]);
       };
-      const rows = (pairs) => pairs.length ? frows(pairs.slice(0, 12).map(([k, n]) => [k, n, list.length])) : `<div class="empty">Nothing yet</div>`;
+      const rows = (pairs) => pairs.length ? frows(pairs.slice(0, 12).map(([k, n]) => [k, n, list.length]), true) : `<div class="empty">Nothing yet</div>`;
       $("visitSources").innerHTML = rows(count(source));
       $("visitPages").innerHTML = rows(count((v) => PAGE[v.path] || v.path || "Unknown"));
     }
@@ -650,7 +651,7 @@
         for (const r of (data.versions || []).filter(keep)) m.set(r.version || "Unknown", (m.get(r.version || "Unknown") || 0) + (r[key] || 0));
         const pairs = [...m].filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
         const total = pairs.reduce((a, [, n]) => a + n, 0);
-        return pairs.length ? frows(pairs.map(([v, n]) => [v, n, total])) : `<div class="empty">Nothing yet</div>`;
+        return pairs.length ? frows(pairs.map(([v, n]) => [v, n, total]), true) : `<div class="empty">Nothing yet</div>`;
       };
       $("versionsWeek").innerHTML = by("week");
       $("versionsMonth").innerHTML = by("month");
