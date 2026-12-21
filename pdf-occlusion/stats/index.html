@@ -111,13 +111,15 @@
     .delta.down { background: rgba(178, 58, 72, 0.12); color: var(--bad); }
     .v.bad { color: var(--bad); }
 
-    /* weekly trend */
+    /* daily charts */
     .trend { margin-top: 10px; }
     .trend .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
     .trend .t { font-size: 0.9rem; color: var(--ink-2); }
     .legend { display: flex; gap: 14px; font-size: 0.8rem; color: var(--ink-2); }
     .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
     .weeks { display: flex; align-items: flex-end; gap: 6px; height: 120px; margin-top: 12px; border-bottom: 1px solid var(--line); }
+    .weeks.days { gap: 2px; }
+    .weeks.days .wk .a, .weeks.days .wk .m { border-radius: 2px 2px 0 0; }
     .wk { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; justify-content: center; position: relative; }
     .wk .a { width: 100%; max-width: 46px; background: var(--bar-soft); border-radius: 4px 4px 0 0; position: relative; display: flex; align-items: flex-end; }
     .wk .m { width: 100%; background: var(--bar); border-radius: 4px 4px 0 0; }
@@ -250,18 +252,20 @@
       </header>
 
       <section>
-        <h2>Growth <span class="sub">Last 7 Days</span></h2>
+        <h2>Growth <span class="sub">Today</span></h2>
         <div class="tiles" id="growth"></div>
         <div class="card trend" id="trend"></div>
+        <div class="card trend" id="cardsTrend"></div>
       </section>
 
       <section>
-        <h2>Website Visitors <span class="sub">Last 30 Days</span></h2>
+        <h2>Website Visitors</h2>
         <div class="tiles" id="visitTiles"></div>
+        <div class="card trend" id="visitTrend"></div>
         <div class="card">
-          <h3 class="part">Where They Came From</h3>
+          <h3 class="part">Where They Came From in the Last 30 Days</h3>
           <div class="funnel" id="visitSources"></div>
-          <h3 class="part">First Page They Saw</h3>
+          <h3 class="part">First Page They Saw in the Last 30 Days</h3>
           <div class="funnel" id="visitPages"></div>
         </div>
       </section>
@@ -269,7 +273,7 @@
       <section>
         <h2>Add-on Versions <span class="sub">Computers That Opened Anki</span></h2>
         <div class="card">
-          <h3 class="part">Last 7 Days</h3>
+          <h3 class="part">Today</h3>
           <div class="funnel" id="versionsWeek"></div>
           <h3 class="part">Last 30 Days</h3>
           <div class="funnel" id="versionsMonth"></div>
@@ -494,43 +498,52 @@
 
     // ---------------------------------------------------------------- growth
 
-    // weeks count back from the load (0 = the last 7 days)
-    function weekly(what) {
-      const out = new Array(data.weeks).fill(0);
-      for (const r of data.weekly) if (r.what === what && keep(r) && r.wk < data.weeks) out[r.wk] += r.d;
+    // days in your time zone: [0] today, [1] yesterday ... and .soFar, yesterday
+    // up to this time of day (so today so far is compared fairly)
+    function daily(rows, pick = () => true) {
+      const out = new Array(data.days).fill(0);
+      out.soFar = 0;
+      for (const r of rows || []) {
+        if (!keep(r) || !pick(r)) continue;
+        if (r.day === -1) out.soFar += r.n; else if (r.day >= 0 && r.day < data.days) out[r.day] += r.n;
+      }
       return out;
+    }
+    const dayStart = (d) => data.today_start - d * 864e5;
+    const vsYesterday = (a, f = fmt) => versus(a[0], a.soFar, "by now yesterday", f);
+
+    // one bar a day, oldest first from the first day with anything; `inner`
+    // draws a darker part inside each bar (a share of it)
+    function dayChart(title, a, { legend = "", inner = null, tip }) {
+      let first = data.days - 1;
+      while (first > 0 && !a[first]) first--;
+      const max = Math.max(...a.slice(0, first + 1), 1);
+      const bars = [];
+      for (let d = first; d >= 0; d--) {
+        const h = (100 * a[d]) / max, mh = inner && a[d] ? Math.min(100, (100 * inner[d]) / a[d]) : 0;
+        bars.push(`<div class="wk" data-tip="${esc(tip(d))}"><div class="a" style="height:${h}%">${inner ? `<div class="m" style="height:${mh}%"></div>` : ""}</div></div>`);
+      }
+      return `<div class="top"><span class="t">${esc(title)}</span>${legend}</div>
+        <div class="weeks days">${bars.join("")}</div>
+        <div class="axis"><span>${esc(shortDate(dayStart(first)))}</span><span>Today</span></div>`;
     }
 
     function renderGrowth() {
-      const active = weekly("active"), made = weekly("made");
-      const fresh = new Array(data.weeks).fill(0);
-      for (const r of data.new_weekly) if (keep(r) && r.wk < data.weeks) fresh[r.wk] += r.n;
-      const cards = new Array(data.weeks).fill(0);
-      for (const r of data.cards_weekly || []) if (keep(r) && r.wk < data.weeks) cards[r.wk] += r.n;
+      const active = daily(data.daily, (r) => r.what === "active"), made = daily(data.daily, (r) => r.what === "made");
+      const fresh = daily(data.new_daily), cards = daily(data.cards_daily);
       $("growth").innerHTML = [
-        tile("Active Computers", fmt(active[0]), versus(active[0], active[1], "last week")),
-        tile("Computers Making Cards", fmt(made[0]), versus(made[0], made[1], "last week")),
-        tile("Cards Made", fmt(cards[0]), versus(cards[0], cards[1], "last week")),
-        tile("New Computers", fmt(fresh[0]), versus(fresh[0], fresh[1], "last week")),
+        tile("Active Computers", fmt(active[0]), vsYesterday(active)),
+        tile("Computers Making Cards", fmt(made[0]), vsYesterday(made)),
+        tile("Cards Made", fmt(cards[0]), vsYesterday(cards)),
+        tile("New Computers", fmt(fresh[0]), vsYesterday(fresh)),
       ].join("");
-
-      // oldest week first, from the first week with anything in it
-      let first = data.weeks - 1;
-      while (first > 0 && !active[first] && !made[first]) first--;
-      const idx = [];
-      for (let w = first; w >= 0; w--) idx.push(w);
-      const max = Math.max(...idx.map((w) => active[w]), 1);
-      const startOf = (w) => data.now - (w + 1) * 7 * 864e5;
-      const bars = idx.map((w) => {
-        const tip = `Week of ${shortDate(startOf(w))}\nActive ${fmt(active[w])}\nMaking Cards ${fmt(made[w])}\nCards Made ${fmt(cards[w])}`;
-        const h = (100 * active[w]) / max, mh = active[w] ? Math.min(100, (100 * made[w]) / active[w]) : 0;
-        return `<div class="wk" data-tip="${esc(tip)}"><div class="a" style="height:${h}%"><div class="m" style="height:${mh}%"></div></div></div>`;
-      }).join("");
-      $("trend").innerHTML = `
-        <div class="top"><span class="t">Computers Each Week</span>
-          <span class="legend"><span><i style="background:var(--bar-soft)"></i>Active</span><span><i style="background:var(--bar)"></i>Making Cards</span></span></div>
-        <div class="weeks">${bars}</div>
-        <div class="axis"><span>${esc(shortDate(startOf(first)))}</span><span>This Week</span></div>`;
+      const day = (d) => (d === 0 ? "Today" : shortDate(dayStart(d)));
+      $("trend").innerHTML = dayChart("Computers Each Day", active, {
+        inner: made,
+        legend: `<span class="legend"><span><i style="background:var(--bar-soft)"></i>Active</span><span><i style="background:var(--bar)"></i>Making Cards</span></span>`,
+        tip: (d) => `${day(d)}\nActive ${fmt(active[d])}\nMaking Cards ${fmt(made[d])}\nNew ${fmt(fresh[d])}`,
+      });
+      $("cardsTrend").innerHTML = dayChart("Cards Made Each Day", cards, { tip: (d) => `${day(d)}\nCards Made ${fmt(cards[d])}` });
     }
 
     // ---------------------------------------------------------------- money
@@ -626,12 +639,11 @@
       "/quiz/": "Quizzes", "/privacy/": "Privacy", "/terms/": "Terms", "/help/": "Help" };
 
     function renderVisitors() {
-      const weekly = new Array(data.weeks).fill(0);
-      for (const r of data.visits_weekly || []) if (keep(r) && r.wk < data.weeks) weekly[r.wk] += r.n;
+      const visits = daily(data.visits_daily);
       // test pages on this computer are not visitors
       const list = (data.visitors || []).filter(keep).filter((v) => !/^(127\.0\.0\.1|localhost)$/.test(String(v.ref || "")));
       $("visitTiles").innerHTML = [
-        tile("Visitors This Week", fmt(weekly[0]), versus(weekly[0], weekly[1], "last week")),
+        tile("Visitors Today", fmt(visits[0]), vsYesterday(visits)),
         tile("Visitors in 30 Days", fmt(list.length), `<span>${fmt(list.reduce((a, v) => a + v.views, 0))} page views</span>`),
         tile("From Search", fmt(list.filter((v) => ["Google", "Bing", "DuckDuckGo"].includes(source(v))).length), `<span>Google, Bing, DuckDuckGo</span>`),
       ].join("");
@@ -641,6 +653,7 @@
         return [...m].sort((a, b) => b[1] - a[1]);
       };
       const rows = (pairs) => pairs.length ? frows(pairs.slice(0, 12).map(([k, n]) => [k, n, list.length]), true) : `<div class="empty">Nothing yet</div>`;
+      $("visitTrend").innerHTML = dayChart("Visitors Each Day", visits, { tip: (d) => `${d === 0 ? "Today" : shortDate(dayStart(d))}\nVisitors ${fmt(visits[d])}` });
       $("visitSources").innerHTML = rows(count(source));
       $("visitPages").innerHTML = rows(count((v) => PAGE[v.path] || v.path || "Unknown"));
     }
@@ -653,7 +666,7 @@
         const total = pairs.reduce((a, [, n]) => a + n, 0);
         return pairs.length ? frows(pairs.map(([v, n]) => [v, n, total]), true) : `<div class="empty">Nothing yet</div>`;
       };
-      $("versionsWeek").innerHTML = by("week");
+      $("versionsWeek").innerHTML = by("today");
       $("versionsMonth").innerHTML = by("month");
     }
 
