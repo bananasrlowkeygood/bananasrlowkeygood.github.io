@@ -161,6 +161,12 @@
     @media (max-width: 760px) { .occ { grid-template-columns: 6.5em minmax(0, 1fr); } .occ .msg2 { grid-column: 1 / -1; padding-bottom: 4px; } }
     .caret { display: inline-block; width: 1em; color: var(--accent); }
     .empty { color: var(--muted); font-size: 0.88rem; padding: 6px 0; }
+    .fb { padding: 10px 0; border-top: 1px solid var(--line); }
+    .fb:first-child { border-top: none; padding-top: 2px; }
+    .fb-head { display: flex; justify-content: space-between; gap: 12px; font-size: 0.85rem; margin-bottom: 4px; }
+    .fb-head .who { cursor: pointer; font-weight: 500; overflow-wrap: anywhere; }
+    .fb-head .lo { white-space: nowrap; }
+    .fb-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.45; }
     .filterbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
     .filterbar input {
       height: 30px; border: 1px solid var(--line); border-radius: 8px; background: #fbfaff; flex: 1 1 200px;
@@ -261,7 +267,7 @@
         <div class="card">
           <h3 class="part">Add-on</h3>
           <div class="funnel" id="funnel"></div>
-          <h3 class="part">Make Cards on the Website</h3>
+          <h3 class="part">PDF Occlusion Web</h3>
           <div class="funnel" id="webFunnel"></div>
         </div>
       </section>
@@ -269,6 +275,11 @@
       <section>
         <h2>Problems <span class="sub">Last 30 Days</span></h2>
         <div class="card tablewrap" id="problems"></div>
+      </section>
+
+      <section>
+        <h2>Feedback <span class="sub">PDF Occlusion Web Beta</span></h2>
+        <div class="card" id="feedback"></div>
       </section>
 
       <section>
@@ -578,7 +589,7 @@
       for (const r of data.web.filter(keep)) w[r.name] = (w[r.name] || 0) + r.n;
       const opened = w.page_view || 0, sent = w.web_deck_created || 0;
       $("webFunnel").innerHTML = frows([
-        ["Opened Make Cards", opened, null],
+        ["Opened PDF Occlusion Web", opened, null],
         ["Downloaded a Deck", w.deck_downloaded || 0, opened],
         ["Sent to Anki", sent, opened],
         ["Reached Anki", w.web_deck_in_anki || 0, sent],
@@ -647,6 +658,16 @@
         tr.querySelector(".caret").textContent = more.hidden ? "▸" : "▾";
       }));
       $("problems").querySelectorAll(".who[data-dev]").forEach((el) => el.addEventListener("click", () => openPerson(el.dataset.dev)));
+    }
+
+    // ---------------------------------------------------------------- feedback
+
+    function renderFeedback() {
+      const list = (data.feedback || []).filter(keep);
+      $("feedback").innerHTML = list.length ? list.map((f) => `<div class="fb">
+          <div class="fb-head"><span class="who" data-dev="${esc(f.device || "")}">${esc(f.email || "Signed Out")}</span><span class="lo">${esc(when(f.at))}</span></div>
+          <div class="fb-text">${esc(f.text || "")}</div></div>`).join("") : `<div class="empty">Nothing yet</div>`;
+      $("feedback").querySelectorAll(".who[data-dev]").forEach((el) => el.addEventListener("click", () => el.dataset.dev && openPerson(el.dataset.dev)));
     }
 
     // ---------------------------------------------------------------- details
@@ -850,6 +871,7 @@
       renderMoney();
       renderFunnel();
       renderProblems();
+      renderFeedback();
       renderRuns();
       renderPeople();
     }
