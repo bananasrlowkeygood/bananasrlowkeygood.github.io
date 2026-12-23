@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#f0ecf8" />
+  <title>calories — bananasrlowkeygood</title>
+  <link rel="icon" type="image/x-icon" href="../static/assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="calories.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="back-link" href="../index.html">← bananasrlowkeygood</a>
+    <nav class="tabs" id="tabs" hidden>
+      <button data-act="tab" data-tab="today">today</button>
+      <button data-act="tab" data-tab="trends">trends</button>
+      <button data-act="tab" data-tab="settings">settings</button>
+    </nav>
+  </header>
+  <main id="view"></main>
+  <dialog id="sheet"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
