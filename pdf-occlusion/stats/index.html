@@ -609,6 +609,19 @@
       return 0;
     }
 
+    // an account that signed up on the website and never linked Anki
+    function webStep(a) {
+      if (a.bought) return ["Bought", "paid"];
+      if (a.runs) return ["Ran Generate", "good"];
+      if (a.sent) return ["Sent to Anki", "good"];
+      if (a.downloaded) return ["Downloaded a Deck", "good"];
+      return ["Signed Up on Web", "warm"];
+    }
+    // everyone: add-on computers, and accounts without one (key "u:" + uid)
+    const people = () => [...data.computers, ...(data.accounts || []).map((a) => ({ ...a, device: `u:${a.uid}`, web: true }))]
+      .sort((a, b) => b.last_seen - a.last_seen);
+    const gotTo = (c) => (c.web ? webStep(c) : STEPS[step(c)]);
+
     // bar rows; a share under 20% is marked as a drop-off, unless plain (shares of a whole)
     function frows(rows, plain = false) {
       const top = Math.max(rows[0]?.[1] || 0, 1);
@@ -785,12 +798,12 @@
 
     function renderPeople() {
       const q = $("pWho").value.trim().toLowerCase();
-      const all = data.computers.filter(keep);
+      const all = people().filter(keep);
       $("peopleCount").textContent = fmt(all.length);
       const list = all.filter((c) => !q || (c.email || "").toLowerCase().includes(q) || c.device.startsWith(q) || (c.os || "").toLowerCase().includes(q));
       $("people").innerHTML = table(
         [["Who", "", "", ""], ["Got To", "nw", "", "w-step"], ["Cards", "n", "lo", "w-num"], ["Runs", "n", "lo", "w-num"], ["First Seen", "nw", "lo", "w-day"], ["Last Seen", "nw", "", "w-ago"]],
-        list.map((c) => { const s = STEPS[step(c)]; return [who(c.email, c.device), pill(s[0], s[1]), c.cards, c.runs, shortDate(c.first_seen), ago(c.last_seen)]; }),
+        list.map((c) => { const s = gotTo(c); return [who(c.email, c.device), pill(s[0], s[1]), c.cards, c.runs, shortDate(c.first_seen), ago(c.last_seen)]; }),
         { keys: list.map((c) => c.device) },
       );
       sortable($("people"));
@@ -877,7 +890,7 @@
 
     async function openPerson(device) {
       const seq = ++personSeq;
-      const c = data.computers.find((x) => x.device === device) || { device };
+      const c = people().find((x) => x.device === device) || { device };
       $("dWho").textContent = who(c.email, device);
       $("dSub").textContent = [c.os, c.anki ? "Anki " + c.anki : "", c.version ? "Add-on " + c.version : ""].filter(Boolean).join(", ");
       $("dFacts").innerHTML = "";
@@ -887,14 +900,14 @@
       $("shade").classList.add("open");
       let events, jobs, client = c;
       try {
-        const r = await get(`/v1/admin/person?device=${encodeURIComponent(device)}`, store.get());
+        const r = await get(`/v1/admin/person?${c.web ? `uid=${encodeURIComponent(c.uid)}` : `device=${encodeURIComponent(device)}`}`, store.get());
         events = r.events; jobs = r.jobs; client = { ...c, ...r.client };
       } catch {
         events = [];
-        jobs = data.jobs.filter((j) => j.device === device);
+        jobs = data.jobs.filter((j) => (c.web ? j.email === c.email : j.device === device));
       }
       if (seq !== personSeq) return;
-      const st = STEPS[step({ ...c, ...client })];
+      const st = gotTo({ ...c, ...client });
       const quizzes = events.filter((e) => e.name === "quiz_done").map((e) => parse(e.props) || {});
       const fact = (k, v) => (v === "" || v == null ? "" : `<div class="fact"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`);
       $("dFacts").innerHTML = [
