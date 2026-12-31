@@ -389,6 +389,10 @@
           <div class="head"><h2>Sales</h2><span class="sub" id="salesCount"></span></div>
           <div class="card" id="purchases"></div>
         </section>
+        <section>
+          <div class="head"><h2>US Sales by State</h2><span class="sub">Without Managed Payments</span></div>
+          <div class="card" id="states"></div>
+        </section>
       </div>
 
       <div class="page" id="p-website">
@@ -726,6 +730,10 @@
       for (const e of [...((data.books || {}).errors || []), ...((data.stripe || {}).error ? [`Stripe: ${data.stripe.error}`] : [])]) {
         list.push(["bad", "!", `A bill could not be read. ${e}`, `href="#money"`, "See Money"]);
       }
+      for (const s of byState().filter((x) => x.most >= STATE_WARN)) {
+        list.push(["bad", "!", `${plural(s.most, "sale")} in ${s.state} in one year. ${s.most >= STATE_LIMIT ? "Many states require sales tax from 200" : "Check its sales tax rules before 200"}`, `href="#money"`, "See States"]);
+      }
+      if ((data.stripe || {}).more) list.push(["bad", "!", "Stripe has more sales than this page reads, so the counts by state are too low", `href="#money"`, "See States"]);
       const words = { active: "People using Anki with the add-on", fresh: "New installs", made: "People making cards", cards: "Cards made" };
       const moved = Object.entries(metrics()).filter(([, m]) => m.was >= 5).map(([id, m]) => [id, m, change(m.now, m.was)])
         .filter(([, , p]) => Math.abs(p) >= 25).sort((a, b) => a[2] - b[2]);
@@ -939,7 +947,32 @@
     let flowWidth = innerWidth;
     addEventListener("resize", () => { if (data && innerWidth !== flowWidth) { flowWidth = innerWidth; renderFlow(bookCols()); renderGrowth(); renderVisitors(); } });
 
+    // Sales we made ourselves (US, without Managed Payments), by state. Many states
+    // want sales tax collected from 200 sales in this calendar year or the last one.
+    // Refunded sales and your own purchases count too.
+    const STATE_LIMIT = 200, STATE_WARN = 150;
+    function byState() {
+      const year = new Date(data.now).getFullYear(), by = new Map();
+      for (const t of txList().filter((x) => GROSS.has(x.type) && x.direct)) {
+        const s = t.state || "Unknown", y = new Date(t.at).getFullYear();
+        if (!by.has(s)) by.set(s, { state: s, now: 0, last: 0, total: 0 });
+        const o = by.get(s);
+        if (y === year) { o.now++; o.total += t.amount; } else if (y === year - 1) o.last++;
+      }
+      return [...by.values()].map((o) => ({ ...o, most: Math.max(o.now, o.last) })).filter((o) => o.most).sort((a, b) => b.most - a.most || a.state.localeCompare(b.state));
+    }
+    function renderStates() {
+      const year = new Date(data.now).getFullYear();
+      grid("states", [
+        { name: "State", value: (s) => s.state, cell: (s) => s.state },
+        { name: `Sales in ${year}`, n: 1, value: (s) => s.now, cell: (s) => (s.now >= STATE_WARN ? pill(`${s.now} of ${STATE_LIMIT}`, "bad") : s.now) },
+        { name: `Sales in ${year - 1}`, n: 1, value: (s) => s.last, cell: (s) => (s.last >= STATE_WARN ? pill(`${s.last} of ${STATE_LIMIT}`, "bad") : s.last) },
+        { name: `Paid in ${year}`, n: 1, value: (s) => s.total, cell: (s) => usd(s.total) },
+      ], byState());
+    }
+
     function renderSales() {
+      renderStates();
       const list = txList().filter((t) => GROSS.has(t.type) || REFUND.has(t.type)).filter(keep);
       const buyers = new Set(list.filter((t) => GROSS.has(t.type) && t.email).map((t) => t.email.toLowerCase())).size;
       $("salesCount").textContent = buyers ? `${plural(buyers, "Buyer")}` : "";
@@ -948,9 +981,10 @@
       const utcDay = (ms) => new Date(ms).toISOString().slice(0, 10);
       const before_tax = (t) => t.amount - (t.fees || []).filter((f) => f.type.startsWith("withheld_tax")).reduce((a, f) => a + f.amount, 0);
       const managed = (t) => {
+        if (t.direct) return 0;
         const fees = txList().filter((x) => x.type === "stripe_fee" && x.description.includes(utcDay(t.at)));
         if (!fees.length) return null;
-        const day = txList().filter((x) => GROSS.has(x.type) && utcDay(x.at) === utcDay(t.at)).reduce((a, x) => a + before_tax(x), 0);
+        const day = txList().filter((x) => GROSS.has(x.type) && !x.direct && utcDay(x.at) === utcDay(t.at)).reduce((a, x) => a + before_tax(x), 0);
         return -fees.reduce((a, x) => a + x.net, 0) * (before_tax(t) / day);
       };
       const tax = (t) => t.amount - before_tax(t), refund = (t) => REFUND.has(t.type);
@@ -1302,6 +1336,7 @@
         case "account_deleted": return "deleted the account";
         case "api_error": return `refused ${p.path} (${p.status}): ${p.message}${p.detail ? " (" + p.detail + ")" : ""}`;
         case "checkout_start": return `started checkout for ${p.product}`;
+        case "checkout_outside": return `paid in the US checkout from ${p.country || "an unknown country"}, not charged`;
         case "purchase": return `bought ${p.product}${p.amount ? ` for ${usd(p.amount)}` : ""}`;
         case "subscription": return `subscription ${p.status}${p.product ? ` (${p.product})` : ""}`;
         default: return e.name.replace(/_/g, " ") + (e.props ? ": " + Object.entries(p).map(([k, v]) => `${k.replace(/_/g, " ")} ${typeof v === "object" ? JSON.stringify(v) : v}`).join(", ") : "");
