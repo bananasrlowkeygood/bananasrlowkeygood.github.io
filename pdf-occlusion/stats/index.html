@@ -148,7 +148,7 @@
     th.n, td.n { text-align: right; }
     td { padding: 6px 8px; border-bottom: 1px solid rgba(92, 79, 122, 0.08); overflow-wrap: anywhere; vertical-align: top; }
     td.n, td.nw { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: normal; }
-    th.w-date { width: 10.5em; } th.w-who { width: 28%; } th.w-money { width: 6.5em; } th.w-num { width: 5em; }
+    th.w-date { width: 10.5em; } th.w-who { width: 28%; } th.w-money { width: 6.5em; } th.w-fee { width: 7.5em; } th.w-num { width: 5em; }
     th.w-res { width: 9em; } th.w-step { width: 12em; } th.w-day { width: 6em; } th.w-ago { width: 9em; } th.w-where { width: 6.5em; }
     @media (max-width: 760px) {
       .lo { display: none; }
@@ -156,6 +156,22 @@
       th.w-date { width: 5.5em; } th.w-who { width: auto; } th.w-res { width: 7.5em; } th.w-step { width: 10em; } th.w-ago { width: 5.5em; } th.w-num { width: 3.5em; }
       td.nw { white-space: normal; overflow: visible; }
     }
+    /* the flow chart above it */
+    .flow { margin-top: 10px; }
+    .flow-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+    .flow-head h3.part { margin: 0; }
+    .periods { display: flex; gap: 4px; }
+    .periods button { font: inherit; font-size: 0.8rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 7px; background: transparent; color: var(--ink-2); cursor: pointer; }
+    .periods button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--light); }
+    #flow svg { display: block; width: 100%; }
+    #flow path { fill: var(--bar); fill-opacity: 0.22; }
+    #flow path:hover { fill-opacity: 0.45; }
+    #flow rect { fill: var(--bar); }
+    #flow .good { fill: var(--good); } #flow .bad { fill: var(--bad); }
+    #flow text { fill: var(--ink); font-size: 12.5px; pointer-events: none; }
+    #flow text .amt { font-family: var(--mono); font-size: 11.5px; fill: var(--ink-2); }
+    @media (max-width: 480px) { #flow text { font-size: 11px; } #flow text .amt { font-size: 10.5px; } }
+
     /* profit: what came in, what went out, what is left */
     .books { margin-top: 10px; }
     .books th, .books tr.line td:first-child { cursor: default; }
@@ -292,6 +308,10 @@
       <section>
         <h2>Money <span class="sub" id="monthName"></span></h2>
         <div class="tiles" id="money"></div>
+        <div class="card flow">
+          <div class="flow-head"><h3 class="part">Where the Money Goes</h3><div class="periods" id="periods" role="group" aria-label="Period"></div></div>
+          <div id="flow"></div>
+        </div>
         <div class="card books" id="books"></div>
         <details class="card fold" id="purchasesFold">
           <summary>Purchases <span class="sub" id="purchasesCount"></span></summary>
@@ -560,48 +580,147 @@
 
     const GROSS = new Set(["charge", "payment"]);
     const REFUND = new Set(["refund", "payment_refund", "payment_failure_refund"]);
-    const PAYOUT = new Set(["payout", "payout_cancel", "payout_failure", "transfer", "transfer_cancel", "transfer_failure"]);
+    const PAYOUT = new Set(["payout", "payout_cancel", "payout_failure", "transfer", "transfer_cancel", "transfer_failure",
+      "payout_minimum_balance_hold", "payout_minimum_balance_release"]);
     // the owner's own purchases are tests: their money is not earned, but
     // what they cost (stripe's fee) still counts
     const real = (t) => (t.me ? { ...t, amount: 0, net: -t.fee } : t);
     const txList = () => ((data.stripe || {}).transactions || []).filter((t) => !PAYOUT.has(t.type));
     const netBetween = (a, b) => txList().filter((t) => t.at >= a && t.at < b).map(real).reduce((s, t) => s + t.net, 0);
 
-    // each month (UTC, as the bills count them) and all of them: sales after
-    // Stripe's fees, less what it costs to run, less what went into building it
-    function renderBooks() {
-      const b = data.books || { months: [], errors: [] };
-      const s = data.stripe || {};
-      const problems = [...(b.errors || []), ...(s.error ? [`Stripe: ${s.error}`] : [])];
-      const rows = b.months.map((m) => {
-        const [y, mo] = m.month.split("-").map(Number);
-        const sales = s.error ? null : netBetween(Date.UTC(y, mo - 1, 1), Date.UTC(y, mo, 1));
-        return { ...m, sales, name: new Date(y, mo - 1, 1).toLocaleDateString("en-US", { month: "long" }) };
-      });
-      const keys = ["sales", "free", "paid", "cloudflare", "own", "testing"];
-      // a bill that could not be read leaves its line, and the profit, blank
-      const add = (list) => (list.some((x) => x == null) ? null : list.reduce((a, x) => a + x, 0));
-      const total = Object.fromEntries(keys.map((k) => [k, add(rows.map((r) => r[k]))]));
-      const cols = [...rows.slice(-2).reverse(), { ...total, name: "All Time" }];
-      const running = (r) => add([r.free, r.paid, r.cloudflare]);
-      const building = (r) => add([r.own, r.testing]);
-      const profit = (r) => { const out = add([running(r), building(r)]); return r.sales == null || out == null ? null : r.sales - out; };
-      const line = (name, get, cls = "line", tone = () => "") => `<tr class="${cls}"><td>${name}</td>${cols.map((r) => {
-        const v = get(r);
-        return `<td class="n ${v == null ? "" : tone(v)}">${v == null ? "Unknown" : usd(Math.abs(v) < 0.005 ? 0 : v)}</td>`;
-      }).join("")}</tr>`;
-      $("books").innerHTML = (rows.length ? `<table><thead><tr><th>Profit</th>${cols.map((r) => `<th class="n w-month">${esc(r.name)}</th>`).join("")}</tr></thead><tbody>
-        ${line("Sales After Fees", (r) => r.sales, "sum")}
-        ${line("Running Costs", running, "sum")}
-        ${line("Free Credits", (r) => r.free)}
-        ${line("Paid Credits", (r) => r.paid)}
-        ${line("Cloudflare and Domain", (r) => r.cloudflare)}
-        ${line("Reinvested", building, "sum")}
-        ${line("Your Own Runs", (r) => r.own)}
-        ${line("Testing Outside the App", (r) => r.testing)}
-        ${line("Profit", profit, "sum last", (v) => (v < 0 ? "bad" : "good"))}
-      </tbody></table>` : "") + problems.map((p) => `<div class="empty">${esc(p)}</div>`).join("");
+    // What Stripe did with the money between two times, in dollars. Its own fee
+    // comes in three parts: card processing, taken from each payment; Managed
+    // Payments (it files the sales tax), taken a day later; and the tax on that.
+    function sales(a, b) {
+      const o = { customers: 0, salestax: 0, processing: 0, managed: 0, feetax: 0, other: 0, sales: 0 };
+      for (const t of txList().filter((x) => x.at >= a && x.at < b).map(real)) {
+        o.sales += t.net;
+        if (t.type === "stripe_fee") o.managed -= t.amount;
+        else if (GROSS.has(t.type) || REFUND.has(t.type)) o.customers += t.amount;
+        else o.other -= t.amount;                       // disputes and adjustments
+        let left = t.fee;
+        for (const f of t.fees || []) {
+          o[f.type.startsWith("withheld_tax") ? "salestax" : f.type === "tax" ? "feetax" : "processing"] += f.amount;
+          left -= f.amount;
+        }
+        o.processing += left;                           // a fee Stripe did not itemize
+      }
+      return o;
     }
+
+    // a bill that could not be read leaves its line, and the profit, blank
+    const add = (list) => (list.some((x) => x == null) ? null : list.reduce((a, x) => a + x, 0));
+    const cents = (v) => (Math.abs(v) < 0.005 ? 0 : v);
+
+    // each month (UTC, as the bills count them), newest first, then all of them
+    function bookCols() {
+      const off = !!(data.stripe || {}).error;
+      const rows = ((data.books || {}).months || []).map((m) => {
+        const [y, mo] = m.month.split("-").map(Number);
+        const got = sales(Date.UTC(y, mo - 1, 1), Date.UTC(y, mo, 1));
+        if (off) for (const k in got) got[k] = null;
+        return { ...m, ...got, name: new Date(y, mo - 1, 1).toLocaleDateString("en-US", { month: "long" }) };
+      });
+      if (!rows.length) return [];
+      const total = { name: "All Time" };
+      for (const k in rows[0]) if (k !== "name" && k !== "month") total[k] = add(rows.map((r) => r[k]));
+      return [...rows.slice(-2).reverse(), total].map((r) => {
+        const stripeFees = add([r.processing, r.managed, r.feetax, r.other]);
+        const running = add([r.free, r.paid, r.cloudflare]), building = add([r.own, r.testing]);
+        const out = add([running, building]);
+        return { ...r, stripeFees, running, building, profit: r.sales == null || out == null ? null : r.sales - out };
+      });
+    }
+
+    // sales, less Stripe's part, less what it costs to run, less what went into building it
+    function renderBooks() {
+      const cols = bookCols();
+      const problems = [...((data.books || {}).errors || []), ...((data.stripe || {}).error ? [`Stripe: ${data.stripe.error}`] : [])];
+      const line = (name, key, cls = "line", tone = () => "") => `<tr class="${cls}"><td>${name}</td>${cols.map((r) => {
+        const v = r[key];
+        return `<td class="n ${v == null ? "" : tone(v)}">${v == null ? "Unknown" : usd(cents(v))}</td>`;
+      }).join("")}</tr>`;
+      $("books").innerHTML = (cols.length ? `<table><thead><tr><th>Profit</th>${cols.map((r) => `<th class="n w-month">${esc(r.name)}</th>`).join("")}</tr></thead><tbody>
+        ${line("Customers Paid", "customers", "sum")}
+        ${line("Sales Tax", "salestax", "sum")}
+        ${line("Stripe Fees", "stripeFees", "sum")}
+        ${line("Card Processing", "processing")}
+        ${line("Managed Payments", "managed")}
+        ${line("Tax on Stripe's Fee", "feetax")}
+        ${cols.some((r) => r.other && cents(r.other)) ? line("Disputes and Adjustments", "other") : ""}
+        ${line("Sales After Fees", "sales", "sum")}
+        ${line("Running Costs", "running", "sum")}
+        ${line("Free Credits", "free")}
+        ${line("Paid Credits", "paid")}
+        ${line("Cloudflare and Domain", "cloudflare")}
+        ${line("Reinvested", "building", "sum")}
+        ${line("Your Own Runs", "own")}
+        ${line("Testing Outside the App", "testing")}
+        ${line("Profit", "profit", "sum last", (v) => (v < 0 ? "bad" : "good"))}
+      </tbody></table>` : "") + problems.map((p) => `<div class="empty">${esc(p)}</div>`).join("");
+      renderFlow(cols);
+    }
+
+    // The same numbers as a Sankey. What customers paid covers each group in
+    // turn; what it cannot cover came from the owner's pocket.
+    let period = "All Time";
+    function renderFlow(cols) {
+      if (!cols.some((c) => c.name === period)) period = "All Time";
+      $("periods").innerHTML = cols.map((c) => `<button type="button" aria-pressed="${c.name === period}">${esc(c.name)}</button>`).join("");
+      $("periods").querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => { period = cols[i].name; renderFlow(cols); }));
+      const c = cols.find((x) => x.name === period);
+      const groups = !c || c.profit == null ? [] : [
+        ["Sales Tax", c.salestax, []],
+        ["Stripe Fees", c.stripeFees, [["Card Processing", c.processing], ["Managed Payments", c.managed], ["Tax on Stripe's Fee", c.feetax], ["Disputes and Adjustments", c.other]]],
+        ["Running Costs", c.running, [["Free Credits", c.free], ["Paid Credits", c.paid], ["Cloudflare and Domain", c.cloudflare]]],
+        ["Reinvested", c.building, [["Your Own Runs", c.own], ["Testing Outside the App", c.testing]]],
+        ["Profit", Math.max(0, c.profit), []],
+      ].filter((g) => cents(g[1]) > 0);
+      if (!groups.length) { $("flow").innerHTML = `<div class="empty">${c && c.profit == null ? "Unknown until every bill can be read" : "Nothing yet"}</div>`; return; }
+
+      const W = Math.max(280, $("flow").clientWidth), phone = W < 480;
+      const NODE = 10, SLOT = 32, GAP = 10, right = phone ? 118 : 190;
+      const total = groups.reduce((a, g) => a + g[1], 0), k = (phone ? 200 : 230) / total;
+      const h = (v) => Math.max(2, v * k);
+      const X = [0, (W - right - NODE) / 2, W - right - NODE];
+      const paid = Math.min(Math.max(0, c.customers), total);
+      const node = (name, v, tone = "") => ({ name, v, tone, out: 0, in: 0 });
+      const left = [node("Customers Paid", paid), node("From Your Pocket", total - paid, "bad")].filter((n) => cents(n.v) > 0);
+      const mid = groups.map(([name, v]) => node(name, v, name === "Profit" ? "good" : ""));
+      const leaves = [], links = [];
+      groups.forEach(([, , parts], i) => parts.filter((p) => cents(p[1]) > 0).forEach(([name, v]) => {
+        const n = node(name, v); leaves.push(n); links.push([mid[i], n, v]);
+      }));
+      let s = 0, room = left[0].v;
+      for (const m of mid) for (let need = m.v; need > 1e-6 && s < left.length;) {
+        const v = Math.min(need, room);
+        if (v > 1e-6) links.push([left[s], m, v]);
+        need -= v; room -= v;
+        if (room <= 1e-6) room = left[++s]?.v ?? 0;
+      }
+      // each node gets room for its two-line label, however thin it is
+      const columns = [left, mid, leaves];
+      const tall = (list) => list.reduce((a, n) => a + Math.max(SLOT, h(n.v)) + GAP, -GAP);
+      const H = Math.max(...columns.map(tall)) + 4;
+      columns.forEach((list, ci) => {
+        let y = (H - tall(list)) / 2;
+        for (const n of list) { const slot = Math.max(SLOT, h(n.v)); n.x = X[ci]; n.y = y + (slot - h(n.v)) / 2; y += slot + GAP; }
+      });
+      const paths = links.map(([a, b, v]) => {
+        const t = h(v), x0 = a.x + NODE, x1 = b.x, xm = (x0 + x1) / 2, y0 = a.y + a.out, y1 = b.y + b.in;
+        a.out += v * k; b.in += v * k;
+        return `<path data-tip="${esc(`${a.name} to ${b.name}\n${usd(v)}`)}" d="M${x0},${y0}C${xm},${y0} ${xm},${y1} ${x1},${y1}L${x1},${y1 + t}C${xm},${y1 + t} ${xm},${y0 + t} ${x0},${y0 + t}Z"/>`;
+      }).join("");
+      const marks = columns.flat().map((n) => {
+        const y = n.y + h(n.v) / 2, x = n.x + NODE + 6;
+        const words = phone ? n.name.replace("From Your Pocket", "Your Pocket").replace("Cloudflare and Domain", "Cloudflare").replace("Testing Outside the App", "Testing").replace("Disputes and Adjustments", "Disputes") : n.name;
+        return `<rect class="${n.tone}" x="${n.x}" y="${n.y}" width="${NODE}" height="${h(n.v)}" rx="2" data-tip="${esc(`${n.name}\n${usd(n.v)}`)}"/>
+          <text x="${x}" y="${y - 3}">${esc(words)}<tspan class="amt" x="${x}" dy="14">${usd(n.v)}</tspan></text>`;
+      }).join("");
+      $("flow").innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Where the money goes, ${esc(period)}. The table below has the same numbers.">${paths}${marks}</svg>`;
+    }
+    let flowWidth = innerWidth;
+    addEventListener("resize", () => { if (data && innerWidth !== flowWidth) { flowWidth = innerWidth; renderFlow(bookCols()); } });
 
     function renderMoney() {
       renderBooks();
@@ -632,10 +751,25 @@
       const list = txList().filter((t) => GROSS.has(t.type) || REFUND.has(t.type)).filter(keep);
       $("purchasesFold").hidden = false;
       $("purchasesCount").textContent = fmt(list.length);
+      // Managed Payments is charged once a day for that day's (UTC) sales, so each
+      // sale gets its share; until then it is pending
+      const utcDay = (ms) => new Date(ms).toISOString().slice(0, 10);
+      const before_tax = (t) => t.amount - (t.fees || []).filter((f) => f.type.startsWith("withheld_tax")).reduce((a, f) => a + f.amount, 0);
+      const managed = (t) => {
+        const fees = txList().filter((x) => x.type === "stripe_fee" && x.description.includes(utcDay(t.at)));
+        if (!fees.length) return null;
+        const day = txList().filter((x) => GROSS.has(x.type) && utcDay(x.at) === utcDay(t.at)).reduce((a, x) => a + before_tax(x), 0);
+        return -fees.reduce((a, x) => a + x.net, 0) * (before_tax(t) / day);
+      };
       $("purchases").innerHTML = table(
-        [["When", "nw", "", "w-date"], ["Who", "", "", "w-who"], ["What", "", "lo"], ["Amount", "n", "", "w-money"], ["After Fees", "n", "lo", "w-money"]],
-        list.map((t) => [when(t.at), t.email || "", t.description,
-          t.me ? pill("Test") : REFUND.has(t.type) ? pill(usd(t.amount), "bad") : usd(t.amount), t.me ? "" : usd(t.net)]),
+        [["When", "nw", "", "w-date"], ["Who", ""], ["Paid", "n", "", "w-money"], ["Sales Tax", "n", "lo", "w-money"], ["Processing", "n", "lo", "w-fee"],
+          ["Managed", "n", "lo", "w-money"], ["You Keep", "n", "", "w-money"]],
+        list.map((t) => {
+          const who = t.me ? { html: `${esc(t.email)} ${pill("Test").html || pill("Test")}` } : t.email || "";
+          if (REFUND.has(t.type)) return [when(t.at), who, pill(usd(t.amount), "bad"), "", "", "", usd(t.net)];
+          const tax = t.amount - before_tax(t), m = managed(t);
+          return [when(t.at), who, usd(t.amount), usd(tax), usd(t.fee - tax), m == null ? "Pending" : usd(m), usd(t.net - (m || 0))];
+        }),
       );
     }
 
