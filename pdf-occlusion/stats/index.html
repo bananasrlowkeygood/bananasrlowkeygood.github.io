@@ -1337,6 +1337,7 @@
         case "api_error": return `refused ${p.path} (${p.status}): ${p.message}${p.detail ? " (" + p.detail + ")" : ""}`;
         case "checkout_start": return `started checkout for ${p.product}`;
         case "checkout_outside": return `paid in the US checkout from ${p.country || "an unknown country"}, not charged`;
+        case "refund": return `was refunded ${usd(p.amount)} for ${p.product}`;
         case "purchase": return `bought ${p.product}${p.amount ? ` for ${usd(p.amount)}` : ""}`;
         case "subscription": return `subscription ${p.status}${p.product ? ` (${p.product})` : ""}`;
         default: return e.name.replace(/_/g, " ") + (e.props ? ": " + Object.entries(p).map(([k, v]) => `${k.replace(/_/g, " ")} ${typeof v === "object" ? JSON.stringify(v) : v}`).join(", ") : "");
