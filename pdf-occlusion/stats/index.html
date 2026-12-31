@@ -686,7 +686,9 @@
     function renderFunnel() {
       const reached = new Array(STEPS.length).fill(0);
       for (const c of data.computers.filter(keep)) for (let i = 0; i <= step(c); i++) reached[i]++;
-      $("funnel").innerHTML = frows(STEPS.map(([k], i) => [k, reached[i], i ? reached[i - 1] : null]));
+      // Generate can run before anyone signs in: both are shares of those who opened it
+      reached[4] = data.computers.filter(keep).filter((c) => c.signed_in).length;
+      $("funnel").innerHTML = frows(STEPS.map(([k], i) => [k, reached[i], i ? reached[i === 5 ? 3 : i - 1] : null]));
 
       const w = {};
       for (const r of data.web.filter(keep)) w[r.name] = (w[r.name] || 0) + r.n;
