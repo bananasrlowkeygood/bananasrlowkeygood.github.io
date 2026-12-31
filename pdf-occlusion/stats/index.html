@@ -75,10 +75,11 @@
     button:disabled, button:disabled:hover { background: #b9b6bf; color: #f4f3f6; border-color: #b9b6bf; cursor: default; }
     .msg { min-height: 1.3em; margin-top: 12px; color: var(--bad); font-size: 0.9rem; }
 
-    /* header */
-    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
-    header .left { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
-    h1 { font-size: 1.7rem; font-weight: 600; }
+    /* header and tabs */
+    header { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
+    header .left { display: flex; align-items: baseline; gap: 12px; }
+    h1 { font-size: 1.5rem; font-weight: 600; }
+    @media (max-width: 560px) { h1 { font-size: 1.25rem; } }
     .sub { color: var(--muted); font-size: 0.85rem; }
     .chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
     .chip {
@@ -87,65 +88,107 @@
     }
     .chip:hover { background: #fff; }
     .chip.on { background: var(--accent); color: var(--light); border-color: var(--accent); }
+    .oops { color: var(--bad); font-size: 0.88rem; margin-top: 8px; }
+    .oops:empty { display: none; }
+    nav { position: sticky; top: 8px; z-index: 5; display: flex; gap: 4px; margin: 14px 0 0; padding: 5px; border: 1px solid var(--line); border-radius: 14px; background: rgba(240, 237, 246, 0.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+    nav a { padding: 6px 14px; border-radius: 10px; color: var(--ink-2); font-size: 0.98rem; white-space: nowrap; }
+    nav a:hover { background: rgba(255, 255, 255, 0.6); text-decoration: none; }
+    nav a[aria-current="page"] { background: var(--accent); color: var(--light); }
+    nav .badge { display: inline-block; min-width: 18px; padding: 0 5px; margin-left: 6px; border-radius: 9px; background: var(--bad); color: #fff; font-family: var(--mono); font-size: 0.72rem; line-height: 18px; text-align: center; }
+    nav .badge:empty { display: none; }
+    @media (max-width: 560px) { nav { gap: 0; padding: 4px; justify-content: space-between; } nav a { padding: 6px 7px; font-size: 0.84rem; } nav .badge { margin-left: 3px; min-width: 16px; line-height: 16px; padding: 0 4px; } }
+    :focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 2px; }
 
-    section { margin-top: 30px; }
-    h2 { font-size: 1.2rem; font-weight: 600; margin-bottom: 10px; }
-    h2 .sub { font-weight: 400; margin-left: 8px; }
-    h3.part { font-size: 0.95rem; font-weight: 600; color: var(--ink-2); margin: 16px 0 8px; }
-    h3.part:first-child { margin-top: 0; }
+    section { margin-top: 22px; }
+    .page > section:first-child { margin-top: 16px; }
+    #lists { scroll-margin-top: 70px; }
+    h2 { font-size: 1.15rem; font-weight: 600; }
+    .head { display: flex; justify-content: space-between; align-items: center; gap: 8px 12px; flex-wrap: wrap; margin-bottom: 10px; min-height: 30px; }
     .card {
       background: var(--card); border: 1px solid var(--line); border-radius: 14px;
       padding: 14px 16px; box-shadow: 0 8px 24px rgba(70, 50, 110, 0.06);
     }
+    .card + .card { margin-top: 10px; }
+    .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; align-items: start; }
+    .two > section { margin-top: 0; }
+    @media (max-width: 820px) { .two { grid-template-columns: minmax(0, 1fr); } }
+    .seg { display: flex; gap: 4px; flex-wrap: wrap; }
+    .seg button { font-size: 0.84rem; height: 30px; padding: 0 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink-2); }
+    .seg button:hover { background: #fff; }
+    .seg button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--light); }
 
-    /* tiles */
-    .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-    #growth.tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    @media (max-width: 900px) { #growth.tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 640px) { .tiles, #growth.tiles { grid-template-columns: 1fr; } }
+    /* what needs a look */
+    .notes a { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 9px 16px; margin: 0 -16px; color: var(--ink); border-top: 1px solid rgba(92, 79, 122, 0.08); }
+    .notes a:first-child { border-top: none; }
+    .notes a:hover { background: rgba(255, 255, 255, 0.6); text-decoration: none; }
+    .notes i { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-family: var(--mono); font-style: normal; font-size: 0.82rem; font-weight: 500; background: rgba(92, 79, 122, 0.12); color: var(--ink-2); }
+    .notes .bad i { background: rgba(178, 58, 72, 0.14); color: var(--bad); }
+    .notes .good i { background: rgba(47, 125, 85, 0.15); color: var(--good); }
+    .notes .go { color: var(--accent); font-size: 0.86rem; white-space: nowrap; }
+    .notes.card { padding-top: 5px; padding-bottom: 5px; overflow: hidden; }
+
+    /* tiles; the ones over a chart choose what it shows */
+    .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .tiles.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles .card + .card { margin-top: 0; }
+    @media (max-width: 820px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .tiles.three { grid-template-columns: minmax(0, 1fr); } .tile.card { padding: 11px 12px; } }
+    .tile { text-align: left; display: block; }
+    button.tile, button.tile:active { height: auto; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; font-size: 1rem; }
+    button.tile:hover { background: rgba(255, 255, 255, 0.85); }
+    button.tile[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: rgba(255, 255, 255, 0.8); }
     .tile .k { font-size: 0.86rem; color: var(--ink-2); }
-    .tile .v { font-family: var(--mono); font-size: 1.7rem; font-weight: 500; margin-top: 2px; }
-    .tile .d { font-size: 0.8rem; color: var(--muted); margin-top: 3px; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+    .tile .v { font-family: var(--mono); font-size: 1.6rem; font-weight: 500; margin-top: 2px; }
+    .tile .d { font-size: 0.8rem; color: var(--muted); margin-top: 3px; display: flex; gap: 2px 6px; align-items: baseline; flex-wrap: wrap; }
     .delta { font-family: var(--mono); font-size: 0.76rem; padding: 1px 6px; border-radius: 6px; background: rgba(92, 79, 122, 0.10); color: var(--ink-2); }
     .delta.up { background: rgba(47, 125, 85, 0.13); color: var(--good); }
     .delta.down { background: rgba(178, 58, 72, 0.12); color: var(--bad); }
-    .v.bad { color: var(--bad); }
+    .v.bad { color: var(--bad); } .v.good { color: var(--good); }
 
-    /* daily charts */
-    .trend { margin-top: 10px; }
-    .trend .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-    .trend .t { font-size: 0.9rem; color: var(--ink-2); }
+    /* daily chart */
+    .tiles + .card, .card + .tiles { margin-top: 10px; }
+    .chart .top { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 14px; flex-wrap: wrap; font-size: 0.92rem; }
     .legend { display: flex; gap: 14px; font-size: 0.8rem; color: var(--ink-2); }
     .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
-    .weeks { display: flex; align-items: flex-end; gap: 6px; height: 120px; margin-top: 12px; border-bottom: 1px solid var(--line); }
-    .weeks.days { gap: 2px; }
-    .weeks.days .wk .a, .weeks.days .wk .m { border-radius: 2px 2px 0 0; }
-    .wk { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; justify-content: center; position: relative; }
-    .wk .a { width: 100%; max-width: 46px; background: var(--bar-soft); border-radius: 4px 4px 0 0; position: relative; display: flex; align-items: flex-end; }
-    .wk .m { width: 100%; background: var(--bar); border-radius: 4px 4px 0 0; }
-    .wk:hover .a { background: #bfb3dc; }
-    .wk:hover .m { background: var(--accent); }
-    .axis { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 0.7rem; color: var(--muted); margin-top: 5px; }
+    .plot { position: relative; height: 170px; margin: 14px 0 22px 40px; }
+    .plot .grid { position: absolute; left: 0; right: 0; border-top: 1px solid rgba(92, 79, 122, 0.12); }
+    .plot .grid.zero { border-color: var(--line); }
+    .plot .grid span { position: absolute; right: 100%; margin-right: 8px; top: -0.65em; font-family: var(--mono); font-size: 0.7rem; color: var(--muted); }
+    .bars { position: absolute; inset: 0; display: flex; gap: 2px; }
+    .day { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; position: relative; }
+    .bars .day:hover { background: rgba(92, 79, 122, 0.08); }
+    .day i { width: 100%; background: var(--bar-soft); border-radius: 3px 3px 0 0; }
+    .day.week i { background: var(--bar); }
+    .day.today i { background: repeating-linear-gradient(135deg, var(--bar) 0 3px, var(--bar-soft) 3px 6px); }
+    .day b { position: absolute; top: calc(100% + 5px); right: 0; font: 400 0.7rem var(--mono); color: var(--muted); white-space: nowrap; }
 
     /* funnel */
-    .funnel { display: grid; grid-template-columns: minmax(110px, max-content) minmax(40px, 1fr) max-content max-content; gap: 7px 12px; align-items: center; }
-    .frow { display: contents; font-size: 0.9rem; }
+    .funnel { display: grid; grid-template-columns: minmax(96px, max-content) minmax(40px, 1fr) max-content max-content; gap: 7px 12px; align-items: center; }
+    .frow.pick > * { cursor: pointer; }
+    .frow.pick:hover .fill, .frow.on .fill { background: var(--accent-lo); }
+    .frow.pick:hover .name { color: var(--accent); }
+    .frow.on .name { font-weight: 600; }
+    .frow .colhead { font-size: 0.78rem; color: var(--muted); text-align: right; }
+    .frow { display: contents; font-size: 0.9rem; font-family: inherit; color: var(--ink); }
     .frow .track { height: 16px; border-radius: 4px; background: rgba(92, 79, 122, 0.08); overflow: hidden; }
     .frow .fill { height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; min-width: 2px; }
     .frow .val { font-family: var(--mono); font-size: 0.84rem; text-align: right; }
     .frow .of { font-family: var(--mono); font-size: 0.76rem; color: var(--muted); text-align: right; min-width: 3.5em; }
     .frow .of.low { color: var(--bad); }
-    @media (max-width: 480px) { .funnel { grid-template-columns: minmax(96px, max-content) minmax(30px, 1fr) max-content max-content; gap: 7px 8px; } .frow { font-size: 0.84rem; } }
+    @media (max-width: 480px) { .funnel { grid-template-columns: minmax(84px, max-content) minmax(30px, 1fr) max-content max-content; gap: 7px 8px; } .frow { font-size: 0.84rem; } }
 
     /* tables: never wider than the page */
-    .tablewrap { max-height: 560px; overflow-y: auto; overflow-x: hidden; }
     table { width: 100%; border-collapse: collapse; font-size: 0.84rem; table-layout: fixed; }
     th {
-      position: sticky; top: 0; background: #f3f0f8; text-align: left; font-weight: 600;
-      color: var(--ink-2); padding: 7px 8px; border-bottom: 1px solid var(--line); cursor: pointer;
+      text-align: left; font-weight: 600;
+      color: var(--ink-2); padding: 7px 8px; border-bottom: 1px solid var(--line);
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
+    th[data-col] { cursor: pointer; } th[data-col]:hover { color: var(--accent); }
+    th[aria-sort]::after { content: " ↓"; color: var(--accent); } th[aria-sort="ascending"]::after { content: " ↑"; }
     th.n, td.n { text-align: right; }
+    tbody tr:last-child td { border-bottom: none; }
+    .more-rows { margin-top: 10px; }
     td { padding: 6px 8px; border-bottom: 1px solid rgba(92, 79, 122, 0.08); overflow-wrap: anywhere; vertical-align: top; }
     td.n, td.nw { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: normal; }
     th.w-date { width: 10.5em; } th.w-who { width: 28%; } th.w-money { width: 6.5em; } th.w-fee { width: 7.5em; } th.w-num { width: 5em; }
@@ -153,16 +196,24 @@
     @media (max-width: 760px) {
       .lo { display: none; }
       td, th { padding-left: 5px; padding-right: 5px; }
-      th.w-date { width: 5.5em; } th.w-who { width: auto; } th.w-res { width: 7.5em; } th.w-step { width: 10em; } th.w-ago { width: 5.5em; } th.w-num { width: 3.5em; }
+      th.w-date { width: 5.5em; } th.w-who { width: auto; } th.w-res { width: 7.5em; } th.w-step { width: 9.8em; } th.w-ago { width: 6.4em; } th.w-num { width: 3.5em; } th.w-money { width: 5.4em; } th { font-size: 0.8rem; }
       td.nw { white-space: normal; overflow: visible; }
     }
-    /* the flow chart above it */
-    .flow { margin-top: 10px; }
-    .flow-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
-    .flow-head h3.part { margin: 0; }
-    .periods { display: flex; gap: 4px; }
-    .periods button { font: inherit; font-size: 0.8rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 7px; background: transparent; color: var(--ink-2); cursor: pointer; }
-    .periods button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--light); }
+    /* customers paid, less each kind of cost, is the profit */
+    .sum { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .sum > div { padding: 2px 8px 2px 26px; position: relative; }
+    .sum > div:first-child { padding-left: 0; }
+    .sum > div::before { content: attr(data-op); position: absolute; left: 6px; bottom: 5px; font-family: var(--mono); color: var(--muted); }
+    .sum .k { font-size: 0.86rem; color: var(--ink-2); }
+    .sum .v { font-family: var(--mono); font-size: 1.35rem; font-weight: 500; }
+    @media (max-width: 760px) {
+      .sum { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+      .sum > div, .sum > div:first-child { padding: 0 0 0 20px; display: flex; justify-content: space-between; align-items: baseline; }
+      .sum > div::before { left: 0; bottom: 2px; } .sum .v { font-size: 1.05rem; }
+      .sum > div:last-child { border-top: 1px solid var(--line); padding-top: 5px; }
+    }
+
+    /* the flow chart */
     #flow svg { display: block; width: 100%; }
     #flow path { fill: var(--bar); fill-opacity: 0.22; }
     #flow path:hover { fill-opacity: 0.45; }
@@ -173,12 +224,11 @@
     @media (max-width: 480px) { #flow text { font-size: 11px; } #flow text .amt { font-size: 10.5px; } }
 
     /* profit: what came in, what went out, what is left */
-    .books { margin-top: 10px; }
-    .books th, .books tr.line td:first-child { cursor: default; }
     .books th.w-month { width: 8.5em; }
     .books tr.line td:first-child { padding-left: 22px; color: var(--ink-2); }
-    .books tr.sum td { font-weight: 600; }
+    .books tr.sum-row td { font-weight: 600; }
     .books tr.last td { border-bottom: none; font-size: 0.95rem; }
+    .books .now { background: rgba(92, 79, 122, 0.06); }
     .books td.good { color: var(--good); } .books td.bad { color: var(--bad); }
     @media (max-width: 480px) { .books th.w-month { width: 5.6em; } .books tr.line td:first-child { padding-left: 12px; } }
     tr.click { cursor: pointer; }
@@ -196,13 +246,17 @@
     .fb-head .who { cursor: pointer; font-weight: 500; overflow-wrap: anywhere; }
     .fb-head .lo { white-space: nowrap; }
     .fb-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.45; }
-    .filterbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
-    .filterbar input {
-      height: 30px; border: 1px solid var(--line); border-radius: 8px; background: #fbfaff; flex: 1 1 200px;
-      padding: 0 10px; font-family: var(--mono); font-size: 0.8rem; color: var(--ink); min-width: 0;
-    }
+    .search { height: 30px; border: 1px solid var(--line); border-radius: 8px; background: #fbfaff; width: 220px; max-width: 100%; padding: 0 10px; font: 0.88rem "Klee One", cursive; color: var(--ink); }
+    .tools { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 
-    details.fold { margin-top: 10px; }
+    /* newest first */
+    .feed .it { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; padding: 7px 0; border-top: 1px solid rgba(92, 79, 122, 0.08); font-size: 0.9rem; width: 100%; height: auto; background: none; color: var(--ink); border-radius: 0; text-align: left; border-left: none; border-right: none; border-bottom: none; }
+    .feed .it:first-child { border-top: none; padding-top: 0; }
+    .feed .it:hover .t { color: var(--accent); }
+    .feed .w { font-size: 0.8rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .feed .t { overflow-wrap: anywhere; } .feed .ago { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+
+    details.fold.card { padding: 0; }
     details.fold > summary { cursor: pointer; list-style: none; font-size: 1rem; font-weight: 600; padding: 10px 16px; }
     details.fold > summary::-webkit-details-marker { display: none; }
     details.fold > summary::before { content: "▸"; display: inline-block; width: 1.1em; color: var(--accent); }
@@ -244,8 +298,8 @@
     .tl .ev.good .w { color: var(--good); font-weight: 600; }
     .tl .ev.bad .w { color: var(--bad); font-weight: 600; }
     .tl .ev.key .w { font-weight: 600; }
-    .tl .ev.web .w::before { content: "website: "; color: #7a5410; }
-    .tl .ev.server .w::before { content: "server: "; color: var(--good); }
+    .tl .ev.web .w::before { content: "Website: "; color: #7a5410; }
+    .tl .ev.server .w::before { content: "Server: "; color: var(--good); }
     .tl .gap { margin: 4px 0 4px 80px; font-size: 0.74rem; color: var(--muted); border-left: 2px dotted var(--line); padding: 4px 0 4px 10px; }
     .tl .x { color: var(--muted); font-family: var(--mono); font-size: 0.74rem; }
   </style>
@@ -256,103 +310,122 @@
       <h1>Stats</h1>
       <form class="cmd" id="gateForm" autocomplete="off">
         <span>Password:</span>
-        <input type="password" id="pw" autocomplete="current-password" autofocus>
-        <button type="submit">Go</button>
+        <input type="password" id="pw" autocomplete="current-password" aria-label="Password" autofocus>
+        <button type="submit" id="goBtn">Go</button>
       </form>
-      <div class="msg" id="gateMsg"></div>
+      <div class="msg" id="gateMsg" role="alert"></div>
     </div>
+    <div class="sub" id="loading" hidden>Loading</div>
 
     <div id="app" hidden>
       <header>
-        <div class="left">
-          <a href="../">PDF Occlusion</a>
-          <h1>Stats</h1>
-          <span class="sub" id="asof"></span>
-        </div>
+        <div class="left"><h1>PDF Occlusion Stats</h1><span class="sub" id="asof"></span></div>
         <div class="chips">
-          <button class="chip on" id="hideMe">Hide Tests</button>
           <button class="chip" id="refresh">Refresh</button>
+          <button class="chip" id="hideMe">Hide My Activity</button>
           <button class="chip" id="signout">Sign Out</button>
         </div>
       </header>
+      <div class="oops" id="oops" role="alert"></div>
+      <nav aria-label="Pages">
+        <a href="#overview">Overview</a><a href="#people">People</a><a href="#money">Money</a><a href="#website">Website</a><a href="#problems">Problems<span class="badge" id="fixCount"></span></a>
+      </nav>
 
-      <section>
-        <h2>Growth <span class="sub">Today</span></h2>
-        <div class="tiles" id="growth"></div>
-        <div class="card trend" id="trend"></div>
-        <div class="card trend" id="cardsTrend"></div>
-      </section>
+      <div class="page" id="p-overview">
+        <section>
+          <div class="head"><h2>What to Know</h2></div>
+          <div class="card notes" id="notes"></div>
+        </section>
+        <section>
+          <div class="head"><h2>Last 7 Days</h2></div>
+          <div class="tiles" id="growth"></div>
+          <div class="card chart" id="trend"></div>
+        </section>
+        <section class="two">
+          <section>
+            <div class="head"><h2 id="moneyMonth"></h2><a href="#money">See Money</a></div>
+            <div class="card" id="moneyNow"></div>
+          </section>
+          <section>
+            <div class="head"><h2>Latest</h2><a href="#people" data-list="runs">See All Runs</a></div>
+            <div class="card feed" id="feed"></div>
+          </section>
+        </section>
+      </div>
 
-      <section>
-        <h2>Website Visitors</h2>
-        <div class="tiles" id="visitTiles"></div>
-        <div class="card trend" id="visitTrend"></div>
-        <div class="card">
-          <h3 class="part">Where They Came From in the Last 30 Days</h3>
-          <div class="funnel" id="visitSources"></div>
-          <h3 class="part">First Page They Saw in the Last 30 Days</h3>
-          <div class="funnel" id="visitPages"></div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Add-on Versions <span class="sub">Computers That Opened Anki</span></h2>
-        <div class="card">
-          <h3 class="part">Today</h3>
-          <div class="funnel" id="versionsWeek"></div>
-          <h3 class="part">Last 30 Days</h3>
-          <div class="funnel" id="versionsMonth"></div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Money <span class="sub" id="monthName"></span></h2>
-        <div class="tiles" id="money"></div>
-        <div class="card flow">
-          <div class="flow-head"><h3 class="part">Where the Money Goes</h3><div class="periods" id="periods" role="group" aria-label="Period"></div></div>
-          <div id="flow"></div>
-        </div>
-        <div class="card books" id="books"></div>
-        <details class="card fold" id="purchasesFold">
-          <summary>Purchases <span class="sub" id="purchasesCount"></span></summary>
-          <div class="body tablewrap" id="purchases"></div>
-        </details>
-      </section>
-
-      <section>
-        <h2>Where People Drop Off</h2>
-        <div class="card">
-          <h3 class="part">Add-on</h3>
-          <div class="funnel" id="funnel"></div>
-          <h3 class="part">PDF Occlusion Web</h3>
-          <div class="funnel" id="webFunnel"></div>
-        </div>
-      </section>
-
-      <section>
-        <h2>Problems <span class="sub">Last 30 Days</span></h2>
-        <div class="card tablewrap" id="problems"></div>
-      </section>
-
-      <section>
-        <h2>Feedback <span class="sub">PDF Occlusion Web Beta</span></h2>
-        <div class="card" id="feedback"></div>
-      </section>
-
-      <section>
-        <h2>Details</h2>
-        <details class="card fold" id="runsFold">
-          <summary>Runs <span class="sub" id="runsCount"></span></summary>
-          <div class="body tablewrap" id="runs"></div>
-        </details>
-        <details class="card fold" id="peopleFold">
-          <summary>People <span class="sub" id="peopleCount"></span></summary>
-          <div class="body">
-            <div class="filterbar"><input id="pWho" placeholder="Search"></div>
-            <div class="tablewrap" id="people"></div>
+      <div class="page" id="p-people">
+        <section class="two">
+          <section>
+            <div class="head"><h2>How Far People Get</h2></div>
+            <div class="card"><div class="funnel" id="funnel"></div></div>
+          </section>
+          <section>
+            <div class="head"><h2>Add-on Version</h2><span class="sub">People Seen in the Last 30 Days</span></div>
+            <div class="card"><div class="funnel" id="versions"></div></div>
+          </section>
+        </section>
+        <section id="lists">
+          <div class="head">
+            <div class="seg" id="listPick" role="group" aria-label="List"></div>
+            <div class="tools"><button class="chip on" id="stepOff" hidden></button><input class="search" id="find" type="search" placeholder="Search" aria-label="Search"></div>
           </div>
-        </details>
-      </section>
+          <div class="card" id="people"></div>
+          <div class="card" id="runs" hidden></div>
+        </section>
+      </div>
+
+      <div class="page" id="p-money">
+        <section>
+          <div class="head"><h2 id="verdict"></h2><div class="seg" id="periods" role="group" aria-label="Period"></div></div>
+          <div class="card sum" id="sum"></div>
+          <div class="card" id="flow"></div>
+        </section>
+        <section>
+          <div class="head"><h2>Month by Month</h2></div>
+          <div class="card books" id="books"></div>
+        </section>
+        <section>
+          <div class="head"><h2>Sales</h2><span class="sub" id="salesCount"></span></div>
+          <div class="card" id="purchases"></div>
+        </section>
+      </div>
+
+      <div class="page" id="p-website">
+        <section>
+          <div class="head"><h2>Visitors</h2></div>
+          <div class="tiles three" id="visitTiles"></div>
+          <div class="card chart" id="visitTrend"></div>
+        </section>
+        <section class="two">
+          <section>
+            <div class="head"><h2>Where They Came From</h2><span class="sub">Last 30 Days</span></div>
+            <div class="card"><div class="funnel" id="visitSources"></div></div>
+          </section>
+          <section>
+            <div class="head"><h2>First Page They Saw</h2><span class="sub">Last 30 Days</span></div>
+            <div class="card"><div class="funnel" id="visitPages"></div></div>
+          </section>
+        </section>
+        <section>
+          <div class="head"><h2>PDF Occlusion Web</h2></div>
+          <div class="card"><div class="funnel" id="webFunnel"></div></div>
+        </section>
+      </div>
+
+      <div class="page" id="p-problems">
+        <section>
+          <div class="head"><h2>To Fix</h2><span class="sub">Last 30 Days</span></div>
+          <div class="card" id="problems"></div>
+          <details class="card fold" id="quietFold">
+            <summary>Not Bugs <span class="sub" id="quietCount"></span></summary>
+            <div class="body" id="quiet"></div>
+          </details>
+        </section>
+        <section>
+          <div class="head"><h2>Feedback</h2></div>
+          <div class="card" id="feedback"></div>
+        </section>
+      </div>
     </div>
   </main>
 
@@ -397,7 +470,11 @@
       if (h < 48) return m % 60 ? `${h} h ${m % 60} min` : `${h} h`;
       return `${Math.round(h / 24)} days`;
     };
-    const ago = (ms) => (!ms ? "" : Date.now() - ms < 90e3 ? "just now" : dur(Date.now() - ms) + " ago");
+    const ago = (ms) => {
+      const t = Date.now() - ms;
+      return !ms ? "" : t < 90e3 ? "just now" : t < 36e5 ? `${Math.round(t / 6e4)} min ago` : t < 48 * 36e5 ? `${Math.round(t / 36e5)} h ago` : `${Math.round(t / 864e5)} days ago`;
+    };
+    const since = (ms) => (Date.now() - ms < 48 * 36e5 ? ago(ms) : shortDate(ms));
     const short = (dev) => (!dev ? "" : dev.startsWith("w:") ? "Browser " + dev.slice(2, 8) : "Computer " + dev.slice(0, 6));
     const who = (email, dev) => email || short(dev);
     const parse = (p) => { try { return p ? JSON.parse(p) : null; } catch { return null; } };
@@ -430,28 +507,43 @@
 
     // the server reuses a load for 10 minutes; fresh skips that (Refresh)
     async function start(pw, fresh = false) {
-      $("gateMsg").textContent = "";
+      $("gateMsg").textContent = $("oops").textContent = "";
+      $("loading").hidden = !!data || !$("gate").hidden;
       try {
-        data = await get(`/v1/admin/stats?tz=${new Date().getTimezoneOffset()}${fresh ? "&fresh=1" : ""}`, pw);
-        if (!data.computers) throw new Error("The server is older than this page");
+        const got = await get(`/v1/admin/stats?tz=${new Date().getTimezoneOffset()}${fresh ? "&fresh=1" : ""}`, pw);
+        if (!got.computers) throw new Error("The server is older than this page");
+        // what you did signed out, on a computer you have signed in on, is yours too
+        const mine = new Set(got.computers.filter((c) => c.me).map((c) => c.device));
+        for (const list of [got.jobs, got.problems, got.feedback || []]) for (const x of list) if (mine.has(x.device)) x.me = true;
+        data = got;
       } catch (e) {
-        store.set("");
+        const wrong = e.message === "Wrong password";
+        const text = e.message === "Failed to fetch" ? "Could not reach the server" : e.message;
+        $("loading").hidden = true;
+        if (wrong) store.set("");
+        // a failed refresh keeps the numbers already showing
+        if (data && !wrong) { $("oops").textContent = text; return; }
         $("app").hidden = true;
         $("gate").hidden = false;
-        $("gateMsg").textContent = e.message === "Failed to fetch" ? "Could not reach the server" : e.message;
+        $("gateMsg").textContent = text;
+        if (!wrong) $("pw").value = pw;
         $("pw").focus();
         return;
       }
       store.set(pw);
-      $("gate").hidden = true;
+      $("loading").hidden = $("gate").hidden = true;
       $("app").hidden = false;
       render();
+      showPage();
     }
 
-    $("gateForm").addEventListener("submit", (e) => {
+    $("gateForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       const pw = $("pw").value.trim();
-      if (pw) start(pw);
+      if (!pw) return;
+      $("goBtn").disabled = true;
+      await start(pw);
+      $("goBtn").disabled = false;
     });
     $("signout").addEventListener("click", () => {
       store.set("");
@@ -462,118 +554,208 @@
       $("gate").hidden = false;
       $("pw").focus();
     });
-    $("hideMe").classList.toggle("on", hideMe);
+    const showHide = () => { $("hideMe").classList.toggle("on", hideMe); $("hideMe").setAttribute("aria-pressed", hideMe); };
+    showHide();
     $("hideMe").addEventListener("click", () => {
       hideMe = !hideMe;
       try { localStorage.setItem("po-stats-hide-me", hideMe ? "1" : "0"); } catch {}
-      $("hideMe").classList.toggle("on", hideMe);
+      showHide();
       render();
     });
     $("refresh").addEventListener("click", async () => {
       $("refresh").disabled = true;
+      $("refresh").textContent = "Refreshing";
       await start(store.get(), true);
+      $("refresh").textContent = "Refresh";
       $("refresh").disabled = false;
+    });
+
+    // ---------------------------------------------------------------- pages
+
+    // the page is in the address, so Back and reload keep it
+    const PAGES = ["overview", "people", "money", "website", "problems"];
+    let shown = "";
+    function showPage() {
+      const page = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview";
+      for (const p of PAGES) $("p-" + p).hidden = p !== page;
+      document.querySelectorAll("nav a").forEach((a) => (a.hash === "#" + page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+      if (shown && shown !== page) scrollTo(0, 0);
+      shown = page;
+      if (page === "money" && data) renderFlow(bookCols());      // drawn to the width it has once showing
+    }
+    addEventListener("hashchange", () => { if (data) showPage(); });
+    // links that also choose what the next page shows
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest && e.target.closest("a[data-list], a[data-step], a[data-metric]");
+      if (!a) return;
+      if (a.dataset.metric) { e.preventDefault(); metric = a.dataset.metric; renderGrowth(); $("trend").scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+      stopped = a.dataset.step ? Number(a.dataset.step) : null;
+      listName = a.dataset.list || "people";
+      $("find").value = "";
+      renderPeoplePage();
     });
 
     // ---------------------------------------------------------------- shared pieces
 
-    function tile(k, v, d = "", cls = "") {
-      return `<div class="card tile"><div class="k">${esc(k)}</div><div class="v ${cls}">${v}</div><div class="d">${d}</div></div>`;
-    }
-
-    // "+12%" against the earlier number: green when better (up, or down for a cost)
-    function delta(now, before, lowerIsBetter = false) {
+    // the change in percent, rounded the same way up and down
+    const change = (now, before) => Math.sign(now - before) * Math.round((100 * Math.abs(now - before)) / before);
+    // "+12%" against the earlier number; under 10% is ordinary, so it has no color
+    function delta(now, before) {
       if (!before) return "";
-      const p = Math.round((100 * (now - before)) / Math.abs(before));
-      const better = lowerIsBetter ? p < 0 : p > 0;
-      const cls = p === 0 ? "" : better ? "up" : "down";
-      return `<span class="delta ${cls}">${p > 0 ? "+" : p < 0 ? "−" : ""}${Math.abs(p)}%</span>`;
-    }
-    const versus = (now, before, label, f = fmt, lowerIsBetter = false) => `${delta(now, before, lowerIsBetter)}<span>vs ${esc(f(before))} ${esc(label)}</span>`;
-
-    // cols: [label, "n" for numbers, extra class, width]; rows: arrays of cell html/text
-    function table(cols, rows, opts = {}) {
-      if (!rows.length) return `<div class="empty">Nothing yet</div>`;
-      // widths sit on the header cells, so a column hidden on a phone gives its room back
-      const head = cols.map((col, i) => `<th class="${col[1] === "n" ? "n" : ""} ${col[2] || ""}${col[3] ? ` ${col[3]}` : ""}" data-col="${i}">${esc(col[0])}</th>`).join("");
-      const body = rows.map((r, ri) => `<tr${opts.keys ? ` class="click" data-key="${esc(opts.keys[ri])}"` : ""}>` +
-        r.map((v, i) => {
-          const k = cols[i][1];
-          const cell = v && typeof v === "object" ? v.html : esc(k === "n" && typeof v === "number" ? fmt(v) : v);
-          return `<td class="${[k || "", cols[i][2] || ""].join(" ").trim()}">${cell ?? ""}</td>`;
-        }).join("") + "</tr>").join("");
-      return `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
+      const p = change(now, before);
+      return `<span class="delta ${Math.abs(p) < 10 ? "" : p > 0 ? "up" : "down"}">${p > 0 ? "+" : p < 0 ? "−" : ""}${Math.abs(p)}%</span>`;
     }
 
-    function sortable(el) {
-      el.querySelectorAll("th").forEach((th) => th.addEventListener("click", () => {
-        const tb = el.querySelector("tbody");
-        const i = Number(th.dataset.col);
-        const dir = th.dataset.dir === "asc" ? "desc" : "asc";
-        th.dataset.dir = dir;
-        const num = (s) => { const n = parseFloat(s.replace(/[$,]/g, "")); return isNaN(n) ? null : n; };
-        [...tb.rows].sort((a, b) => {
-          const x = a.cells[i].textContent, y = b.cells[i].textContent;
-          const nx = num(x), ny = num(y);
-          const c = nx != null && ny != null ? nx - ny : x.localeCompare(y);
-          return dir === "asc" ? c : -c;
-        }).forEach((r) => tb.appendChild(r));
-      }));
+    // A table that sorts by its real values and shows more on request.
+    // cols: { name, value (to sort by), cell (text or { html }), n (a number), cls, w (width class) }
+    const grids = {};
+    function grid(id, cols, items, { key, empty = "Nothing yet", first = 25 } = {}) {
+      const g = grids[id] = { rows: first, sort: null, down: true, ...grids[id] };
+      const draw = () => {
+        if (!items.length) { $(id).innerHTML = `<div class="empty">${esc(empty)}</div>`; return; }
+        let list = items;
+        if (g.sort != null) {
+          const v = cols[g.sort].value;
+          list = [...items].sort((a, b) => {
+            const x = v(a) ?? "", y = v(b) ?? "";
+            return (g.down ? -1 : 1) * (typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y)));
+          });
+        }
+        const cls = (c) => [c.n ? "n" : "", c.cls || ""].join(" ").trim();
+        const head = cols.map((c, i) => `<th class="${cls(c)} ${c.w || ""}"${c.value ? ` data-col="${i}" tabindex="0"` : ""}${g.sort === i ? ` aria-sort="${g.down ? "descending" : "ascending"}"` : ""}>${esc(c.name)}</th>`).join("");
+        const rows = list.slice(0, g.rows).map((it) => {
+          const k = key ? key(it) : "";
+          return `<tr${k ? ` class="click" tabindex="0" data-key="${esc(k)}"` : ""}>${cols.map((c) => {
+            const v = c.cell(it);
+            return `<td class="${cls(c)}">${v && typeof v === "object" ? v.html : esc(c.n && typeof v === "number" ? fmt(v) : v)}</td>`;
+          }).join("")}</tr>`;
+        }).join("");
+        const left = list.length - g.rows;
+        $(id).innerHTML = `<table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>${left > 0 ? `<button class="chip more-rows">Show ${fmt(Math.min(left, 100))} More</button>` : ""}`;
+        const press = (el, fn) => { el.addEventListener("click", fn); el.addEventListener("keydown", (e) => { if (e.key === "Enter") fn(); }); };
+        $(id).querySelectorAll("th[data-col]").forEach((th) => press(th, () => {
+          const i = Number(th.dataset.col);
+          // the first press puts the most, or the newest, on top; names start at A
+          if (g.sort === i) g.down = !g.down; else { g.sort = i; g.down = typeof cols[i].value(items[0]) === "number"; }
+          draw();
+        }));
+        $(id).querySelectorAll("tr[data-key]").forEach((tr) => press(tr, () => openPerson(tr.dataset.key)));
+        $(id).querySelector(".more-rows")?.addEventListener("click", () => { g.rows += 100; draw(); });
+      };
+      draw();
     }
 
-    // rows whose data-key is a computer open that person
-    function clickable(el) {
-      el.querySelectorAll("tr.click[data-key]").forEach((tr) => tr.addEventListener("click", () => tr.dataset.key && openPerson(tr.dataset.key)));
-    }
+    // ---------------------------------------------------------------- days
 
-    // ---------------------------------------------------------------- growth
-
-    // days in your time zone: [0] today, [1] yesterday ... and .soFar, yesterday
-    // up to this time of day (so today so far is compared fairly)
+    // days in your time zone: [0] today, [1] yesterday and so on
     function daily(rows, pick = () => true) {
       const out = new Array(data.days).fill(0);
-      out.soFar = 0;
-      for (const r of rows || []) {
-        if (!keep(r) || !pick(r)) continue;
-        if (r.day === -1) out.soFar += r.n; else if (r.day >= 0 && r.day < data.days) out[r.day] += r.n;
-      }
+      for (const r of rows || []) if (keep(r) && pick(r) && r.day >= 0 && r.day < data.days) out[r.day] += r.n;
       return out;
     }
     const dayStart = (d) => data.today_start - d * 864e5;
-    const vsYesterday = (a, f = fmt) => versus(a[0], a.soFar, "by now yesterday", f);
+    const dayName = (d) => (d === 0 ? "Today So Far" : new Date(dayStart(d) + 432e5).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }));
+    // the last 7 full days (today is not over) and the 7 before them
+    const span = (a, from, to) => a.slice(from, to + 1).reduce((x, n) => x + n, 0);
+    const week = (a) => span(a, 1, 7), before = (a) => span(a, 8, 14);
 
-    // one bar a day, oldest first from the first day with anything; `inner`
-    // draws a darker part inside each bar (a share of it)
-    function dayChart(title, a, { legend = "", inner = null, tip }) {
+    // a round number at or above the tallest bar
+    function ceiling(v) {
+      const p = 10 ** Math.floor(Math.log10(Math.max(v, 1)));
+      return [1, 1.5, 2, 3, 4, 5, 6, 8, 10].map((m) => m * p).find((x) => x >= v && x % 2 === 0) || 2;      // even, so its half is whole
+    }
+
+    // one bar a day from the first day with anything; the last 7 days are darker
+    function dayChart(title, a, tip) {
       let first = data.days - 1;
-      while (first > 0 && !a[first]) first--;
-      const max = Math.max(...a.slice(0, first + 1), 1);
+      while (first > 13 && !a[first]) first--;
+      const top = ceiling(Math.max(...a.slice(0, first + 1)));
+      const every = innerWidth < 560 ? 14 : 7;
       const bars = [];
       for (let d = first; d >= 0; d--) {
-        const h = (100 * a[d]) / max, mh = inner && a[d] ? Math.min(100, (100 * inner[d]) / a[d]) : 0;
-        bars.push(`<div class="wk" data-tip="${esc(tip(d))}"><div class="a" style="height:${h}%">${inner ? `<div class="m" style="height:${mh}%"></div>` : ""}</div></div>`);
+        const label = d === 0 ? "Today" : d % every === 0 && first - d >= 2 ? shortDate(dayStart(d) + 432e5) : "";
+        bars.push(`<div class="day ${d === 0 ? "today" : d <= 7 ? "week" : ""}" data-tip="${esc(`${dayName(d)}\n${tip(d)}`)}"><i style="height:${(100 * a[d]) / top}%"></i>${label ? `<b>${esc(label)}</b>` : ""}</div>`);
       }
-      return `<div class="top"><span class="t">${esc(title)}</span>${legend}</div>
-        <div class="weeks days">${bars.join("")}</div>
-        <div class="axis"><span>${esc(shortDate(dayStart(first)))}</span><span>Today</span></div>`;
+      const lines = [1, 0.5, 0].map((f) => `<div class="grid${f ? "" : " zero"}" style="top:${100 - 100 * f}%"><span>${fmt(top * f)}</span></div>`).join("");
+      return `<div class="top"><span>${esc(title)}</span><span class="legend"><span><i style="background:var(--bar)"></i>Last 7 Days</span><span><i style="background:var(--bar-soft)"></i>Earlier</span></span></div>
+        <div class="plot">${lines}<div class="bars">${bars.join("")}</div></div>`;
+    }
+
+    // ---------------------------------------------------------------- overview
+
+    // the four numbers; each one's tile also puts it in the chart
+    let metric = "active";
+    function metrics() {
+      const active = daily(data.daily, (r) => r.what === "active"), made = daily(data.daily, (r) => r.what === "made");
+      const cards = daily(data.cards_daily), fresh = daily(data.new_daily);
+      const mean = (x) => Math.round(x / 7);
+      const m = (name, chart, a, f = (x) => x) => ({ name, chart, a, now: f(week(a)), was: f(before(a)) });
+      return {
+        active: m("People a Day", "People Who Opened Anki Each Day", active, mean),
+        fresh: m("New Installs", "New Installs Each Day", fresh),
+        made: m("Making Cards a Day", "People Who Made Cards Each Day", made, mean),
+        cards: m("Cards Made", "Cards Made Each Day", cards),
+      };
     }
 
     function renderGrowth() {
-      const active = daily(data.daily, (r) => r.what === "active"), made = daily(data.daily, (r) => r.what === "made");
-      const fresh = daily(data.new_daily), cards = daily(data.cards_daily);
-      $("growth").innerHTML = [
-        tile("Active Computers", fmt(active[0]), vsYesterday(active)),
-        tile("Computers Making Cards", fmt(made[0]), vsYesterday(made)),
-        tile("Cards Made", fmt(cards[0]), vsYesterday(cards)),
-        tile("New Computers", fmt(fresh[0]), vsYesterday(fresh)),
-      ].join("");
-      const day = (d) => (d === 0 ? "Today" : shortDate(dayStart(d)));
-      $("trend").innerHTML = dayChart("Computers Each Day", active, {
-        inner: made,
-        legend: `<span class="legend"><span><i style="background:var(--bar-soft)"></i>Active</span><span><i style="background:var(--bar)"></i>Making Cards</span></span>`,
-        tip: (d) => `${day(d)}\nActive ${fmt(active[d])}\nMaking Cards ${fmt(made[d])}\nNew ${fmt(fresh[d])}`,
-      });
-      $("cardsTrend").innerHTML = dayChart("Cards Made Each Day", cards, { tip: (d) => `${day(d)}\nCards Made ${fmt(cards[d])}` });
+      const all = metrics();
+      $("growth").innerHTML = Object.entries(all).map(([id, m]) => `<button type="button" class="card tile" data-m="${id}" aria-pressed="${id === metric}">
+        <div class="k">${esc(m.name)}</div><div class="v">${fmt(m.now)}</div><div class="d">${delta(m.now, m.was)}<span>${fmt(m.was)} the week before</span></div></button>`).join("");
+      $("growth").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { metric = b.dataset.m; renderGrowth(); $("growth").querySelector(`[data-m="${metric}"]`).focus(); }));
+      $("trend").innerHTML = dayChart(all[metric].chart, all[metric].a, (d) => Object.values({ "Opened Anki": all.active, "New Installs": all.fresh, "Made Cards": all.made, "Cards Made": all.cards })
+        .map((m, i) => `${["Opened Anki", "New Installs", "Made Cards", "Cards Made"][i]} ${fmt(m.a[d])}`).join("\n"));
+    }
+
+    // "Opening a PDF Failed" as it reads inside a sentence
+    const NAMES = /^(Anki|Google|Generate|Stripe|PDF|Occlusion)$/;
+    const sentence = (t) => t.split(" ").map((w, i) => (i && /^[A-Z][a-z]/.test(w) && !NAMES.test(w) ? w.toLowerCase() : w)).join(" ");
+
+    // Plain sentences, most urgent first, each leading to the numbers behind it.
+    function renderNotes() {
+      const list = [];      // [tone, sign, sentence, link attributes, link text]
+      const recent = (ms) => data.now - ms < 7 * 864e5;
+      const { fix } = problemGroups();
+      $("fixCount").textContent = fix.filter((g) => recent(g.last)).length || "";
+      for (const g of fix.filter((x) => recent(x.last)).slice(0, 3)) {
+        list.push(["bad", "!", `${sentence(g.kind)}${g.people.size ? ` for ${plural(g.people.size, "person", "people")}` : ""}, ${plural(g.times, "time")}, last ${ago(g.last)}`, `href="#problems"`, "See Problem"]);
+      }
+      for (const e of [...((data.books || {}).errors || []), ...((data.stripe || {}).error ? [`Stripe: ${data.stripe.error}`] : [])]) {
+        list.push(["bad", "!", `A bill could not be read. ${e}`, `href="#money"`, "See Money"]);
+      }
+      const words = { active: "People using Anki with the add-on", fresh: "New installs", made: "People making cards", cards: "Cards made" };
+      const moved = Object.entries(metrics()).filter(([, m]) => m.was >= 5).map(([id, m]) => [id, m, change(m.now, m.was)])
+        .filter(([, , p]) => Math.abs(p) >= 25).sort((a, b) => a[2] - b[2]);
+      for (const [id, m, p] of moved) {
+        list.push([p < 0 ? "bad" : "good", p < 0 ? "↓" : "↑", `${words[id]} ${p < 0 ? "fell" : "rose"} ${Math.abs(p)}% in a week, from ${fmt(m.was)} to ${fmt(m.now)}${/a Day$/.test(m.name) ? " a day" : ""}`, `href="#overview" data-metric="${id}"`, "See Chart"]);
+      }
+      const sold = txList().filter((t) => GROSS.has(t.type) && !t.me && recent(t.at));
+      if (sold.length) list.push(["good", "$", `${plural(sold.length, "sale")} in the last 7 days, ${usd(sold.reduce((a, t) => a + t.net, 0))} after fees`, `href="#money"`, "See Money"]);
+      const said = (data.feedback || []).filter(keep).filter((f) => recent(f.at));
+      if (said.length) list.push(["", "“", `${plural(said.length, "new message")} from people`, `href="#problems"`, "Read"]);
+      const f = funnelSteps(), i = f.findIndex((x) => x.id === 5);
+      if (f[i - 1].n) list.push(["", "→", `${fmt(f[i - 1].n - f[i].n)} of the ${fmt(f[i - 1].n)} people who opened Generate never ran it`, `href="#people" data-step="${i - 1}"`, "See Who"]);
+      $("notes").innerHTML = list.map(([tone, sign, text, link, go]) => `<a class="${tone}" ${link}><i aria-hidden="true">${sign}</i><span>${esc(text)}</span><span class="go">${go}</span></a>`).join("") || `<div class="empty">Nothing new</div>`;
+    }
+
+    // the newest runs, sales, sign-ups on the website and messages, together
+    function renderFeed() {
+      // one person's runs within an hour of each other are one line
+      const jobs = [];
+      for (const j of data.jobs.filter(keep)) {
+        const what = { quiz: "Quizzes", atomic: "Text Cards" }[j.make] || "Boxes";
+        const same = jobs.find((x) => x.dev === j.device && x.from - j.created_at < 36e5);
+        if (same) { same.from = j.created_at; same.runs++; same.slides += j.slides_total; same.kinds.add(what); }
+        else jobs.push({ at: j.created_at, from: j.created_at, runs: 1, slides: j.slides_total, kinds: new Set([what]), who: who(j.email, j.device) || "Someone", dev: j.device });
+      }
+      for (const x of jobs) x.text = `Generated ${[...x.kinds].join(" and ")} on ${plural(x.slides, "Slide")}${x.runs > 1 ? ` in ${x.runs} Runs` : ""}`;
+      const byMail = new Map(people().filter((c) => c.email).map((c) => [c.email.toLowerCase(), c.device]));
+      const sold = txList().filter((t) => GROSS.has(t.type)).filter(keep).map((t) => ({ at: t.at, who: t.email || "", dev: byMail.get(String(t.email || "").toLowerCase()), text: `Bought Credits for ${usd(t.amount)}` }));
+      const joined = (data.accounts || []).filter(keep).map((a) => ({ at: a.first_seen, who: a.email, dev: `u:${a.uid}`, text: "Signed Up on the Website" }));
+      const said = (data.feedback || []).filter(keep).map((f) => ({ at: f.at, who: f.email || "Signed Out", dev: f.device, text: "Sent Feedback" }));
+      const list = [...jobs, ...sold, ...joined, ...said].sort((a, b) => b.at - a.at).slice(0, 5);
+      $("feed").innerHTML = list.map((x) => `<button type="button" class="it" data-dev="${esc(x.dev || "")}"><span class="t">${esc(x.text)}</span><span class="ago">${esc(ago(x.at))}</span><span class="w">${esc(x.who)}</span></button>`).join("") || `<div class="empty">Nothing yet</div>`;
+      $("feed").querySelectorAll(".it").forEach((b) => b.addEventListener("click", () => b.dataset.dev && openPerson(b.dataset.dev)));
     }
 
     // ---------------------------------------------------------------- money
@@ -586,7 +768,6 @@
     // what they cost (stripe's fee) still counts
     const real = (t) => (t.me ? { ...t, amount: 0, net: -t.fee } : t);
     const txList = () => ((data.stripe || {}).transactions || []).filter((t) => !PAYOUT.has(t.type));
-    const netBetween = (a, b) => txList().filter((t) => t.at >= a && t.at < b).map(real).reduce((s, t) => s + t.net, 0);
 
     // What Stripe did with the money between two times, in dollars. Its own fee
     // comes in three parts: card processing, taken from each payment; Managed
@@ -632,42 +813,74 @@
       });
     }
 
+    const billProblems = () => [...((data.books || {}).errors || []), ...((data.stripe || {}).error ? [`Stripe: ${data.stripe.error}`] : [])];
+
     // sales, less Stripe's part, less what it costs to run, less what went into building it
-    function renderBooks() {
-      const cols = bookCols();
-      const problems = [...((data.books || {}).errors || []), ...((data.stripe || {}).error ? [`Stripe: ${data.stripe.error}`] : [])];
+    function renderBooks(cols) {
       const line = (name, key, cls = "line", tone = () => "") => `<tr class="${cls}"><td>${name}</td>${cols.map((r) => {
         const v = r[key];
-        return `<td class="n ${v == null ? "" : tone(v)}">${v == null ? "Unknown" : usd(cents(v))}</td>`;
+        return `<td class="n ${v == null ? "" : tone(v)}${r.name === period ? " now" : ""}">${v == null ? "Unknown" : usd(cents(v))}</td>`;
       }).join("")}</tr>`;
-      $("books").innerHTML = (cols.length ? `<table><thead><tr><th>Profit</th>${cols.map((r) => `<th class="n w-month">${esc(r.name)}</th>`).join("")}</tr></thead><tbody>
-        ${line("Customers Paid", "customers", "sum")}
-        ${line("Sales Tax", "salestax", "sum")}
-        ${line("Stripe Fees", "stripeFees", "sum")}
+      $("books").innerHTML = (cols.length ? `<table><thead><tr><th></th>${cols.map((r) => `<th class="n w-month${r.name === period ? " now" : ""}">${esc(r.name)}</th>`).join("")}</tr></thead><tbody>
+        ${line("Customers Paid", "customers", "sum-row")}
+        ${line("Sales Tax", "salestax", "sum-row")}
+        ${line("Stripe Fees", "stripeFees", "sum-row")}
         ${line("Card Processing", "processing")}
         ${line("Managed Payments", "managed")}
         ${line("Tax on Stripe's Fee", "feetax")}
         ${cols.some((r) => r.other && cents(r.other)) ? line("Disputes and Adjustments", "other") : ""}
-        ${line("Sales After Fees", "sales", "sum")}
-        ${line("Running Costs", "running", "sum")}
+        ${line("Sales After Fees", "sales", "sum-row")}
+        ${line("Running Costs", "running", "sum-row")}
         ${line("Free Credits", "free")}
         ${line("Paid Credits", "paid")}
         ${line("Cloudflare and Domain", "cloudflare")}
-        ${line("Reinvested", "building", "sum")}
+        ${line("Reinvested", "building", "sum-row")}
         ${line("Your Own Runs", "own")}
         ${line("Testing Outside the App", "testing")}
-        ${line("Profit", "profit", "sum last", (v) => (v < 0 ? "bad" : "good"))}
-      </tbody></table>` : "") + problems.map((p) => `<div class="empty">${esc(p)}</div>`).join("");
+        ${line("Profit", "profit", "sum-row last", (v) => (v < 0 ? "bad" : "good"))}
+      </tbody></table>` : "") + billProblems().map((p) => `<div class="empty">${esc(p)}</div>`).join("");
+    }
+
+    // customers paid − tax and fees − running costs − reinvested = profit
+    function sumRow(c) {
+      const part = (op, name, v, tone = "") => `<div data-op="${op}"><div class="k">${name}</div><div class="v ${tone}">${v == null ? "Unknown" : usd(cents(v))}</div></div>`;
+      return part("", "Customers Paid", c.customers) + part("−", "Tax and Stripe", add([c.salestax, c.stripeFees])) + part("−", "Running Costs", c.running) +
+        part("−", "Reinvested", c.building) + part("=", "Profit", c.profit, c.profit == null ? "" : c.profit < 0 ? "bad" : "good");
+    }
+
+    // One period for the sentence, the sum, the chart and the marked column.
+    let period = "";
+    function renderMoney() {
+      const cols = bookCols();
+      if (!cols.length) {
+        $("moneyMonth").textContent = $("verdict").textContent = "Money";
+        $("moneyNow").innerHTML = $("sum").innerHTML = $("flow").innerHTML = `<div class="empty">The bills could not be read</div>`;
+        return renderBooks(cols);
+      }
+      if (!cols.some((c) => c.name === period)) period = cols[0].name;
+      const c = cols.find((x) => x.name === period), all = period === "All Time";
+      const p = c.profit == null ? null : cents(c.profit);
+      $("verdict").textContent = p == null ? `Profit ${all ? "so far" : `in ${period}`} is unknown`
+        : p === 0 ? `You broke even ${all ? "so far" : `in ${period}`}`
+          : all ? `You are ${usd(Math.abs(p))} ${p > 0 ? "ahead" : "behind"} so far`
+            : `You ${p > 0 ? "made" : "lost"} ${usd(Math.abs(p))} in ${period}`;
+      $("periods").innerHTML = cols.map((x) => `<button type="button" aria-pressed="${x.name === period}">${esc(x.name)}</button>`).join("");
+      $("periods").querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => { period = cols[i].name; renderMoney(); $("periods").children[i].focus(); }));
+      $("sum").innerHTML = sumRow(c);
       renderFlow(cols);
+      renderBooks(cols);
+
+      const now = cols[0], row = (k, v, tone = "") => `<tr><td>${k}</td><td class="n ${tone}">${v == null ? "Unknown" : usd(cents(v))}</td></tr>`;
+      $("moneyMonth").textContent = `Money in ${now.name}`;
+      $("moneyNow").className = "card books";
+      $("moneyNow").innerHTML = `<table><tbody>${row("Customers Paid", now.customers)}${row("Tax and Stripe", add([now.salestax, now.stripeFees]))}${row("Running Costs", now.running)}${row("Reinvested", now.building)}
+        <tr class="sum-row last"><td>Profit</td><td class="n ${now.profit == null ? "" : now.profit < 0 ? "bad" : "good"}">${now.profit == null ? "Unknown" : usd(cents(now.profit))}</td></tr></tbody></table>`;
+      renderSales();
     }
 
     // The same numbers as a Sankey. What customers paid covers each group in
     // turn; what it cannot cover came from the owner's pocket.
-    let period = "All Time";
     function renderFlow(cols) {
-      if (!cols.some((c) => c.name === period)) period = "All Time";
-      $("periods").innerHTML = cols.map((c) => `<button type="button" aria-pressed="${c.name === period}">${esc(c.name)}</button>`).join("");
-      $("periods").querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => { period = cols[i].name; renderFlow(cols); }));
       const c = cols.find((x) => x.name === period);
       const groups = !c || c.profit == null ? [] : [
         ["Sales Tax", c.salestax, []],
@@ -678,7 +891,8 @@
       ].filter((g) => cents(g[1]) > 0);
       if (!groups.length) { $("flow").innerHTML = `<div class="empty">${c && c.profit == null ? "Unknown until every bill can be read" : "Nothing yet"}</div>`; return; }
 
-      const W = Math.max(280, $("flow").clientWidth), phone = W < 480;
+      if (!$("flow").clientWidth) return;                 // on another page; drawn when this one shows
+      const W = Math.max(280, $("flow").clientWidth - 34), phone = W < 480;
       const NODE = 10, SLOT = 32, GAP = 10, right = phone ? 118 : 190;
       const total = groups.reduce((a, g) => a + g[1], 0), k = (phone ? 200 : 230) / total;
       const h = (v) => Math.max(2, v * k);
@@ -720,37 +934,12 @@
       $("flow").innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Where the money goes, ${esc(period)}. The table below has the same numbers.">${paths}${marks}</svg>`;
     }
     let flowWidth = innerWidth;
-    addEventListener("resize", () => { if (data && innerWidth !== flowWidth) { flowWidth = innerWidth; renderFlow(bookCols()); } });
+    addEventListener("resize", () => { if (data && innerWidth !== flowWidth) { flowWidth = innerWidth; renderFlow(bookCols()); renderGrowth(); renderVisitors(); } });
 
-    function renderMoney() {
-      renderBooks();
-      const s = data.stripe || {};
-      const month = data.month_start, last = data.last_month_start;
-      $("monthName").textContent = new Date(month + 864e5).toLocaleDateString("en-US", { month: "long" });
-      const c = data.cost || {};
-      const cost = tile("Model Cost", usd(c.this_month), versus(c.this_month, c.last_month, "last month", usd, true));
-      const paidAccts = data.buyers.filter((b) => !b.me);
-      const subscribed = paidAccts.filter((b) => b.plan && ["active", "trialing"].includes(b.plan_status)).length;
-      if (s.error) {
-        $("money").innerHTML = tile("Net Revenue", "Off", "Stripe is not connected", "bad") +
-          tile("Paying People", fmt(paidAccts.length), `${fmt(subscribed)} subscribed`) + cost;
-        $("purchasesFold").hidden = true;
-        return;
-      }
-      const net = netBetween(month, Infinity), lastNet = netBetween(last, month);
-      const charges = txList().filter((t) => GROSS.has(t.type) && !t.me && t.email);
-      const payers = new Set(charges.map((t) => t.email.toLowerCase()));
-      const before = new Set(charges.filter((t) => t.at < month).map((t) => t.email.toLowerCase()));
-      const newPayers = [...payers].filter((e) => !before.has(e)).length;
-      $("money").innerHTML = [
-        tile("Net Revenue", usd(net), versus(net, lastNet, "last month", usd), net < 0 ? "bad" : ""),
-        tile("Paying People", fmt(payers.size), `<span>${fmt(newPayers)} new this month, ${fmt(subscribed)} subscribed</span>`),
-        cost,
-      ].join("");
-
+    function renderSales() {
       const list = txList().filter((t) => GROSS.has(t.type) || REFUND.has(t.type)).filter(keep);
-      $("purchasesFold").hidden = false;
-      $("purchasesCount").textContent = fmt(list.length);
+      const buyers = new Set(list.filter((t) => GROSS.has(t.type) && t.email).map((t) => t.email.toLowerCase())).size;
+      $("salesCount").textContent = buyers ? `${plural(buyers, "Buyer")}` : "";
       // Managed Payments is charged once a day for that day's (UTC) sales, so each
       // sale gets its share; until then it is pending
       const utcDay = (ms) => new Date(ms).toISOString().slice(0, 10);
@@ -761,19 +950,20 @@
         const day = txList().filter((x) => GROSS.has(x.type) && utcDay(x.at) === utcDay(t.at)).reduce((a, x) => a + before_tax(x), 0);
         return -fees.reduce((a, x) => a + x.net, 0) * (before_tax(t) / day);
       };
-      $("purchases").innerHTML = table(
-        [["When", "nw", "", "w-date"], ["Who", ""], ["Paid", "n", "", "w-money"], ["Sales Tax", "n", "lo", "w-money"], ["Processing", "n", "lo", "w-fee"],
-          ["Managed", "n", "lo", "w-money"], ["You Keep", "n", "", "w-money"]],
-        list.map((t) => {
-          const who = t.me ? { html: `${esc(t.email)} ${pill("Test").html || pill("Test")}` } : t.email || "";
-          if (REFUND.has(t.type)) return [when(t.at), who, pill(usd(t.amount), "bad"), "", "", "", usd(t.net)];
-          const tax = t.amount - before_tax(t), m = managed(t);
-          return [when(t.at), who, usd(t.amount), usd(tax), usd(t.fee - tax), m == null ? "Pending" : usd(m), usd(t.net - (m || 0))];
-        }),
-      );
+      const tax = (t) => t.amount - before_tax(t), refund = (t) => REFUND.has(t.type);
+      const devs = new Map(people().filter((c) => c.email).map((c) => [c.email.toLowerCase(), c.device]));
+      grid("purchases", [
+        { name: "When", cls: "nw", w: "w-date", value: (t) => t.at, cell: (t) => when(t.at) },
+        { name: "Who", value: (t) => t.email, cell: (t) => (t.me ? { html: `${esc(t.email)} ${pill("Test").html}` } : t.email || "") },
+        { name: "Paid", n: 1, w: "w-money", value: (t) => t.amount, cell: (t) => (refund(t) ? pill(usd(t.amount), "bad") : usd(t.amount)) },
+        { name: "Sales Tax", n: 1, cls: "lo", w: "w-money", value: tax, cell: (t) => (refund(t) ? "" : usd(tax(t))) },
+        { name: "Processing", n: 1, cls: "lo", w: "w-fee", value: (t) => t.fee - tax(t), cell: (t) => (refund(t) ? "" : usd(t.fee - tax(t))) },
+        { name: "Managed", n: 1, cls: "lo", w: "w-money", value: (t) => managed(t) || 0, cell: (t) => { const m = managed(t); return refund(t) ? "" : m == null ? "Pending" : usd(m); } },
+        { name: "You Keep", n: 1, w: "w-money", value: (t) => t.net - (managed(t) || 0), cell: (t) => usd(t.net - (refund(t) ? 0 : managed(t) || 0)) },
+      ], list, { key: (t) => devs.get(String(t.email || "").toLowerCase()) || "" });
     }
 
-    // ---------------------------------------------------------------- funnel
+    // ---------------------------------------------------------------- people
 
     // how far each computer got; a later step counts as having passed the earlier ones
     const STEPS = [
@@ -803,16 +993,81 @@
       .sort((a, b) => b.last_seen - a.last_seen);
     const gotTo = (c) => (c.web ? webStep(c) : STEPS[step(c)]);
 
-    // bar rows; a share under 20% is marked as a drop-off, unless plain (shares of a whole)
-    function frows(rows, plain = false) {
-      const top = Math.max(rows[0]?.[1] || 0, 1);
-      return rows.map(([k, v, base]) => {
-        const share = base == null ? "" : pct(v, base) || "0%";
-        const low = !plain && base != null && base && v / base < 0.2;
-        return `<div class="frow"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${(100 * v) / top}%"></div></div>
-          <span class="val">${fmt(v)}</span><span class="of${low ? " low" : ""}">${share}</span></div>`;
-      }).join("");
+    // How many reached each step. Signing in is not one: Generate can run without it.
+    const FUNNEL = [0, 1, 2, 3, 5, 6];
+    const stage = (c) => { const at = step(c); let i = 0; while (i + 1 < FUNNEL.length && FUNNEL[i + 1] <= at) i++; return i; };
+    function funnelSteps() {
+      const reached = FUNNEL.map(() => 0);
+      for (const c of data.computers.filter(keep)) for (let i = 0; i <= stage(c); i++) reached[i]++;
+      return FUNNEL.map((id, i) => ({ id, name: STEPS[id][0], n: reached[i] }));
     }
+
+    // bar rows: [name, count, share text, marked]; heads name the two number columns
+    function bars(rows, heads, pick = null) {
+      const top = Math.max(...rows.map((r) => r[1]), 1);
+      return `<div class="frow"><span></span><span></span><span class="colhead">${heads[0]}</span><span class="colhead">${heads[1]}</span></div>` +
+        rows.map(([name, n, share, low], i) => `<div class="frow${pick ? " pick" : ""}${pick && stopped === i ? " on" : ""}"${pick ? ` data-i="${i}"` : ""}><span class="name">${esc(name)}</span><div class="track"><div class="fill" style="width:${(100 * n) / top}%"></div></div>
+          <span class="val">${fmt(n)}</span><span class="of${low ? " low" : ""}">${share}</span></div>`).join("");
+    }
+    const share = (n, of) => (!of ? "" : n && n / of < 0.01 ? "<1%" : pct(n, of) || "0%");
+
+    let stopped = null, listName = "people";      // the step whose stopped people show; which list shows
+    function renderPeoplePage() {
+      const f = funnelSteps();
+      // the step that loses the largest share, before buying
+      const kept = f.map((x, i) => (i && i < f.length - 1 && f[i - 1].n ? x.n / f[i - 1].n : 1));
+      const worst = kept.indexOf(Math.min(...kept));
+      $("funnel").innerHTML = bars(f.map((x, i) => [x.name, x.n, i ? share(x.n, f[i - 1].n) : "", i === worst]), ["People", "Went On"], true);
+      $("funnel").querySelectorAll(".frow.pick").forEach((r) => r.addEventListener("click", () => {
+        const i = Number(r.dataset.i);
+        stopped = stopped === i ? null : i;
+        listName = "people";
+        renderPeoplePage();
+        if (stopped != null) $("lists").scrollIntoView({ behavior: "smooth", block: "start" });
+      }));
+
+      const m = new Map(), live = data.computers.filter(keep).filter((c) => c.last_seen > data.now - 30 * 864e5);
+      for (const c of live) m.set(c.version || "Unknown", (m.get(c.version || "Unknown") || 0) + 1);
+      const order = (v) => v.split(".").map((x) => x.padStart(4, "0")).join(".");
+      $("versions").innerHTML = m.size ? bars([...m].sort((a, b) => order(b[0]).localeCompare(order(a[0]))).map(([v, n]) => [v, n, share(n, live.length)]), ["People", "Share"]) : `<div class="empty">Nothing yet</div>`;
+      renderLists();
+    }
+
+    function renderLists() {
+      const q = $("find").value.trim().toLowerCase();
+      const has = (...parts) => !q || parts.some((x) => String(x || "").toLowerCase().includes(q));
+      const folk = people().filter(keep).filter((c) => (stopped == null || (!c.web && stage(c) === stopped)) && has(c.email, short(c.device), c.os, gotTo(c)[0], c.version));
+      const jobs = data.jobs.filter(keep).filter((j) => has(j.email, short(j.device), j.lecture));
+      $("stepOff").hidden = stopped == null || listName !== "people";
+      if (stopped != null) { $("stepOff").textContent = `Stopped at ${STEPS[FUNNEL[stopped]][0]} ×`; $("stepOff").setAttribute("aria-label", "Show everyone"); }
+      $("listPick").innerHTML = [["people", "People", folk.length], ["runs", "Generate Runs", jobs.length]].map(([id, name, n]) => `<button type="button" data-l="${id}" aria-pressed="${id === listName}">${name} ${fmt(n)}</button>`).join("");
+      $("listPick").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { listName = b.dataset.l; renderLists(); }));
+      $("people").hidden = listName !== "people";
+      $("runs").hidden = listName !== "runs";
+      const none = q ? "No matches" : "Nothing yet";
+      grid("people", [
+        { name: "Who", value: (c) => who(c.email, c.device), cell: (c) => who(c.email, c.device) },
+        { name: "Got To", cls: "nw", w: "w-step", value: (c) => (c.web ? -1 : step(c)), cell: (c) => pill(...gotTo(c)) },
+        { name: "Cards", n: 1, cls: "lo", w: "w-num", value: (c) => c.cards || 0, cell: (c) => c.cards },
+        { name: "Runs", n: 1, cls: "lo", w: "w-num", value: (c) => c.runs || 0, cell: (c) => c.runs },
+        { name: "First Seen", cls: "nw lo", w: "w-ago", value: (c) => c.first_seen, cell: (c) => since(c.first_seen) },
+        { name: "Last Seen", cls: "nw", w: "w-ago", value: (c) => c.last_seen, cell: (c) => since(c.last_seen) },
+      ], folk, { key: (c) => c.device, empty: none });
+      const result = (j) => (j.make === "quiz" ? (j.questions != null ? [plural(j.questions, "Question"), "good"] : [j.failed_at ? "Failed" : "No Quiz", "bad"])
+        : j.cards != null ? [plural(j.cards, "Card"), "good"] : j.failed_at ? ["Failed", "bad"] : ["No Cards Yet", "warm"]);
+      const kind = (j) => ({ quiz: "Quiz", atomic: "Cards" }[j.make] || "Boxes");
+      grid("runs", [
+        { name: "When", cls: "nw", w: "w-date", value: (j) => j.created_at, cell: (j) => when(j.created_at) },
+        { name: "Who", w: "w-who", value: (j) => who(j.email, j.device), cell: (j) => who(j.email, j.device) },
+        { name: "Lecture", cls: "lo", value: (j) => j.lecture, cell: (j) => j.lecture },
+        { name: "Kind", cls: "lo", w: "w-num", value: kind, cell: kind },
+        { name: "Slides", n: 1, cls: "lo", w: "w-num", value: (j) => j.slides_total, cell: (j) => (j.slides_done === j.slides_total ? fmt(j.slides_total) : `${fmt(j.slides_done)} of ${fmt(j.slides_total)}`) },
+        { name: "Result", cls: "nw", w: "w-res", value: (j) => j.questions ?? j.cards ?? -1, cell: (j) => pill(...result(j)) },
+        { name: "Cost", n: 1, cls: "lo", w: "w-num", value: (j) => j.cost_usd, cell: (j) => usd(j.cost_usd) },
+      ], jobs, { key: (j) => j.device || "", empty: none });
+    }
+    $("find").addEventListener("input", renderLists);
+    $("stepOff").addEventListener("click", () => { stopped = null; renderPeoplePage(); });
 
     // ---------------------------------------------------------------- visitors
 
@@ -822,12 +1077,12 @@
       const ref = String(v.ref || "").toLowerCase().replace(/^www\./, "");
       if (v.utm) return `Campaign: ${v.utm}`;
       if (/(^|\.)google\./.test(ref)) return "Google";
-      const named = { "bing.com": "Bing", "duckduckgo.com": "DuckDuckGo", "reddit.com": "Reddit", "old.reddit.com": "Reddit",
+      const named = { "bing.com": "Bing", "duckduckgo.com": "DuckDuckGo", "reddit.com": "Reddit", "old.reddit.com": "Reddit", "com.reddit.frontpage": "Reddit",
         "checkout.stripe.com": "Stripe Checkout", "github.com": "GitHub", "ankiweb.net": "AnkiWeb", "youtube.com": "YouTube" };
       if (named[ref]) return named[ref];
       if (ref) return ref;
       if (String(v.path || "").startsWith("/link")) return "Anki (Signing In)";
-      return "No Referrer (Typed, Bookmark or App)";
+      return "Direct or Unknown";
     }
     const PAGE = { "/": "Home", "/make/": "PDF Occlusion Web", "/pricing/": "Pricing", "/account/": "Account", "/link/": "Link Anki",
       "/quiz/": "Quizzes", "/privacy/": "Privacy", "/terms/": "Terms", "/help/": "Help" };
@@ -836,79 +1091,59 @@
       const visits = daily(data.visits_daily);
       // test pages on this computer are not visitors
       const list = (data.visitors || []).filter(keep).filter((v) => !/^(127\.0\.0\.1|localhost)$/.test(String(v.ref || "")));
-      $("visitTiles").innerHTML = [
-        tile("Visitors Today", fmt(visits[0]), vsYesterday(visits)),
-        tile("Visitors in 30 Days", fmt(list.length), `<span>${fmt(list.reduce((a, v) => a + v.views, 0))} page views</span>`),
-        tile("From Search", fmt(list.filter((v) => ["Google", "Bing", "DuckDuckGo"].includes(source(v))).length), `<span>Google, Bing, DuckDuckGo</span>`),
-      ].join("");
+      const views = list.reduce((a, v) => a + v.views, 0), found = list.filter((v) => ["Google", "Bing", "DuckDuckGo"].includes(source(v))).length;
+      const tile = (k, v, d) => `<div class="card tile"><div class="k">${k}</div><div class="v">${fmt(v)}</div><div class="d">${d}</div></div>`;
+      $("visitTiles").innerHTML = tile("Last 7 Days", week(visits), `${delta(week(visits), before(visits))}<span>${fmt(before(visits))} the week before</span>`) +
+        tile("Last 30 Days", list.length, `<span>${plural(views, "page view")}</span>`) +
+        tile("From Search, Last 30 Days", found, `<span>${share(found, list.length) || "0%"} of visitors</span>`);
       const count = (key) => {
         const m = new Map();
         for (const v of list) { const k = key(v); m.set(k, (m.get(k) || 0) + 1); }
-        return [...m].sort((a, b) => b[1] - a[1]);
+        const all = [...m].sort((a, b) => b[1] - a[1]);
+        return all.length ? bars(all.slice(0, 10).map(([k, n]) => [k, n, share(n, list.length)]), ["Visitors", "Share"]) : `<div class="empty">Nothing yet</div>`;
       };
-      const rows = (pairs) => pairs.length ? frows(pairs.slice(0, 12).map(([k, n]) => [k, n, list.length]), true) : `<div class="empty">Nothing yet</div>`;
-      $("visitTrend").innerHTML = dayChart("Visitors Each Day", visits, { tip: (d) => `${d === 0 ? "Today" : shortDate(dayStart(d))}\nVisitors ${fmt(visits[d])}` });
-      $("visitSources").innerHTML = rows(count(source));
-      $("visitPages").innerHTML = rows(count((v) => PAGE[v.path] || v.path || "Unknown"));
-    }
-
-    function renderVersions() {
-      const by = (key) => {
-        const m = new Map();
-        for (const r of (data.versions || []).filter(keep)) m.set(r.version || "Unknown", (m.get(r.version || "Unknown") || 0) + (r[key] || 0));
-        const pairs = [...m].filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
-        const total = pairs.reduce((a, [, n]) => a + n, 0);
-        return pairs.length ? frows(pairs.map(([v, n]) => [v, n, total]), true) : `<div class="empty">Nothing yet</div>`;
-      };
-      $("versionsWeek").innerHTML = by("today");
-      $("versionsMonth").innerHTML = by("month");
-    }
-
-    function renderFunnel() {
-      const reached = new Array(STEPS.length).fill(0);
-      for (const c of data.computers.filter(keep)) for (let i = 0; i <= step(c); i++) reached[i]++;
-      // Generate can run before anyone signs in: both are shares of those who opened it
-      reached[4] = data.computers.filter(keep).filter((c) => c.signed_in).length;
-      $("funnel").innerHTML = frows(STEPS.map(([k], i) => [k, reached[i], i ? reached[i === 5 ? 3 : i - 1] : null]));
+      $("visitTrend").innerHTML = dayChart("Visitors Each Day", visits, (d) => plural(visits[d], "Visitor"));
+      $("visitSources").innerHTML = count(source);
+      $("visitPages").innerHTML = count((v) => PAGE[v.path] || v.path || "Unknown");
 
       const w = {};
       for (const r of data.web.filter(keep)) w[r.name] = (w[r.name] || 0) + r.n;
-      const opened = w.page_view || 0, sent = w.web_deck_created || 0;
-      $("webFunnel").innerHTML = frows([
-        ["Opened PDF Occlusion Web", opened, null],
-        ["Downloaded a Deck", w.deck_downloaded || 0, opened],
-        ["Sent to Anki", sent, opened],
-        ["Reached Anki", w.web_deck_in_anki || 0, sent],
-      ]);
+      const opened = w.page_view || 0, down = w.deck_downloaded || 0, sent = w.web_deck_created || 0, got = w.web_deck_in_anki || 0;
+      $("webFunnel").innerHTML = bars([["Opened It", opened, ""], ["Downloaded a Deck", down, share(down, opened)], ["Sent a Deck to Anki", sent, share(sent, opened)], ["Deck Reached Anki", got, share(got, opened)]], ["Count", "Of Opened"]);
     }
 
     // ---------------------------------------------------------------- problems
 
-    // one name per kind of problem; the same refusal reaches the dashboard
-    // from the server and the add-on, so each kind counts once per person a minute
+    const title = (s) => String(s || "").replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/\b(Pdf|Api|Ai)\b/g, (w) => w.toUpperCase());
+    const FAILED = { open_pdf: "Opening a PDF Failed", sign_in: "Signing In Failed", make_save_pdf: "Saving a PDF on the Website Failed" };
+    const OFFLINE = /could not reach|timed out|nodename|getaddrinfo|connection reset|closed connection|failed to fetch|network/i;
+
+    // { kind, where, detail, quiet } or null to skip. quiet: not a bug (someone was
+    // offline, out of credits, or asked for something that is not there)
     function problemKind(e) {
       const p = parse(e.props) || {};
-      const clean = (m) => String(m || "").replace(/\s+/g, " ").trim();
-      if (e.name === "out_of_pages" || e.name === "out_of_quizzes" || p.status === 402) return e.name === "api_error" || e.name === "auto_occlude_error" ? null : ["Ran Out of Credits", "Server"];
-      if (e.name === "api_error") {
-        if (p.status === 401) return null;
-        return [`Server Refused ${p.path} (${p.status})`, "Server", clean(p.message)];
-      }
-      if (e.name === "auto_occlude_error") return [`Generate Failed at ${title(p.stage)}${p.status ? ` (${p.status})` : ""}`, "Add-on", clean(p.message)];
-      if (e.name === "error") return [`Error in ${title(String(p.where || "").replace(/_/g, " "))}`, e.source === "web" ? "Website" : "Add-on", clean(p.message)];
-      if (e.name === "sign_in_result") return ["Google Sign-In Failed", "Website", clean(p.code || p.message)];
-      if (e.name === "link_result") return ["Linking Anki Failed", "Website", clean(p.message)];
-      if (e.name === "web_inbox_error") return [`Web Deck Import Failed at ${title(p.step)}`, "Add-on", clean(p.message)];
-      return [title(e.name.replace(/_/g, " ")), "Server", ""];
+      const text = String(p.message || p.code || "").replace(/\s+/g, " ").trim();
+      const say = (kind, where, quiet = false) => ({ kind, where, detail: text, quiet });
+      if (e.name === "out_of_pages" || e.name === "out_of_quizzes") return say("Ran Out of Credits", "Server", true);
+      if (p.status === 402 || (e.name === "api_error" && p.status === 401)) return null;      // the first is counted above; the second is only being signed out
+      if (e.source !== "server" && OFFLINE.test(text)) return say("Their Internet Dropped", e.source === "web" ? "Website" : "Add-on", true);
+      if (e.name === "api_error") return p.status === 404 || p.status === 400 ? say(`Asked for Something Missing (${p.path})`, "Server", true) : say(`Server Refused ${p.path} (${p.status})`, "Server");
+      if (e.name === "auto_occlude_error") return say(`Generate Failed at ${title(p.stage)}${p.status ? ` (${p.status})` : ""}`, "Add-on");
+      if (e.name === "error") return say(FAILED[p.where] || `Error in ${title(String(p.where || "").replace(/_/g, " "))}`, e.source === "web" ? "Website" : "Add-on");
+      if (e.name === "sign_in_result") return say("Google Sign-In Failed", "Website");
+      if (e.name === "link_result") return say("Linking Anki Failed", "Website");
+      if (e.name === "web_inbox_error") return say(`Bringing a Web Deck Into Anki Failed at ${title(p.step)}`, "Add-on");
+      return say(title(e.name.replace(/_/g, " ")), "Server");
     }
-    const title = (s) => String(s || "").replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/\b(Pdf|Api|Ai)\b/g, (w) => w.toUpperCase());
 
-    function renderProblems() {
+    // the same trouble reaches the dashboard from the server and the add-on, so
+    // each kind counts once per person a minute
+    function problemGroups() {
       const groups = new Map();
       for (const e of data.problems.filter(keep)) {
         const k = problemKind(e);
         if (!k) continue;
-        const g = groups.get(k[0]) || { kind: k[0], where: k[1], times: 0, people: new Set(), last: 0, seen: new Set(), list: [] };
+        const g = groups.get(k.kind) || { ...k, times: 0, people: new Set(), last: 0, seen: new Set(), list: [] };
         const person = e.email || e.device || "";
         const once = `${person}|${Math.floor(e.at / 60000)}`;
         if (g.seen.has(once)) continue;
@@ -916,34 +1151,52 @@
         g.times++;
         if (person) g.people.add(person);
         g.last = Math.max(g.last, e.at);
-        g.list.push({ ...e, detail: k[2] });
-        groups.set(k[0], g);
+        g.list.push({ ...e, detail: k.detail });
+        groups.set(k.kind, g);
       }
       const st = data.storage || {};
-      if (st.bytes_cap && st.bytes / st.bytes_cap >= 0.8) groups.set("storage", { kind: `Picture Storage at ${pct(st.bytes, st.bytes_cap)} of the Cap`, where: "Server", times: 1, people: new Set(), last: data.now, list: [{ at: data.now, detail: `${mb(st.bytes)} of ${mb(st.bytes_cap)}` }] });
-      if (st.writes_cap && st.writes / st.writes_cap >= 0.8) groups.set("writes", { kind: `Picture Writes at ${pct(st.writes, st.writes_cap)} of the Cap`, where: "Server", times: 1, people: new Set(), last: data.now, list: [{ at: data.now, detail: `${fmt(st.writes)} of ${fmt(st.writes_cap)} this month` }] });
+      const cap = (id, kind, detail) => groups.set(id, { kind, where: "Server", times: 1, people: new Set(), last: data.now, list: [{ at: data.now, detail }] });
+      if (st.bytes_cap && st.bytes / st.bytes_cap >= 0.8) cap("storage", `Picture Storage at ${pct(st.bytes, st.bytes_cap)} of the Cap`, `${mb(st.bytes)} of ${mb(st.bytes_cap)}`);
+      if (st.writes_cap && st.writes / st.writes_cap >= 0.8) cap("writes", `Picture Writes at ${pct(st.writes, st.writes_cap)} of the Cap`, `${fmt(st.writes)} of ${fmt(st.writes_cap)} this month`);
+      const all = [...groups.values()].sort((a, b) => b.last - a.last);
+      return { fix: all.filter((g) => !g.quiet), quiet: all.filter((g) => g.quiet) };
+    }
 
-      const list = [...groups.values()].sort((a, b) => b.last - a.last);
-      if (!list.length) { $("problems").innerHTML = `<div class="empty">Nothing in the last 30 days</div>`; return; }
-      const head = `<thead><tr><th>Problem</th><th class="lo w-where">Where</th><th class="n w-num">Times</th><th class="n lo w-num">People</th><th class="w-ago">Last Seen</th></tr></thead>`;
+    function problemTable(id, list, empty) {
+      const el = $(id);
+      if (!list.length) { el.innerHTML = `<div class="empty">${empty}</div>`; return; }
+      const head = `<thead><tr><th>What Happened</th><th class="lo w-where">Where</th><th class="n w-num">Times</th><th class="n lo w-num">People</th><th class="w-ago">Last Seen</th></tr></thead>`;
       const rows = list.map((g, i) => {
         const occ = g.list.slice(0, 20).map((e) => {
           const dev = e.device && !e.device.startsWith("w:") ? e.device : "";
           return `<span>${esc(when(e.at))}</span><span${dev ? ` class="who" data-dev="${esc(dev)}"` : ""}>${esc(who(e.email, e.device))}</span><span class="msg2">${esc(e.detail)}</span>`;
         }).join("");
-        return `<tr class="click" data-g="${i}"><td><span class="caret">▸</span>${esc(g.kind)}</td><td class="lo">${esc(g.where)}</td>
-          <td class="n">${fmt(g.times)}</td><td class="n lo">${fmt(g.people.size)}</td><td class="nw">${esc(ago(g.last))}</td></tr>
+        return `<tr class="click" tabindex="0" data-g="${i}" aria-expanded="false"><td><span class="caret">▸</span>${esc(g.kind)}</td><td class="lo">${esc(g.where)}</td>
+          <td class="n">${fmt(g.times)}</td><td class="n lo">${g.people.size ? fmt(g.people.size) : ""}</td><td class="nw">${esc(since(g.last))}</td></tr>
           <tr class="more" data-g="${i}" hidden><td><div class="occ">${occ}</div></td></tr>`;
       }).join("");
-      $("problems").innerHTML = `<table>${head}<tbody>${rows}</tbody></table>`;
-      $("problems").querySelectorAll("tr.click").forEach((tr) => tr.addEventListener("click", () => {
-        const more = $("problems").querySelector(`tr.more[data-g="${tr.dataset.g}"]`);
-        // span only the columns showing, or the hidden ones keep empty room on a phone
-        more.firstElementChild.colSpan = [...$("problems").querySelectorAll("th")].filter((th) => th.offsetParent).length;
-        more.hidden = !more.hidden;
-        tr.querySelector(".caret").textContent = more.hidden ? "▸" : "▾";
-      }));
-      $("problems").querySelectorAll(".who[data-dev]").forEach((el) => el.addEventListener("click", () => openPerson(el.dataset.dev)));
+      el.innerHTML = `<table>${head}<tbody>${rows}</tbody></table>`;
+      el.querySelectorAll("tr.click").forEach((tr) => {
+        const flip = () => {
+          const more = el.querySelector(`tr.more[data-g="${tr.dataset.g}"]`);
+          // span only the columns showing, or the hidden ones keep empty room on a phone
+          more.firstElementChild.colSpan = [...el.querySelectorAll("th")].filter((th) => th.offsetParent).length;
+          more.hidden = !more.hidden;
+          tr.setAttribute("aria-expanded", !more.hidden);
+          tr.querySelector(".caret").textContent = more.hidden ? "▸" : "▾";
+        };
+        tr.addEventListener("click", flip);
+        tr.addEventListener("keydown", (e) => { if (e.key === "Enter") flip(); });
+      });
+      el.querySelectorAll(".who[data-dev]").forEach((x) => x.addEventListener("click", () => openPerson(x.dataset.dev)));
+    }
+
+    function renderProblems() {
+      const { fix, quiet } = problemGroups();
+      problemTable("problems", fix, "Nothing to fix");
+      $("quietFold").hidden = !quiet.length;
+      $("quietCount").textContent = fmt(quiet.reduce((a, g) => a + g.times, 0));
+      problemTable("quiet", quiet, "Nothing");
     }
 
     // ---------------------------------------------------------------- feedback
@@ -956,44 +1209,6 @@
       $("feedback").querySelectorAll(".who[data-dev]").forEach((el) => el.addEventListener("click", () => el.dataset.dev && openPerson(el.dataset.dev)));
     }
 
-    // ---------------------------------------------------------------- details
-
-    function renderRuns() {
-      const jobs = data.jobs.filter(keep);
-      $("runsCount").textContent = fmt(jobs.length);
-      const rows = jobs.map((j) => {
-        let result;
-        if (j.make === "quiz") result = j.questions != null ? pill(plural(j.questions, "Question"), "good") : j.failed_at ? pill("Failed", "bad") : pill("No Quiz", "bad");
-        else if (j.cards != null) result = pill(plural(j.cards, "Card"), "good");
-        else if (j.failed_at) result = pill("Failed", "bad");
-        else result = pill("No Cards Yet", "bad");
-        const kind = j.make === "quiz" ? "Quiz" : j.make === "atomic" ? "Cards" : "Boxes";
-        const slides = j.slides_done === j.slides_total ? fmt(j.slides_total) : `${fmt(j.slides_done)} of ${fmt(j.slides_total)}`;
-        return [when(j.created_at), who(j.email, j.device), j.lecture, kind, slides, result, usd(j.cost_usd)];
-      });
-      $("runs").innerHTML = table(
-        [["When", "nw", "", "w-date"], ["Who", "", "", "w-who"], ["Lecture", "", "lo"], ["Kind", "", "lo", "w-num"], ["Slides", "n", "lo", "w-num"], ["Result", "nw", "", "w-res"], ["Cost", "n", "lo", "w-num"]],
-        rows, { keys: jobs.map((j) => j.device || "") },
-      );
-      sortable($("runs"));
-      clickable($("runs"));
-    }
-
-    function renderPeople() {
-      const q = $("pWho").value.trim().toLowerCase();
-      const all = people().filter(keep);
-      $("peopleCount").textContent = fmt(all.length);
-      const list = all.filter((c) => !q || (c.email || "").toLowerCase().includes(q) || c.device.startsWith(q) || (c.os || "").toLowerCase().includes(q));
-      $("people").innerHTML = table(
-        [["Who", "", "", ""], ["Got To", "nw", "", "w-step"], ["Cards", "n", "lo", "w-num"], ["Runs", "n", "lo", "w-num"], ["First Seen", "nw", "lo", "w-day"], ["Last Seen", "nw", "", "w-ago"]],
-        list.map((c) => { const s = gotTo(c); return [who(c.email, c.device), pill(s[0], s[1]), c.cards, c.runs, shortDate(c.first_seen), ago(c.last_seen)]; }),
-        { keys: list.map((c) => c.device) },
-      );
-      sortable($("people"));
-      clickable($("people"));
-    }
-    $("pWho").addEventListener("input", renderPeople);
-
     // ---------------------------------------------------------------- events in words
 
     const STAGE = { no_code: "no code", signed_out: "not signed in", signed_in: "signed in, not linked", linked: "linked" };
@@ -1002,8 +1217,8 @@
       const p = parse(e.props) || {};
       switch (e.name) {
         case "first_seen": return e.source === "web" ? "first visit" : "installed the add-on";
-        case "anki_open": return "opened anki";
-        case "anki_close": return "closed anki";
+        case "anki_open": return "opened Anki";
+        case "anki_close": return "closed Anki";
         case "announcement_shown": return "saw the announcement";
         case "announcement_choice": return p.opened ? "opened pdf occlusion from the announcement" : "dismissed the announcement";
         case "dialog_open": return "opened pdf occlusion";
@@ -1011,14 +1226,14 @@
         case "click": return e.source === "web"
           ? `pressed “${p.button}” on ${p.page}`
           : `pressed “${p.button}”${p.window && p.window !== "main" ? " in " + String(p.window).replace(/_/g, "-") : ""}`;
-        case "auto_occlude_open": return "opened auto-occlude";
-        case "auto_occlude_closed": return "closed auto-occlude";
+        case "auto_occlude_open": return "opened generate";
+        case "auto_occlude_closed": return "closed generate";
         case "auto_occlude_start":
           if (p.make === "quiz") return `started a quiz on ${plural(p.pages, "page")}, ${QUIZ_STYLE[p.quiz_style] || p.quiz_style || "basic science"}${p.quiz_count ? `, ${plural(p.quiz_count, "question")}` : ""}${p.custom_chars ? ", own instructions" : ""}`;
           if (p.make === "atomic") return `started cards on ${plural(p.pages, "page")}, ${CARD_STYLE[p.card_style] || p.card_style || "complete"}${p.custom_chars ? ", own instructions" : ""}${p.use_notes ? ", with notes" : ""}`;
-          return `started auto-occlude on ${plural(p.pages, "page")}, ${p.density || "balanced"}${p.custom_chars ? ", own instructions" : ""}${p.use_notes ? ", with notes" : ""}`;
-        case "auto_occlude_done": return `auto-occlude placed ${plural(p.cards, "box", "boxes")} on ${plural(p.slides, "slide")}${p.dropped ? `, ${fmt(p.dropped)} skipped` : ""}${p.complete === false ? ", stopped early" : ""}`;
-        case "auto_occlude_error": return `auto-occlude failed at ${p.stage}${p.status ? ` (${p.status})` : ""}${p.message ? ": " + p.message : ""}`;
+          return `started generate on ${plural(p.pages, "page")}, ${p.density || "balanced"}${p.custom_chars ? ", own instructions" : ""}${p.use_notes ? ", with notes" : ""}`;
+        case "auto_occlude_done": return `generate placed ${plural(p.cards, "box", "boxes")} on ${plural(p.slides, "slide")}${p.dropped ? `, ${fmt(p.dropped)} skipped` : ""}${p.complete === false ? ", stopped early" : ""}`;
+        case "auto_occlude_error": return `generate failed at ${p.stage}${p.status ? ` (${p.status})` : ""}${p.message ? ": " + p.message : ""}`;
         case "cards_created": return `created ${plural(p.cards, "card")}${p.canceled ? ", stopped early" : ""}`;
         case "sign_in_start": return "pressed sign in";
         case "sign_in_done": return "anki is signed in";
@@ -1152,17 +1367,17 @@
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePerson(); });
 
     function render() {
-      $("asof").textContent = "Updated " + when(data.now);
+      $("asof").textContent = `Updated ${ago(data.now)}`;
+      renderNotes();
       renderGrowth();
-      renderVisitors();
-      renderVersions();
+      renderFeed();
+      renderPeoplePage();
       renderMoney();
-      renderFunnel();
+      renderVisitors();
       renderProblems();
       renderFeedback();
-      renderRuns();
-      renderPeople();
     }
+    setInterval(() => { if (data) $("asof").textContent = `Updated ${ago(data.now)}`; }, 60e3);
 
     // ---------------------------------------------------------------- tooltip
 
