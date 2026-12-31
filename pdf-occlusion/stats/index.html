@@ -192,11 +192,11 @@
     td { padding: 6px 8px; border-bottom: 1px solid rgba(92, 79, 122, 0.08); overflow-wrap: anywhere; vertical-align: top; }
     td.n, td.nw { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; overflow-wrap: normal; }
     th.w-date { width: 10.5em; } th.w-who { width: 28%; } th.w-money { width: 6.5em; } th.w-fee { width: 7.5em; } th.w-num { width: 5em; }
-    th.w-res { width: 9em; } th.w-step { width: 12em; } th.w-day { width: 6em; } th.w-ago { width: 9em; } th.w-where { width: 6.5em; }
+    th.w-res { width: 9em; } th.w-step { width: 12em; } th.w-day { width: 6em; } th.w-ago { width: 9em; } th.w-where { width: 6.5em; } th.w-act { width: 8em; } td.act { text-align: right; padding-top: 3px; padding-bottom: 3px; } td.act .chip { height: 26px; white-space: nowrap; }
     @media (max-width: 760px) {
       .lo { display: none; }
       td, th { padding-left: 5px; padding-right: 5px; }
-      th.w-date { width: 5.5em; } th.w-who { width: auto; } th.w-res { width: 7.5em; } th.w-step { width: 9.8em; } th.w-ago { width: 6.4em; } th.w-num { width: 3.5em; } th.w-money { width: 5.4em; } th { font-size: 0.8rem; }
+      th.w-date { width: 5.5em; } th.w-who { width: auto; } th.w-res { width: 7.5em; } th.w-step { width: 9.8em; } th.w-ago { width: 6.4em; } th.w-num { width: 3.5em; } th.w-act { width: 7em; } td.act { padding-left: 0; padding-right: 0; } td.act .chip { padding: 0 8px; font-size: 0.8rem; } th.w-money { width: 5.4em; } th { font-size: 0.8rem; }
       td.nw { white-space: normal; overflow: visible; }
     }
     /* customers paid, less each kind of cost, is the profit */
@@ -256,6 +256,7 @@
     .feed .w { font-size: 0.8rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .feed .t { overflow-wrap: anywhere; } .feed .ago { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
 
+    #fixSpan { margin-right: auto; }
     details.fold.card { padding: 0; }
     details.fold > summary { cursor: pointer; list-style: none; font-size: 1rem; font-weight: 600; padding: 10px 16px; }
     details.fold > summary::-webkit-details-marker { display: none; }
@@ -414,7 +415,7 @@
 
       <div class="page" id="p-problems">
         <section>
-          <div class="head"><h2>To Fix</h2><span class="sub">Last 30 Days</span></div>
+          <div class="head"><h2>To Fix</h2><span class="sub" id="fixSpan">Last 30 Days</span><button class="chip" id="clearAll">Clear All</button></div>
           <div class="card" id="problems"></div>
           <details class="card fold" id="quietFold">
             <summary>Not Bugs <span class="sub" id="quietCount"></span></summary>
@@ -498,8 +499,10 @@
 
     // ---------------------------------------------------------------- load
 
-    async function get(path, pw) {
-      const res = await fetch(API + path, { headers: { authorization: `Bearer ${pw}` } });
+    async function get(path, pw, body) {
+      const res = await fetch(API + path, body
+        ? { method: "POST", headers: { authorization: `Bearer ${pw}`, "content-type": "application/json" }, body: JSON.stringify(body) }
+        : { headers: { authorization: `Bearer ${pw}` } });
       if (res.status === 401) throw new Error("Wrong password");
       if (!res.ok) { const e = new Error(`Server said ${res.status}`); e.status = res.status; throw e; }
       return res.json();
@@ -1143,7 +1146,10 @@
       for (const e of data.problems.filter(keep)) {
         const k = problemKind(e);
         if (!k) continue;
-        const g = groups.get(k.kind) || { ...k, times: 0, people: new Set(), last: 0, seen: new Set(), list: [] };
+        // cleared by the button; the same kind again after that is a new problem
+        const cleared = !k.quiet && e.at <= ((data.cleared || {})[k.kind] || 0);
+        const id = cleared ? `${k.kind}|cleared` : k.kind;
+        const g = groups.get(id) || { ...k, quiet: k.quiet || cleared, act: cleared ? "Move Back" : k.quiet ? "" : "Clear", times: 0, people: new Set(), last: 0, seen: new Set(), list: [] };
         const person = e.email || e.device || "";
         const once = `${person}|${Math.floor(e.at / 60000)}`;
         if (g.seen.has(once)) continue;
@@ -1152,7 +1158,7 @@
         if (person) g.people.add(person);
         g.last = Math.max(g.last, e.at);
         g.list.push({ ...e, detail: k.detail });
-        groups.set(k.kind, g);
+        groups.set(id, g);
       }
       const st = data.storage || {};
       const cap = (id, kind, detail) => groups.set(id, { kind, where: "Server", times: 1, people: new Set(), last: data.now, list: [{ at: data.now, detail }] });
@@ -1165,14 +1171,15 @@
     function problemTable(id, list, empty) {
       const el = $(id);
       if (!list.length) { el.innerHTML = `<div class="empty">${empty}</div>`; return; }
-      const head = `<thead><tr><th>What Happened</th><th class="lo w-where">Where</th><th class="n w-num">Times</th><th class="n lo w-num">People</th><th class="w-ago">Last Seen</th></tr></thead>`;
+      const acts = list.some((g) => g.act);
+      const head = `<thead><tr><th>What Happened</th><th class="lo w-where">Where</th><th class="n w-num">Times</th><th class="n lo w-num">People</th><th class="w-ago">Last Seen</th>${acts ? `<th class="w-act"></th>` : ""}</tr></thead>`;
       const rows = list.map((g, i) => {
         const occ = g.list.slice(0, 20).map((e) => {
           const dev = e.device && !e.device.startsWith("w:") ? e.device : "";
           return `<span>${esc(when(e.at))}</span><span${dev ? ` class="who" data-dev="${esc(dev)}"` : ""}>${esc(who(e.email, e.device))}</span><span class="msg2">${esc(e.detail)}</span>`;
         }).join("");
         return `<tr class="click" tabindex="0" data-g="${i}" aria-expanded="false"><td><span class="caret">▸</span>${esc(g.kind)}</td><td class="lo">${esc(g.where)}</td>
-          <td class="n">${fmt(g.times)}</td><td class="n lo">${g.people.size ? fmt(g.people.size) : ""}</td><td class="nw">${esc(since(g.last))}</td></tr>
+          <td class="n">${fmt(g.times)}</td><td class="n lo">${g.people.size ? fmt(g.people.size) : ""}</td><td class="nw">${esc(since(g.last))}</td>${acts ? `<td class="act">${g.act ? `<button class="chip" data-i="${i}">${g.act}</button>` : ""}</td>` : ""}</tr>
           <tr class="more" data-g="${i}" hidden><td><div class="occ">${occ}</div></td></tr>`;
       }).join("");
       el.innerHTML = `<table>${head}<tbody>${rows}</tbody></table>`;
@@ -1186,13 +1193,37 @@
           tr.querySelector(".caret").textContent = more.hidden ? "▸" : "▾";
         };
         tr.addEventListener("click", flip);
-        tr.addEventListener("keydown", (e) => { if (e.key === "Enter") flip(); });
+        tr.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target === tr) flip(); });
       });
+      el.querySelectorAll(".act button").forEach((b) => b.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const g = list[b.dataset.i];
+        setCleared(b, g.act === "Clear" ? { clear: { [g.kind]: g.last } } : { restore: [g.kind] });
+      }));
       el.querySelectorAll(".who[data-dev]").forEach((x) => x.addEventListener("click", () => openPerson(x.dataset.dev)));
     }
 
+    async function setCleared(button, change) {
+      button.disabled = true;
+      $("oops").textContent = "";
+      try {
+        data.cleared = (await get("/v1/admin/cleared", store.get() || $("pw").value.trim(), change)).cleared;
+        renderNotes();
+        renderProblems();
+      } catch (e) {
+        button.disabled = false;
+        $("oops").textContent = e.message === "Failed to fetch" ? "Could not reach the server" : e.message;
+      }
+    }
+    $("clearAll").addEventListener("click", () => {
+      const { fix } = problemGroups();
+      setCleared($("clearAll"), { clear: Object.fromEntries(fix.filter((g) => g.act).map((g) => [g.kind, g.last])) });
+    });
+
     function renderProblems() {
       const { fix, quiet } = problemGroups();
+      $("clearAll").hidden = !fix.some((g) => g.act);
+      $("clearAll").disabled = false;
       problemTable("problems", fix, "Nothing to fix");
       $("quietFold").hidden = !quiet.length;
       $("quietCount").textContent = fmt(quiet.reduce((a, g) => a + g.times, 0));
