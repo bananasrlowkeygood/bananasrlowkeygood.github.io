@@ -156,6 +156,15 @@
       th.w-date { width: 5.5em; } th.w-who { width: auto; } th.w-res { width: 7.5em; } th.w-step { width: 10em; } th.w-ago { width: 5.5em; } th.w-num { width: 3.5em; }
       td.nw { white-space: normal; overflow: visible; }
     }
+    /* profit: what came in, what went out, what is left */
+    .books { margin-top: 10px; }
+    .books th, .books tr.line td:first-child { cursor: default; }
+    .books th.w-month { width: 8.5em; }
+    .books tr.line td:first-child { padding-left: 22px; color: var(--ink-2); }
+    .books tr.sum td { font-weight: 600; }
+    .books tr.last td { border-bottom: none; font-size: 0.95rem; }
+    .books td.good { color: var(--good); } .books td.bad { color: var(--bad); }
+    @media (max-width: 480px) { .books th.w-month { width: 5.6em; } .books tr.line td:first-child { padding-left: 12px; } }
     tr.click { cursor: pointer; }
     tr.click:hover td { background: rgba(255, 255, 255, 0.6); }
     tr.more td { background: rgba(255, 255, 255, 0.35); padding: 4px 8px 10px 22px; }
@@ -283,6 +292,7 @@
       <section>
         <h2>Money <span class="sub" id="monthName"></span></h2>
         <div class="tiles" id="money"></div>
+        <div class="card books" id="books"></div>
         <details class="card fold" id="purchasesFold">
           <summary>Purchases <span class="sub" id="purchasesCount"></span></summary>
           <div class="body tablewrap" id="purchases"></div>
@@ -557,7 +567,44 @@
     const txList = () => ((data.stripe || {}).transactions || []).filter((t) => !PAYOUT.has(t.type));
     const netBetween = (a, b) => txList().filter((t) => t.at >= a && t.at < b).map(real).reduce((s, t) => s + t.net, 0);
 
+    // each month (UTC, as the bills count them) and all of them: sales after
+    // Stripe's fees, less what it costs to run, less what went into building it
+    function renderBooks() {
+      const b = data.books || { months: [], errors: [] };
+      const s = data.stripe || {};
+      const problems = [...(b.errors || []), ...(s.error ? [`Stripe: ${s.error}`] : [])];
+      const rows = b.months.map((m) => {
+        const [y, mo] = m.month.split("-").map(Number);
+        const sales = s.error ? null : netBetween(Date.UTC(y, mo - 1, 1), Date.UTC(y, mo, 1));
+        return { ...m, sales, name: new Date(y, mo - 1, 1).toLocaleDateString("en-US", { month: "long" }) };
+      });
+      const keys = ["sales", "free", "paid", "cloudflare", "own", "testing"];
+      // a bill that could not be read leaves its line, and the profit, blank
+      const add = (list) => (list.some((x) => x == null) ? null : list.reduce((a, x) => a + x, 0));
+      const total = Object.fromEntries(keys.map((k) => [k, add(rows.map((r) => r[k]))]));
+      const cols = [...rows.slice(-2).reverse(), { ...total, name: "All Time" }];
+      const running = (r) => add([r.free, r.paid, r.cloudflare]);
+      const building = (r) => add([r.own, r.testing]);
+      const profit = (r) => { const out = add([running(r), building(r)]); return r.sales == null || out == null ? null : r.sales - out; };
+      const line = (name, get, cls = "line", tone = () => "") => `<tr class="${cls}"><td>${name}</td>${cols.map((r) => {
+        const v = get(r);
+        return `<td class="n ${v == null ? "" : tone(v)}">${v == null ? "Unknown" : usd(Math.abs(v) < 0.005 ? 0 : v)}</td>`;
+      }).join("")}</tr>`;
+      $("books").innerHTML = (rows.length ? `<table><thead><tr><th>Profit</th>${cols.map((r) => `<th class="n w-month">${esc(r.name)}</th>`).join("")}</tr></thead><tbody>
+        ${line("Sales After Fees", (r) => r.sales, "sum")}
+        ${line("Running Costs", running, "sum")}
+        ${line("Free Credits", (r) => r.free)}
+        ${line("Paid Credits", (r) => r.paid)}
+        ${line("Cloudflare and Domain", (r) => r.cloudflare)}
+        ${line("Reinvested", building, "sum")}
+        ${line("Your Own Runs", (r) => r.own)}
+        ${line("Testing Outside the App", (r) => r.testing)}
+        ${line("Profit", profit, "sum last", (v) => (v < 0 ? "bad" : "good"))}
+      </tbody></table>` : "") + problems.map((p) => `<div class="empty">${esc(p)}</div>`).join("");
+    }
+
     function renderMoney() {
+      renderBooks();
       const s = data.stripe || {};
       const month = data.month_start, last = data.last_month_start;
       $("monthName").textContent = new Date(month + 864e5).toLocaleDateString("en-US", { month: "long" });
